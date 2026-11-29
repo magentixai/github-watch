@@ -798,10 +798,10 @@
    "msg": "docs: add draft GOVERNANCE.md (open for committer review)"
   }
  },
- "last_checked": "2026-11-29T05:55:56+00:00",
+ "last_checked": "2026-11-29T14:27:56+00:00",
  "repos": {
   "magentixai/axes": {
-   "checked": "2026-11-29T05:55:56+00:00",
+   "checked": "2026-11-29T14:27:56+00:00",
    "items": {
     "31": {
      "title": "spec: envelope signature profile axes:envelope_signature_ed25519@1 (D-060)",
@@ -1300,6 +1300,7 @@
  },
  "user_events": {
   "giskard09": [
+   "28613775831",
    "28589700481",
    "28589588247",
    "28589123239",
@@ -1398,8 +1399,7 @@
    "28228578436",
    "28228467195",
    "28226851955",
-   "28218100112",
-   "28216084889"
+   "28218100112"
   ]
  }
 }
