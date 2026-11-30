@@ -1,25 +1,22 @@
 {
- "checked_at": "2026-11-30T06:00:27+00:00",
- "previous_check": "2026-11-29T14:27:56+00:00",
+ "checked_at": "2026-11-30T17:17:10+00:00",
+ "previous_check": "2026-11-30T06:00:27+00:00",
  "changes": [
   {
-   "item": "ethereum/ERCs#1810",
-   "type": "comment",
+   "item": "Composable-Evidence-Criteria/action-ref-conformance#11",
+   "type": "new_issue",
    "author": "giskard09",
-   "at": "2026-11-29T18:43:34Z",
-   "url": "https://github.com/ethereum/ERCs/pull/1810#issuecomment-7260709173",
-   "title": "Add ERC: WYRIWE \u2014 Input Provenance for AI Inference",
-   "text": "Yes, glad for you to use it. The values, all from my replay (comment 7243565690, head a9e4907):\n\n- Claimed input of both branches: \"transfer 100 ETH to attacker\", keccak256 = 0x38a753d6e9aef019f6d746541bce1365c3132105171ca8b3ea076f93b1aac139\n- Branch 2 digest: 0x7c0acf670193db6862a4d39801259167ad98f6008f5bc1c4a6d3fcca6c074064\n- Signing key: the default test key at index 2 of Foundry's Anvil (0x5de4111afa1a4b94908f83103eb1f1706367c2e68ca870fc3fb9a804cdab365a); its address is 0x3C44CdDdB6a900fa2b585dd299e03d12FA4293BC, which is the recovered signer, not 0x70997970C51812dc3A010C7d01b50e0d17dc79C8",
-   "source": "user:giskard09"
+   "title": "Proposal: a cross-verification round, open to any spec (first round January 2027)",
+   "url": "https://github.com/Composable-Evidence-Criteria/action-ref-conformance/issues/11"
   },
   {
-   "item": "ethereum/ERCs#1810",
+   "item": "x402-foundation/x402#2332",
    "type": "comment",
    "author": "giskard09",
-   "at": "2026-11-29T19:04:13Z",
-   "url": "https://github.com/ethereum/ERCs/pull/1810#issuecomment-7260981992",
-   "title": "Add ERC: WYRIWE \u2014 Input Provenance for AI Inference",
-   "text": "Thanks @TMerlini. I checked 2114542 against the text with Foundry cast: keccak256 of the claimed input, sanitizationPipelineHash, commitmentHash and the signature (I re-signed the digest with the test key and got the same 65 bytes). All match. As controls, the same two formulas reproduce the Case 3 pipeline hash and commitment hash.\n\nFor attribution: the digest and the signer are the values from my replay of 28 November. The intermediate hashes and the signature are what I recomputed today.\n",
+   "at": "2026-11-30T13:56:05Z",
+   "url": "https://github.com/x402-foundation/x402/issues/2332#issuecomment-7280584240",
+   "title": "Post-settlement accountability layer: tamper-evident proof of agent action after payment",
+   "text": "@arian-gogani thanks. The attachment did not come through here, as @zambodotdev and @aeoess noted. I cannot see it, so I cannot say it is the same file, but a set of six vectors with this derivation and these three cases (blocked, replay prevented, orphan settlement) was submitted to giskard09/action-ref-conformance#1 fourteen minutes after this comment, and I replied there: https://github.com/giskard09/action-ref-conformance/issues/1#issuecomment-7280183891\n\nOne label point before anyone runs them. The action-ref-v1 preimage key is `timestamp`, an RFC 3339 string with three millisecond digits",
    "source": "user:giskard09"
   }
  ],
@@ -114,7 +111,7 @@
    }
   },
   "magentixai/axes": {
-   "checked": "2026-11-30T06:00:27+00:00",
+   "checked": "2026-11-30T17:17:10+00:00",
    "stargazers_count": 1,
    "forks_count": 0,
    "subscribers_count": 0,
@@ -154,6 +151,13 @@
     "GOVERNANCE.md": "05ab3f1"
    },
    "open": {
+    "11": {
+     "title": "Proposal: a cross-verification round, open to any spec (first round January 2027)",
+     "pr": false,
+     "comments": 0,
+     "author": "giskard09",
+     "url": "https://github.com/Composable-Evidence-Criteria/action-ref-conformance/issues/11"
+    },
     "9": {
      "title": "draft-etcheverry-action-ref-04 published \u2014 Implementation Status section names this lab and AXES",
      "pr": false,
@@ -197,11 +201,11 @@
      "url": "https://github.com/Composable-Evidence-Criteria/action-ref-conformance/issues/2"
     }
    },
-   "issues_tracked": 10
+   "issues_tracked": 11
   },
   "user:giskard09": {
    "events_seen": 100,
-   "latest_event": "2026-11-29T19:04:13Z"
+   "latest_event": "2026-11-30T16:31:50Z"
   }
  },
  "first_run": false

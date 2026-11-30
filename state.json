@@ -798,10 +798,10 @@
    "msg": "docs: add draft GOVERNANCE.md (open for committer review)"
   }
  },
- "last_checked": "2026-11-30T06:00:27+00:00",
+ "last_checked": "2026-11-30T17:17:10+00:00",
  "repos": {
   "magentixai/axes": {
-   "checked": "2026-11-30T06:00:27+00:00",
+   "checked": "2026-11-30T17:17:10+00:00",
    "items": {
     "31": {
      "title": "spec: envelope signature profile axes:envelope_signature_ed25519@1 (D-060)",
@@ -1149,6 +1149,15 @@
   },
   "Composable-Evidence-Criteria/action-ref-conformance": {
    "items": {
+    "11": {
+     "title": "Proposal: a cross-verification round, open to any spec (first round January 2027)",
+     "state": "open",
+     "pr": false,
+     "comments": 0,
+     "author": "giskard09",
+     "url": "https://github.com/Composable-Evidence-Criteria/action-ref-conformance/issues/11",
+     "updated_at": "2026-11-30T16:31:49Z"
+    },
     "10": {
      "title": "pairs/0001: x402 authority mandate (#3220 at 72c3704) with an AXES correlation record",
      "state": "merged",
@@ -1300,6 +1309,15 @@
  },
  "user_events": {
   "giskard09": [
+   "21754418473",
+   "21737626786",
+   "21736060225",
+   "21736057255",
+   "21736040899",
+   "28725395569",
+   "28718537714",
+   "28710116239",
+   "28709976226",
    "28698497398",
    "21659108300",
    "21658045699",
@@ -1390,16 +1408,7 @@
    "28282191496",
    "21329051187",
    "21328009975",
-   "28265260371",
-   "28262343379",
-   "21285392563",
-   "21284399969",
-   "28242080986",
-   "28241943857",
-   "28241620110",
-   "21281021353",
-   "28239900467",
-   "28228578436"
+   "28265260371"
   ]
  }
 }
