@@ -1,22 +1,61 @@
 {
- "checked_at": "2026-11-30T17:17:10+00:00",
- "previous_check": "2026-11-30T06:00:27+00:00",
+ "checked_at": "2026-12-01T05:56:21+00:00",
+ "previous_check": "2026-11-30T17:17:10+00:00",
  "changes": [
   {
-   "item": "Composable-Evidence-Criteria/action-ref-conformance#11",
-   "type": "new_issue",
-   "author": "giskard09",
-   "title": "Proposal: a cross-verification round, open to any spec (first round January 2027)",
-   "url": "https://github.com/Composable-Evidence-Criteria/action-ref-conformance/issues/11"
-  },
-  {
-   "item": "x402-foundation/x402#2332",
+   "item": "ThreeMoonsLab/agents-shipgate#1120",
    "type": "comment",
    "author": "giskard09",
-   "at": "2026-11-30T13:56:05Z",
-   "url": "https://github.com/x402-foundation/x402/issues/2332#issuecomment-7280584240",
-   "title": "Post-settlement accountability layer: tamper-evident proof of agent action after payment",
-   "text": "@arian-gogani thanks. The attachment did not come through here, as @zambodotdev and @aeoess noted. I cannot see it, so I cannot say it is the same file, but a set of six vectors with this derivation and these three cases (blocked, replay prevented, orphan settlement) was submitted to giskard09/action-ref-conformance#1 fourteen minutes after this comment, and I replied there: https://github.com/giskard09/action-ref-conformance/issues/1#issuecomment-7280183891\n\nOne label point before anyone runs them. The action-ref-v1 preimage key is `timestamp`, an RFC 3339 string with three millisecond digits",
+   "at": "2026-11-30T17:19:50Z",
+   "url": "https://github.com/ThreeMoonsLab/agents-shipgate/issues/1120#issuecomment-7286099214",
+   "title": "Validate the B006.3 evidence shape with an AIUC-1 assessor before the control-map view",
+   "text": "I can't tell you what an assessor has accepted; I'm not one. On the second half of question 1 (\"what would it need to say\"), one point from building recompute checks for agent trails.\n\n`docs/post-approval-monitoring.md` already names it: `event_time` is declared by the workflow, and the hash chain \"shows that rows were not edited, removed or reordered after a later row was written; it does not timestamp them.\" The B006.3 example your epic targets is \"monitoring MCP tool definitions for unauthorized changes after initial approval\", which is a claim about order, so a reviewer outside the workflo",
+   "source": "user:giskard09"
+  },
+  {
+   "item": "giskard09/argentum-core#202",
+   "type": "new_issue",
+   "author": "giskard09",
+   "at": "2026-11-30T17:35:39Z",
+   "title": "action-ref: a ref minted without a known executor (who minted it, and what agent_id holds)",
+   "url": "https://github.com/giskard09/argentum-core/issues/202",
+   "source": "user:giskard09"
+  },
+  {
+   "item": "giskard09/argentum-core#202",
+   "type": "comment",
+   "author": "giskard09",
+   "at": "2026-11-30T17:42:30Z",
+   "url": "https://github.com/giskard09/argentum-core/issues/202#issuecomment-7286725310",
+   "title": "action-ref: a ref minted without a known executor (who minted it, and what agent_id holds)",
+   "text": "Correction to the description above. The v1 conformance vectors pin this spec at tag `action-ref-v1.0`, where `agent_id` is \"Stable identifier for the agent (DID, username, or opaque string)\". The \"not a display label\" wording came later: it is in `action-ref-v2.0` and in main (line 195 at `df50559`), and draft-etcheverry-action-ref-04 defines `agent_id` as the \"Stable identifier for the executing agent at issuance time \u2014 the terminal executor after full delegation resolution\", without that wording. So the orphan case does not conflict with the pinned v1 text, and it should not be marked dispu",
+   "source": "user:giskard09"
+  },
+  {
+   "item": "giskard09/argentum-core#203",
+   "type": "new_pr",
+   "author": "giskard09",
+   "at": "2026-11-30T17:50:55Z",
+   "title": null,
+   "url": null,
+   "source": "user:giskard09"
+  },
+  {
+   "item": "giskard09/argentum-core#204",
+   "type": "new_pr",
+   "author": "giskard09",
+   "at": "2026-12-01T00:48:15Z",
+   "title": null,
+   "url": null,
+   "source": "user:giskard09"
+  },
+  {
+   "item": "giskard09/draft-etcheverry-action-ref#13",
+   "type": "new_issue",
+   "author": "giskard09",
+   "at": "2026-12-01T01:14:51Z",
+   "title": "-05: Implementation Status entry for APS, and how to label the narrowed v1 domain",
+   "url": "https://github.com/giskard09/draft-etcheverry-action-ref/issues/13",
    "source": "user:giskard09"
   }
  ],
@@ -111,7 +150,7 @@
    }
   },
   "magentixai/axes": {
-   "checked": "2026-11-30T17:17:10+00:00",
+   "checked": "2026-12-01T05:56:21+00:00",
    "stargazers_count": 1,
    "forks_count": 0,
    "subscribers_count": 0,
@@ -205,7 +244,7 @@
   },
   "user:giskard09": {
    "events_seen": 100,
-   "latest_event": "2026-11-30T16:31:50Z"
+   "latest_event": "2026-12-01T01:14:51Z"
   }
  },
  "first_run": false
