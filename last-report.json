@@ -1,66 +1,7 @@
 {
- "checked_at": "2026-12-02T00:09:02+00:00",
- "previous_check": "2026-12-01T05:56:21+00:00",
- "changes": [
-  {
-   "item": "giskard09/draft-etcheverry-action-ref#13",
-   "type": "comment",
-   "author": "giskard09",
-   "at": "2026-12-01T12:50:48Z",
-   "url": "https://github.com/giskard09/draft-etcheverry-action-ref/issues/13#issuecomment-7311731448",
-   "title": "-05: Implementation Status entry for APS, and how to label the narrowed v1 domain",
-   "text": "Thanks. I will apply both corrections to the APS entry for -05.\n\n1. Entry. It will name computeExternalActionRefV1 (external form only), say that the APS-native reference is computeActionRefV2 (aps-action-ref-v2, draft-pidlisnyi-aps-04 Section 5.1) and that computeActionRef is the older compatibility digest, and cite run 46222817105, 8/8 at commit 48a2ad2, conformance Action pinned at 56e25a8. I will send you the final wording before it goes into the draft.\n\n2. argentum-core at 6ceecf5. The commit exists (2026-10-02). I compared docs/spec/action-ref.md at 6ceecf5 with main: the only difference",
-   "source": "user:giskard09"
-  },
-  {
-   "item": "giskard09/argentum-core#205",
-   "type": "new_pr",
-   "author": "giskard09",
-   "at": "2026-12-01T12:54:39Z",
-   "title": null,
-   "url": null,
-   "source": "user:giskard09"
-  },
-  {
-   "item": "probityai/agent-evidence-vectors#731",
-   "type": "comment",
-   "author": "giskard09",
-   "at": "2026-12-01T13:04:00Z",
-   "url": "https://github.com/probityai/agent-evidence-vectors/pull/731#issuecomment-7312054426",
-   "title": "Record four outside runs, the v0.12 anchor-stream run and a guide",
-   "text": "For the record on the authority-at-dispatch row: we label that run directed. The mapper was written against the corpus's own table of reasons, and we make no independence claim from it (scope note on x402-foundation/x402#2332, 25 November: https://github.com/x402-foundation/x402/issues/2332#issuecomment-7167738878). The row's \"Label, by its author\" reads \"none given\". I had not posted a label for that run in #349 when the row was written on 23 November, so that was accurate then. It can read directed now.\n",
-   "source": "user:giskard09"
-  },
-  {
-   "item": "giskard09/draft-etcheverry-action-ref#13",
-   "type": "comment",
-   "author": "giskard09",
-   "at": "2026-12-01T21:00:06Z",
-   "url": "https://github.com/giskard09/draft-etcheverry-action-ref/issues/13#issuecomment-7325593003",
-   "title": "-05: Implementation Status entry for APS, and how to label the narrowed v1 domain",
-   "text": "Thanks, reproduced. From the text of your comment, with our reference at argentum-core main (fcc8857):\n\n- Control (four members): f5cc735aa740b1a5006bf4d41f6e3cacbabcab3e369043b58d924e3bb69b4988. Same as yours.\n- JCS of all five members: 16382dc3c1979c3421231a8ca083d23938a662c3577ddac6a3ffc97cc8be6654. Same as yours.\n- compute_action_ref takes four named arguments, so passing the fifth raises TypeError. That is a property of the function signature, not a ruling by the spec: docs/spec/action-ref.md says \"exactly four fields\" but does not say what a verifier does with a fifth member in a seriali",
-   "source": "user:giskard09"
-  },
-  {
-   "item": "mercadopago/commerce-agents-checkout#7",
-   "type": "new_issue",
-   "author": "giskard09",
-   "at": "2026-12-01T21:15:54Z",
-   "title": "Docs question: should examples/seller_integration.py keep a replayable record of each checkout attempt?",
-   "url": "https://github.com/mercadopago/commerce-agents-checkout/issues/7",
-   "source": "user:giskard09"
-  },
-  {
-   "item": "OWASP/www-project-agent-memory-guard#200",
-   "type": "comment",
-   "author": "giskard09",
-   "at": "2026-12-01T22:13:36Z",
-   "url": "https://github.com/OWASP/www-project-agent-memory-guard/pull/200#issuecomment-7327451852",
-   "title": "Add receipt_uri + action_ref worked example",
-   "text": "I pushed a small correction to the example (0c2173a). Its inlined `compute_action_ref` now refuses empty or non-ASCII field values and any timestamp that is not RFC 3339 UTC with exactly 3 fractional digits. The reference derivation in argentum-core refuses those inputs too, so a digest emitted for them could not be recomputed by a third party. The output for in-domain input is unchanged.\n\nSeparately, the workflow runs on this PR are in `action_required`, waiting for a maintainer's approval; the ones from 1 November ended with \"No jobs were run\", and the other fork PRs in the repo are in the s",
-   "source": "user:giskard09"
-  }
- ],
+ "checked_at": "2026-12-02T05:56:35+00:00",
+ "previous_check": "2026-12-02T00:09:02+00:00",
+ "changes": [],
  "failures": [],
  "summary": {
   "LF-Decentralized-Trust/lab-proposals#2": {
@@ -152,7 +93,7 @@
    }
   },
   "magentixai/axes": {
-   "checked": "2026-12-02T00:09:02+00:00",
+   "checked": "2026-12-02T05:56:35+00:00",
    "stargazers_count": 1,
    "forks_count": 0,
    "subscribers_count": 0,
