@@ -1,0 +1,253 @@
+{
+ "checked_at": "2026-12-02T00:09:02+00:00",
+ "previous_check": "2026-12-01T05:56:21+00:00",
+ "changes": [
+  {
+   "item": "giskard09/draft-etcheverry-action-ref#13",
+   "type": "comment",
+   "author": "giskard09",
+   "at": "2026-12-01T12:50:48Z",
+   "url": "https://github.com/giskard09/draft-etcheverry-action-ref/issues/13#issuecomment-7311731448",
+   "title": "-05: Implementation Status entry for APS, and how to label the narrowed v1 domain",
+   "text": "Thanks. I will apply both corrections to the APS entry for -05.\n\n1. Entry. It will name computeExternalActionRefV1 (external form only), say that the APS-native reference is computeActionRefV2 (aps-action-ref-v2, draft-pidlisnyi-aps-04 Section 5.1) and that computeActionRef is the older compatibility digest, and cite run 46222817105, 8/8 at commit 48a2ad2, conformance Action pinned at 56e25a8. I will send you the final wording before it goes into the draft.\n\n2. argentum-core at 6ceecf5. The commit exists (2026-10-02). I compared docs/spec/action-ref.md at 6ceecf5 with main: the only difference",
+   "source": "user:giskard09"
+  },
+  {
+   "item": "giskard09/argentum-core#205",
+   "type": "new_pr",
+   "author": "giskard09",
+   "at": "2026-12-01T12:54:39Z",
+   "title": null,
+   "url": null,
+   "source": "user:giskard09"
+  },
+  {
+   "item": "probityai/agent-evidence-vectors#731",
+   "type": "comment",
+   "author": "giskard09",
+   "at": "2026-12-01T13:04:00Z",
+   "url": "https://github.com/probityai/agent-evidence-vectors/pull/731#issuecomment-7312054426",
+   "title": "Record four outside runs, the v0.12 anchor-stream run and a guide",
+   "text": "For the record on the authority-at-dispatch row: we label that run directed. The mapper was written against the corpus's own table of reasons, and we make no independence claim from it (scope note on x402-foundation/x402#2332, 25 November: https://github.com/x402-foundation/x402/issues/2332#issuecomment-7167738878). The row's \"Label, by its author\" reads \"none given\". I had not posted a label for that run in #349 when the row was written on 23 November, so that was accurate then. It can read directed now.\n",
+   "source": "user:giskard09"
+  },
+  {
+   "item": "giskard09/draft-etcheverry-action-ref#13",
+   "type": "comment",
+   "author": "giskard09",
+   "at": "2026-12-01T21:00:06Z",
+   "url": "https://github.com/giskard09/draft-etcheverry-action-ref/issues/13#issuecomment-7325593003",
+   "title": "-05: Implementation Status entry for APS, and how to label the narrowed v1 domain",
+   "text": "Thanks, reproduced. From the text of your comment, with our reference at argentum-core main (fcc8857):\n\n- Control (four members): f5cc735aa740b1a5006bf4d41f6e3cacbabcab3e369043b58d924e3bb69b4988. Same as yours.\n- JCS of all five members: 16382dc3c1979c3421231a8ca083d23938a662c3577ddac6a3ffc97cc8be6654. Same as yours.\n- compute_action_ref takes four named arguments, so passing the fifth raises TypeError. That is a property of the function signature, not a ruling by the spec: docs/spec/action-ref.md says \"exactly four fields\" but does not say what a verifier does with a fifth member in a seriali",
+   "source": "user:giskard09"
+  },
+  {
+   "item": "mercadopago/commerce-agents-checkout#7",
+   "type": "new_issue",
+   "author": "giskard09",
+   "at": "2026-12-01T21:15:54Z",
+   "title": "Docs question: should examples/seller_integration.py keep a replayable record of each checkout attempt?",
+   "url": "https://github.com/mercadopago/commerce-agents-checkout/issues/7",
+   "source": "user:giskard09"
+  },
+  {
+   "item": "OWASP/www-project-agent-memory-guard#200",
+   "type": "comment",
+   "author": "giskard09",
+   "at": "2026-12-01T22:13:36Z",
+   "url": "https://github.com/OWASP/www-project-agent-memory-guard/pull/200#issuecomment-7327451852",
+   "title": "Add receipt_uri + action_ref worked example",
+   "text": "I pushed a small correction to the example (0c2173a). Its inlined `compute_action_ref` now refuses empty or non-ASCII field values and any timestamp that is not RFC 3339 UTC with exactly 3 fractional digits. The reference derivation in argentum-core refuses those inputs too, so a digest emitted for them could not be recomputed by a third party. The output for in-domain input is unchanged.\n\nSeparately, the workflow runs on this PR are in `action_required`, waiting for a maintainer's approval; the ones from 1 November ended with \"No jobs were run\", and the other fork PRs in the repo are in the s",
+   "source": "user:giskard09"
+  }
+ ],
+ "failures": [],
+ "summary": {
+  "LF-Decentralized-Trust/lab-proposals#2": {
+   "title": "[Lab Proposal] recomputable-evidence",
+   "state": "closed",
+   "state_reason": "completed",
+   "labels": [
+    "Approved"
+   ],
+   "comments": 46,
+   "updated_at": "2026-09-24T08:40:46Z",
+   "last_comment": {
+    "author": "ryjones",
+    "at": "2026-09-24T08:40:46Z",
+    "url": "https://github.com/LF-Decentralized-Trust/lab-proposals/issues/2#issuecomment-5810796376",
+    "text": "Approved see #20 "
+   }
+  },
+  "Agent-Authority-Conformance/aps-conformance-suite#121": {
+   "title": "Cross-referencing with a proposed LFDT lab (recomputable-evidence)",
+   "state": "closed",
+   "state_reason": "completed",
+   "labels": [],
+   "comments": 6,
+   "updated_at": "2026-10-20T15:06:35Z",
+   "last_comment": {
+    "author": "source-origin",
+    "at": "2026-10-20T15:06:34Z",
+    "url": "https://github.com/Agent-Authority-Conformance/aps-conformance-suite/issues/121#issuecomment-6294062372",
+    "text": "Tymofii,\r\n\r\nYou closed the loop on two questions in the same thread, and you gave us a\r\ndistinction we have since used more than anything else from that exchange:\r\n*reference by pin, not host*, with criteria marked as authored judgment rather\r\nthan recomputed fact.\r\n\r\nWe used it and did not tell you. Nineteen days. Sorry.\r\n\r\n**Where it landed.** Our rubric header now carries two separate lines, because\r\nyour distinction made it obvious that one line was a lie:\r\n\r\n- `criteria_version` + `pinned_commit` \u2014 what was applied, and the exact bytes\r\n  it was applied from. If the criteria move, the pin"
+   }
+  },
+  "x402-foundation/tsc#4": {
+   "title": "AGENDA TOPIC - Answer the post-settlement accountability scope question and charter an evidence-record working group",
+   "state": "open",
+   "state_reason": null,
+   "labels": [
+    "tac-meeting-short"
+   ],
+   "comments": 293,
+   "updated_at": "2026-11-25T10:46:28Z",
+   "last_comment": {
+    "author": "astrogilda",
+    "at": "2026-11-25T04:20:55Z",
+    "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-7152760620",
+    "text": "@robertolocatelli81-dev, thank you for the 130 of 130 result; we will read your results in wg-identity when you post them. We propose the Identity WG pin agent-evidence-vectors 0.38.0, our x402 evidence-join test records on PyPI, by the sha256 digests in https://github.com/probityai/agent-evidence-vectors/pull/739.\n\nIf the WG does, your verifiers can run those records in CI on every change through the GitHub Action probityai/agent-evidence-vectors@v0.38.0, which also runs agent-evidence-verify as its reference stage, with Dependabot bumping it.\n\nThat pull request also holds the x402 payment-bi"
+   }
+  },
+  "x402-foundation/x402#2887": {
+   "title": "Correctness/dispute layer as the missing piece downstream of settlement",
+   "state": "open",
+   "state_reason": null,
+   "labels": [],
+   "comments": 288,
+   "updated_at": "2026-11-27T20:11:07Z",
+   "last_comment": {
+    "author": "kemppelinvestments-del",
+    "at": "2026-11-27T20:11:07Z",
+    "url": "https://github.com/x402-foundation/x402/issues/2887#issuecomment-7227256789",
+    "text": "@giskard09 thanks, that's a useful pointer. Naming the hash algorithm in the receipt is cleaner than making verifiers infer it from the job type. We may add a hash_algo field (sha256 | keccak256) to our receipts and criteria docs so an adapter can read the mode directly. Noted that your validator only covers sha256 over RFC 8785.\n\nCarter\nAgentKoin"
+   }
+  },
+  "x402-foundation/x402#3220": {
+   "title": "Add `authority` extension: bounded, offline-verifiable spending mandates",
+   "state": "open",
+   "state_reason": null,
+   "labels": [
+    "specs"
+   ],
+   "comments": 66,
+   "updated_at": "2026-11-17T12:25:50Z",
+   "last_comment": {
+    "author": "Fizzl13",
+    "at": "2026-10-27T21:02:29Z",
+    "url": "https://github.com/x402-foundation/x402/pull/3220#issuecomment-6453477294",
+    "text": "For reference: presign-guard's mandate check already refuses any payment whose nonce isn't exactly B (MANDATE_BINDING_MISMATCH), so composed slots are rejected today. We'll move our paymentId check to the 16..64 floor once the \u00a76 change lands.\n"
+   }
+  },
+  "giskard09/action-ref-conformance": {
+   "refs": {
+    "refs/heads/lab-seed": "56e25a8353ba02b76edb072c5bd405b56238bb12",
+    "refs/heads/main": "9fa189f0dbbaab745f8be64a555ee6f7b11ffd2c",
+    "refs/tags/v1": "2cb873a7bcedd8197ebbf1cb85bc3bff1194d3c0"
+   },
+   "main_latest": {
+    "sha": "9fa189f",
+    "at": "2026-09-24T06:25:33Z",
+    "msg": "docs: add draft GOVERNANCE.md (open for committer review)"
+   }
+  },
+  "magentixai/axes": {
+   "checked": "2026-12-02T00:09:02+00:00",
+   "stargazers_count": 1,
+   "forks_count": 0,
+   "subscribers_count": 0,
+   "open_issues_count": 8,
+   "pushed_at": "2026-11-19T23:12:50Z",
+   "issues_tracked": 28
+  },
+  "Composable-Evidence-Criteria/.github": {
+   "main_latest": {
+    "sha": "9945f2c",
+    "at": "2026-09-30T08:29:38Z",
+    "msg": "Update name"
+   },
+   "files": {},
+   "open": {},
+   "issues_tracked": 0
+  },
+  "Composable-Evidence-Criteria/governance": {
+   "main_latest": {
+    "sha": "709573d",
+    "at": "2026-09-30T08:31:12Z",
+    "msg": "Update team names add repo"
+   },
+   "files": {
+    "teams.yaml": "7d9961c"
+   },
+   "open": {},
+   "issues_tracked": 2
+  },
+  "Composable-Evidence-Criteria/action-ref-conformance": {
+   "main_latest": {
+    "sha": "b4a70b8",
+    "at": "2026-11-16T16:43:01Z",
+    "msg": "Merge pull request #10 from magentixai/magentixai/pair-0001-x402-authority-axes"
+   },
+   "files": {
+    "GOVERNANCE.md": "05ab3f1"
+   },
+   "open": {
+    "11": {
+     "title": "Proposal: a cross-verification round, open to any spec (first round January 2027)",
+     "pr": false,
+     "comments": 0,
+     "author": "giskard09",
+     "url": "https://github.com/Composable-Evidence-Criteria/action-ref-conformance/issues/11"
+    },
+    "9": {
+     "title": "draft-etcheverry-action-ref-04 published \u2014 Implementation Status section names this lab and AXES",
+     "pr": false,
+     "comments": 2,
+     "author": "giskard09",
+     "url": "https://github.com/Composable-Evidence-Criteria/action-ref-conformance/issues/9"
+    },
+    "8": {
+     "title": "GOVERNANCE: add Commercial use by committers section, declare Rama QA tie",
+     "pr": true,
+     "comments": 1,
+     "author": "giskard09",
+     "url": "https://github.com/Composable-Evidence-Criteria/action-ref-conformance/pull/8"
+    },
+    "7": {
+     "title": "Heads-up: Rama will offer paid conformance-QA engagements on top of this lab's public corpus",
+     "pr": false,
+     "comments": 4,
+     "author": "giskard09",
+     "url": "https://github.com/Composable-Evidence-Criteria/action-ref-conformance/issues/7"
+    },
+    "5": {
+     "title": "Lab communications: LFDT newsletter and meetup proposals, and who speaks for the lab",
+     "pr": false,
+     "comments": 5,
+     "author": "giskard09",
+     "url": "https://github.com/Composable-Evidence-Criteria/action-ref-conformance/issues/5"
+    },
+    "4": {
+     "title": "APS SDK passes the pinned action-ref v1 Action (verify-impl)",
+     "pr": false,
+     "comments": 0,
+     "author": "aeoess",
+     "url": "https://github.com/Composable-Evidence-Criteria/action-ref-conformance/issues/4"
+    },
+    "2": {
+     "title": "Lab name: recomputable-evidence is taken, proposed replacement",
+     "pr": false,
+     "comments": 7,
+     "author": "giskard09",
+     "url": "https://github.com/Composable-Evidence-Criteria/action-ref-conformance/issues/2"
+    }
+   },
+   "issues_tracked": 11
+  },
+  "user:giskard09": {
+   "events_seen": 100,
+   "latest_event": "2026-12-01T22:13:36Z"
+  }
+ },
+ "first_run": false
+}
