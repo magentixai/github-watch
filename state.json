@@ -93,7 +93,7 @@
    "labels": [
     "tac-meeting-short"
    ],
-   "comments": 293,
+   "comments": 294,
    "comment_ids": [
     5094617711,
     5123484993,
@@ -387,14 +387,15 @@
     7127890194,
     7139575702,
     7147264618,
-    7152760620
+    7152760620,
+    7353166965
    ],
-   "updated_at": "2026-11-25T10:46:28Z",
+   "updated_at": "2026-12-02T17:18:28Z",
    "last_comment": {
-    "author": "astrogilda",
-    "at": "2026-11-25T04:20:55Z",
-    "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-7152760620",
-    "text": "@robertolocatelli81-dev, thank you for the 130 of 130 result; we will read your results in wg-identity when you post them. We propose the Identity WG pin agent-evidence-vectors 0.38.0, our x402 evidence-join test records on PyPI, by the sha256 digests in https://github.com/probityai/agent-evidence-vectors/pull/739.\n\nIf the WG does, your verifiers can run those records in CI on every change through the GitHub Action probityai/agent-evidence-vectors@v0.38.0, which also runs agent-evidence-verify as its reference stage, with Dependabot bumping it.\n\nThat pull request also holds the x402 payment-bi"
+    "author": "babyblueviper1",
+    "at": "2026-12-02T17:18:27Z",
+    "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-7353166965",
+    "text": "Run of the 127 vectors for the x402 acceptance record v0, at `draft-2026-10-27` (SPEC.md, CASES.md and `vectors.json` byte-identical at CNSLabs/x402-acceptance-record `491bd6b9`; `vectors.json` sha256 `8c20c905\u20266ec5`).\n\n- **Checker:** clean-room Python, written from SPEC.md, CASES.md, the vector README and the two pinned upstream texts (offer and receipt at `faa1c694`, `x402ev/1` at PR #3682 `23b5c21`); digests in `INPUTS-SHA256.txt`. No other checker's source, results or notes were opened before the run.\n- **Result:** 127 of 127 on result, conditions, disposition, reason and `policy_refusal`."
    }
   },
   "x402-foundation/x402#2887": {
@@ -788,20 +789,21 @@
  },
  "repo": {
   "refs": {
+   "refs/heads/fix/readme-example-fail-closed": "3e7fd8ba5706d1a0f3cc75358e0d489675ca5a34",
    "refs/heads/lab-seed": "56e25a8353ba02b76edb072c5bd405b56238bb12",
-   "refs/heads/main": "9fa189f0dbbaab745f8be64a555ee6f7b11ffd2c",
+   "refs/heads/main": "f64fe9eda4a113bb2842c079478ef9a0b4244a0d",
    "refs/tags/v1": "2cb873a7bcedd8197ebbf1cb85bc3bff1194d3c0"
   },
   "main_latest": {
-   "sha": "9fa189f",
-   "at": "2026-09-24T06:25:33Z",
-   "msg": "docs: add draft GOVERNANCE.md (open for committer review)"
+   "sha": "f64fe9e",
+   "at": "2026-12-02T15:14:12Z",
+   "msg": "docs(readme): make the verify-impl example fail closed on timestamp grammar (#3)"
   }
  },
- "last_checked": "2026-12-02T05:56:35+00:00",
+ "last_checked": "2026-12-03T05:26:16+00:00",
  "repos": {
   "magentixai/axes": {
-   "checked": "2026-12-02T05:56:35+00:00",
+   "checked": "2026-12-03T05:26:16+00:00",
    "items": {
     "31": {
      "title": "spec: envelope signature profile axes:envelope_signature_ed25519@1 (D-060)",
@@ -1309,6 +1311,10 @@
  },
  "user_events": {
   "giskard09": [
+   "22017096768",
+   "22017010487",
+   "28925587161",
+   "28906273822",
    "21926513267",
    "21920585449",
    "21918932622",
@@ -1404,11 +1410,7 @@
    "21435781001",
    "21435449627",
    "21435419230",
-   "21435298003",
-   "21435031986",
-   "21435025674",
-   "21434666051",
-   "21434085409"
+   "21435298003"
   ]
  }
 }
