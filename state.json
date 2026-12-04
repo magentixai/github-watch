@@ -93,7 +93,7 @@
    "labels": [
     "tac-meeting-short"
    ],
-   "comments": 294,
+   "comments": 300,
    "comment_ids": [
     5094617711,
     5123484993,
@@ -388,14 +388,20 @@
     7139575702,
     7147264618,
     7152760620,
-    7353166965
+    7353166965,
+    7383698023,
+    7389798693,
+    7391610136,
+    7392206519,
+    7395382361,
+    7398675937
    ],
-   "updated_at": "2026-12-02T17:18:28Z",
+   "updated_at": "2026-12-04T02:11:33Z",
    "last_comment": {
-    "author": "babyblueviper1",
-    "at": "2026-12-02T17:18:27Z",
-    "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-7353166965",
-    "text": "Run of the 127 vectors for the x402 acceptance record v0, at `draft-2026-10-27` (SPEC.md, CASES.md and `vectors.json` byte-identical at CNSLabs/x402-acceptance-record `491bd6b9`; `vectors.json` sha256 `8c20c905\u20266ec5`).\n\n- **Checker:** clean-room Python, written from SPEC.md, CASES.md, the vector README and the two pinned upstream texts (offer and receipt at `faa1c694`, `x402ev/1` at PR #3682 `23b5c21`); digests in `INPUTS-SHA256.txt`. No other checker's source, results or notes were opened before the run.\n- **Result:** 127 of 127 on result, conditions, disposition, reason and `policy_refusal`."
+    "author": "robertolocatelli81-dev",
+    "at": "2026-12-04T02:11:33Z",
+    "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-7398675937",
+    "text": "@holistis thank you for the index. I checked our 14 rows in v0 (13 as runner, 1 addressed to us) and the row addressed to us in your follow-up (6034322483): author, date and addressee match each linked comment. Ten of our comments in this issue that give an a/b result for a run seem to be missing; each names a commit for the run:\n\n| Date | Runner | Addressed to | Comment |\n|---|---|---|---|\n| 2026-09-24 | robertolocatelli81-dev | babyblueviper1 | [5810541362](https://github.com/x402-foundation/tsc/issues/4#issuecomment-5810541362) |\n| 2026-10-06 | robertolocatelli81-dev | babyblueviper1 | [602"
    }
   },
   "x402-foundation/x402#2887": {
@@ -800,10 +806,10 @@
    "msg": "docs(readme): make the verify-impl example fail closed on timestamp grammar (#3)"
   }
  },
- "last_checked": "2026-12-03T05:26:16+00:00",
+ "last_checked": "2026-12-04T05:55:57+00:00",
  "repos": {
   "magentixai/axes": {
-   "checked": "2026-12-03T05:26:16+00:00",
+   "checked": "2026-12-04T05:55:57+00:00",
    "items": {
     "31": {
      "title": "spec: envelope signature profile axes:envelope_signature_ed25519@1 (D-060)",
@@ -1180,12 +1186,12 @@
     },
     "8": {
      "title": "GOVERNANCE: add Commercial use by committers section, declare Rama QA tie",
-     "state": "open",
+     "state": "merged",
      "pr": true,
-     "comments": 1,
+     "comments": 2,
      "author": "giskard09",
      "url": "https://github.com/Composable-Evidence-Criteria/action-ref-conformance/pull/8",
-     "updated_at": "2026-10-19T19:22:53Z"
+     "updated_at": "2026-12-03T22:30:16Z"
     },
     "7": {
      "title": "Heads-up: Rama will offer paid conformance-QA engagements on top of this lab's public corpus",
@@ -1289,28 +1295,36 @@
     6897101964,
     6897152078,
     6922761351,
+    7389521372,
     5912385778,
     5575147447,
     5576576581,
+    6167589024,
     5443489549,
     5444397649,
     5364951810,
     5386327852,
     5392631283
    ],
-   "main_sha": "b4a70b89963ddc79dd665be56c47be088ba1a64b",
+   "main_sha": "5c0cf549052ecb9743c6139ad7ee75455dd0727e",
    "main_latest": {
-    "sha": "b4a70b8",
-    "at": "2026-11-16T16:43:01Z",
-    "msg": "Merge pull request #10 from magentixai/magentixai/pair-0001-x402-authority-axes"
+    "sha": "5c0cf54",
+    "at": "2026-12-03T22:30:15Z",
+    "msg": "Merge pull request #8 from Composable-Evidence-Criteria/governance/commercial-use-by-committers"
    },
    "files": {
-    "GOVERNANCE.md": "05ab3f1a3bff355ef9bcebda91dad201afb06593"
+    "GOVERNANCE.md": "084fbd60627cc7c5702e343b19eafa4e42d0354e"
    }
   }
  },
  "user_events": {
   "giskard09": [
+   "22195167776",
+   "22175684049",
+   "22175588733",
+   "22175585299",
+   "22175120138",
+   "29015470602",
    "22017096768",
    "22017010487",
    "28925587161",
@@ -1404,13 +1418,7 @@
    "28368328582",
    "21438412077",
    "28368104642",
-   "21436118934",
-   "21436105415",
-   "21435789508",
-   "21435781001",
-   "21435449627",
-   "21435419230",
-   "21435298003"
+   "21436118934"
   ]
  }
 }

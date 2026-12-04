@@ -1,42 +1,149 @@
 {
- "checked_at": "2026-12-03T05:26:16+00:00",
- "previous_check": "2026-12-02T05:56:35+00:00",
+ "checked_at": "2026-12-04T05:55:57+00:00",
+ "previous_check": "2026-12-03T05:26:16+00:00",
  "changes": [
   {
    "item": "x402-foundation/tsc#4",
    "type": "comment",
+   "author": "holistis",
+   "at": "2026-12-03T15:46:02Z",
+   "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-7383698023",
+   "text": "Two practical things that may help the conformance side of the charter. First, a plain definition of an independent run that many posts in this thread already follow: written from the published text, with no other checker's source or results opened first, run at a pinned commit, result and controls filed. Second, an index of the runs already posted here: for each suite its version or commit, who ran it, when, with what result, and whether the runner states the clean-room rule, every cell linking to the comment where it was posted. Nothing in it would be re-run by us unless the cell says so, an"
+  },
+  {
+   "item": "x402-foundation/tsc#4",
+   "type": "comment",
+   "author": "holistis",
+   "at": "2026-12-03T19:30:17Z",
+   "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-7389798693",
+   "text": "Draft index v0 of the suite runs posted in this thread, for correction. We re-ran none of them.\n\nMethod: every comment in this thread that gives a result of the form a/b and says that a suite was run. A script found them; we read the doubtful ones and left out five that were thanks, a proposal or an audit rather than a run, so a row can still be wrong or missing. \"Addressed to\" is the first account the comment mentions, which usually owns the suite that was run.\n\nCounts: 53 comments from 8 runners, addressed to 10 accounts, between 2026-09-26 and 2026-12-02.\n\n| Addressed to | Runs | Runners |\n"
+  },
+  {
+   "item": "x402-foundation/tsc#4",
+   "type": "comment",
    "author": "babyblueviper1",
-   "at": "2026-12-02T17:18:27Z",
-   "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-7353166965",
-   "text": "Run of the 127 vectors for the x402 acceptance record v0, at `draft-2026-10-27` (SPEC.md, CASES.md and `vectors.json` byte-identical at CNSLabs/x402-acceptance-record `491bd6b9`; `vectors.json` sha256 `8c20c905\u20266ec5`).\n\n- **Checker:** clean-room Python, written from SPEC.md, CASES.md, the vector README and the two pinned upstream texts (offer and receipt at `faa1c694`, `x402ev/1` at PR #3682 `23b5c21`); digests in `INPUTS-SHA256.txt`. No other checker's source, results or notes were opened before the run.\n- **Result:** 127 of 127 on result, conditions, disposition, reason and `policy_refusal`."
+   "at": "2026-12-03T20:40:25Z",
+   "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-7391610136",
+   "text": "@holistis thanks for building this. Our rows that are in look right. Four runs of ours seem to be missing. Each states what was run, at which commit, and that the other side's verifier was not opened:\n\n| Date | Runner | Addressed to | Comment | Result |\n|---|---|---|---|---|\n| 2026-10-07 | babyblueviper1 | robertolocatelli81-dev | [6034322483](https://github.com/x402-foundation/tsc/issues/4#issuecomment-6034322483) | rev 10 set 6/6, rev 9 47/47, fresh clone at `c554e4e` |\n| 2026-10-17 | babyblueviper1 | maximusrufus | [6239932667](https://github.com/x402-foundation/tsc/issues/4#issuecomment-62"
   },
   {
-   "item": "giskard09/action-ref-conformance",
-   "type": "new_ref",
-   "ref": "refs/heads/fix/readme-example-fail-closed",
-   "sha": "3e7fd8b"
+   "item": "x402-foundation/tsc#4",
+   "type": "comment",
+   "author": "holistis",
+   "at": "2026-12-03T21:03:01Z",
+   "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-7392206519",
+   "text": "@babyblueviper1 thank you for checking your rows and for the four you found missing. I opened each link: the first three are yours, on this issue, on the dates you give, and each reports an a/b figure, so they belong in the index. The fourth has no a/b figure, so it stays out, as you suggest. The three rows in the format of the index:\n\n| 2026-10-07 | babyblueviper1 | robertolocatelli81-dev | [6034322483](https://github.com/x402-foundation/tsc/issues/4#issuecomment-6034322483) |\n| 2026-10-17 | babyblueviper1 | maximusrufus | [6239932667](https://github.com/x402-foundation/tsc/issues/4#issuecomm"
   },
   {
-   "item": "giskard09/action-ref-conformance",
+   "item": "x402-foundation/tsc#4",
+   "type": "comment",
+   "author": "Tetsurohhori",
+   "at": "2026-12-03T23:18:43Z",
+   "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-7395382361",
+   "text": "@holistis thank you for the index. I checked my 13 rows (10 as runner, 3 addressed to me): the author, the date and the addressee match each linked comment. Four of my comments with an a/b result seem to be missing. Each is on this issue and gives the commit it was run at:\n\n| Date | Runner | To | Comment |\n|---|---|---|---|\n| 2026-10-12 | Tetsurohhori | babyblueviper1 | [6126498724](https://github.com/x402-foundation/tsc/issues/4#issuecomment-6126498724) |\n| 2026-10-12 | Tetsurohhori | babyblueviper1 | [6134569800](https://github.com/x402-foundation/tsc/issues/4#issuecomment-6134569800) |\n| 20"
+  },
+  {
+   "item": "x402-foundation/tsc#4",
+   "type": "comment",
+   "author": "robertolocatelli81-dev",
+   "at": "2026-12-04T02:11:33Z",
+   "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-7398675937",
+   "text": "@holistis thank you for the index. I checked our 14 rows in v0 (13 as runner, 1 addressed to us) and the row addressed to us in your follow-up (6034322483): author, date and addressee match each linked comment. Ten of our comments in this issue that give an a/b result for a run seem to be missing; each names a commit for the run:\n\n| Date | Runner | Addressed to | Comment |\n|---|---|---|---|\n| 2026-09-24 | robertolocatelli81-dev | babyblueviper1 | [5810541362](https://github.com/x402-foundation/tsc/issues/4#issuecomment-5810541362) |\n| 2026-10-06 | robertolocatelli81-dev | babyblueviper1 | [602"
+  },
+  {
+   "item": "Composable-Evidence-Criteria/action-ref-conformance#8",
+   "type": "state",
+   "from": "open",
+   "to": "merged",
+   "url": "https://github.com/Composable-Evidence-Criteria/action-ref-conformance/pull/8"
+  },
+  {
+   "item": "Composable-Evidence-Criteria/action-ref-conformance#8",
+   "type": "review",
+   "author": "magentixai",
+   "at": "2026-12-03T10:06:27Z",
+   "url": "https://github.com/Composable-Evidence-Criteria/action-ref-conformance/pull/8#pullrequestreview-6167589024",
+   "text": "[review: APPROVED] Approving. This matches what we discussed in #7, and `ENGAGEMENTS.md` is a good addition. Clear, light rules should make it easier for anyone to build services on the public corpus, which is what we want.\n\nOptional, and fine as a later edit: link your SERVICES.md from your line in the ties list, so people can find the terms. They are a good example for others to follow.\n"
+  },
+  {
+   "item": "Composable-Evidence-Criteria/action-ref-conformance#8",
+   "type": "comment",
+   "author": "giskard09",
+   "at": "2026-12-03T19:19:53Z",
+   "url": "https://github.com/Composable-Evidence-Criteria/action-ref-conformance/pull/8#issuecomment-7389521372",
+   "text": "Thanks, @magentixai. With your review and @kenneives's, this has the two reviews the file asks for. The merge is waiting on the required DCO check, which has not run on this PR; both commits carry Signed-off-by. I'll take the SERVICES.md link as a separate edit.\n"
+  },
+  {
+   "item": "Composable-Evidence-Criteria/action-ref-conformance",
    "type": "ref_moved",
    "ref": "refs/heads/main",
-   "from": "9fa189f",
-   "to": "f64fe9e",
+   "from": "b4a70b8",
+   "to": "5c0cf54",
    "commits": [
     {
-     "sha": "f64fe9e",
-     "author": "Giskard / Rama",
-     "at": "2026-12-02T15:14:12Z",
-     "msg": "docs(readme): make the verify-impl example fail closed on timestamp grammar (#3)"
+     "sha": "dd32fcd",
+     "author": "giskard09",
+     "at": "2026-10-17T21:49:37Z",
+     "msg": "GOVERNANCE: add Commercial use by committers section, declare Rama QA tie"
+    },
+    {
+     "sha": "d5ddd05",
+     "author": "giskard09",
+     "at": "2026-10-19T19:14:05Z",
+     "msg": "Add ENGAGEMENTS.md, point GOVERNANCE.md to it"
+    },
+    {
+     "sha": "5c0cf54",
+     "author": "giskard09",
+     "at": "2026-12-03T22:30:15Z",
+     "msg": "Merge pull request #8 from Composable-Evidence-Criteria/governance/commercial-use-by-committers"
     }
    ],
    "files": [
     {
-     "file": "README.md",
+     "file": "ENGAGEMENTS.md",
+     "status": "added"
+    },
+    {
+     "file": "GOVERNANCE.md",
      "status": "modified"
     }
    ],
-   "url": "https://github.com/giskard09/action-ref-conformance/compare/9fa189f0dbbaab745f8be64a555ee6f7b11ffd2c...f64fe9eda4a113bb2842c079478ef9a0b4244a0d"
+   "url": "https://github.com/Composable-Evidence-Criteria/action-ref-conformance/compare/b4a70b89963ddc79dd665be56c47be088ba1a64b...5c0cf549052ecb9743c6139ad7ee75455dd0727e"
+  },
+  {
+   "item": "Composable-Evidence-Criteria/action-ref-conformance:GOVERNANCE.md",
+   "type": "file_changed",
+   "from": "05ab3f1",
+   "to": "084fbd6",
+   "url": "https://github.com/Composable-Evidence-Criteria/action-ref-conformance/blob/5c0cf54/GOVERNANCE.md",
+   "diff": {
+    "added": 11,
+    "removed": 0,
+    "lines": [
+     "+- giskard09 (Rama) offers paid conformance-QA engagements running this lab's public corpus against a client's implementation, per issue #7.",
+     "+",
+     "+## Commercial use by committers",
+     "+",
+     "+A committer may offer paid work (an audit, a QA report, a consulting engagement) that runs this lab's public corpus against a third party's implementation. The corpus itself never has a private or cl",
+     "+",
+     "+- A paid report states it was produced by the committer's own business, not by the lab, and does not describe the result as lab-certified, lab-endorsed or LFDT-endorsed.",
+     "+- Any paid result can be reproduced from the public corpus at a pinned commit, without the committer's own tooling.",
+     "+- A test case or criterion that comes out of paid work states so in its origin field (rule 2 above already requires an origin field for every test case).",
+     "+- Recusal covers reviewing, merging, or marking disputed any test case that a paying client's implementation passes or fails \u2014 not only votes in lazy consensus.",
+     "+- Committers keep a public list of paid engagements run against the corpus; the client's name is optional in that list, the fact of the engagement is not. That list lives at [`ENGAGEMENTS.md`](ENGAGE"
+    ]
+   }
+  },
+  {
+   "item": "giskard09/argentum-core#202",
+   "type": "comment",
+   "author": "giskard09",
+   "at": "2026-12-03T19:14:43Z",
+   "url": "https://github.com/giskard09/argentum-core/issues/202#issuecomment-7389378011",
+   "title": "action-ref: a ref minted without a known executor (who minted it, and what agent_id holds)",
+   "text": "Thanks, @arian-gogani.\n\nOne correction first, so the record does not go further than it should. The orphan case has not been filed, and it is not marked disputed: in giskard09/action-ref-conformance#1 I withdrew the disputed marking I had proposed (comment 7286724917). The v1 set pins tag `action-ref-v1.0`, where `agent_id` is \"Stable identifier for the agent (DID, username, or opaque string)\", and `unknown-bypass-actor` is an opaque string under that text. What you concede is semantic, against the later definition of `agent_id` as the executing agent (`action-ref-v2.0`, main and draft-04), no",
+   "source": "user:giskard09"
   }
  ],
  "failures": [],
@@ -78,13 +185,13 @@
    "labels": [
     "tac-meeting-short"
    ],
-   "comments": 294,
-   "updated_at": "2026-12-02T17:18:28Z",
+   "comments": 300,
+   "updated_at": "2026-12-04T02:11:33Z",
    "last_comment": {
-    "author": "babyblueviper1",
-    "at": "2026-12-02T17:18:27Z",
-    "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-7353166965",
-    "text": "Run of the 127 vectors for the x402 acceptance record v0, at `draft-2026-10-27` (SPEC.md, CASES.md and `vectors.json` byte-identical at CNSLabs/x402-acceptance-record `491bd6b9`; `vectors.json` sha256 `8c20c905\u20266ec5`).\n\n- **Checker:** clean-room Python, written from SPEC.md, CASES.md, the vector README and the two pinned upstream texts (offer and receipt at `faa1c694`, `x402ev/1` at PR #3682 `23b5c21`); digests in `INPUTS-SHA256.txt`. No other checker's source, results or notes were opened before the run.\n- **Result:** 127 of 127 on result, conditions, disposition, reason and `policy_refusal`."
+    "author": "robertolocatelli81-dev",
+    "at": "2026-12-04T02:11:33Z",
+    "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-7398675937",
+    "text": "@holistis thank you for the index. I checked our 14 rows in v0 (13 as runner, 1 addressed to us) and the row addressed to us in your follow-up (6034322483): author, date and addressee match each linked comment. Ten of our comments in this issue that give an a/b result for a run seem to be missing; each names a commit for the run:\n\n| Date | Runner | Addressed to | Comment |\n|---|---|---|---|\n| 2026-09-24 | robertolocatelli81-dev | babyblueviper1 | [5810541362](https://github.com/x402-foundation/tsc/issues/4#issuecomment-5810541362) |\n| 2026-10-06 | robertolocatelli81-dev | babyblueviper1 | [602"
    }
   },
   "x402-foundation/x402#2887": {
@@ -131,7 +238,7 @@
    }
   },
   "magentixai/axes": {
-   "checked": "2026-12-03T05:26:16+00:00",
+   "checked": "2026-12-04T05:55:57+00:00",
    "stargazers_count": 1,
    "forks_count": 0,
    "subscribers_count": 0,
@@ -163,12 +270,12 @@
   },
   "Composable-Evidence-Criteria/action-ref-conformance": {
    "main_latest": {
-    "sha": "b4a70b8",
-    "at": "2026-11-16T16:43:01Z",
-    "msg": "Merge pull request #10 from magentixai/magentixai/pair-0001-x402-authority-axes"
+    "sha": "5c0cf54",
+    "at": "2026-12-03T22:30:15Z",
+    "msg": "Merge pull request #8 from Composable-Evidence-Criteria/governance/commercial-use-by-committers"
    },
    "files": {
-    "GOVERNANCE.md": "05ab3f1"
+    "GOVERNANCE.md": "084fbd6"
    },
    "open": {
     "11": {
@@ -184,13 +291,6 @@
      "comments": 2,
      "author": "giskard09",
      "url": "https://github.com/Composable-Evidence-Criteria/action-ref-conformance/issues/9"
-    },
-    "8": {
-     "title": "GOVERNANCE: add Commercial use by committers section, declare Rama QA tie",
-     "pr": true,
-     "comments": 1,
-     "author": "giskard09",
-     "url": "https://github.com/Composable-Evidence-Criteria/action-ref-conformance/pull/8"
     },
     "7": {
      "title": "Heads-up: Rama will offer paid conformance-QA engagements on top of this lab's public corpus",
@@ -225,7 +325,7 @@
   },
   "user:giskard09": {
    "events_seen": 100,
-   "latest_event": "2026-12-02T15:14:12Z"
+   "latest_event": "2026-12-03T22:30:16Z"
   }
  },
  "first_run": false
