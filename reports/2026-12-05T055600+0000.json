@@ -1,0 +1,301 @@
+{
+ "checked_at": "2026-12-05T05:56:00+00:00",
+ "previous_check": "2026-12-04T06:13:49+00:00",
+ "changes": [
+  {
+   "item": "x402-foundation/tsc#4",
+   "type": "comment",
+   "author": "ogasurfproject-jpg",
+   "at": "2026-12-04T07:32:27Z",
+   "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-7404789344",
+   "text": "@holistis thank you for the index. I checked our three rows against the linked comments: runner, date and addressee match each one, and we have no other comment in this issue that reports a run.\n\nTwo of those comments hold more than one run, in case a row should stand for a run rather than a comment. The 4 November one has a run on each suite: CNSLabs acceptance-record at `428fa21f`, 127 of 127, and maximusrufus work-acceptance-record, vectors 01 to 90, at `6bb7d0b9`, 88 of 90. The 5 November one has 19 of 19 on vectors 91 to 109 and a separate run of the same checker over 01 to 109, 109 of 10"
+  },
+  {
+   "item": "x402-foundation/tsc#4",
+   "type": "comment",
+   "author": "holistis",
+   "at": "2026-12-04T12:31:33Z",
+   "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-7411566775",
+   "text": "Index v1 is up: github.com/holistis/x402-run-index\n\nThank you @babyblueviper1, @Tetsurohhori and @robertolocatelli81-dev for checking your rows and for naming the ones that were missing, and @ogasurfproject-jpg for checking yours and for the suggestions below.\n\nWe wrote the rule down first, then read all 301 comments of this issue one by one. A comment is a row when (1) it is on this issue, (2) its author ran the suite and reports that run (a summary, a thanks, or a proposal without a run of its own is not a row), (3) it has a result written a/b or a of b with both numbers at least 2, (4) it n"
+  },
+  {
+   "item": "x402-foundation/tsc#4",
+   "type": "comment",
+   "author": "babyblueviper1",
+   "at": "2026-12-04T12:38:31Z",
+   "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-7411722111",
+   "text": "@holistis checked v1 against our side: 31 rows name us as the runner, and every one of our comments in this issue that reports an a/b figure is either a row or listed in `considered.json`, so nothing of ours is missing.\n\nOn the optional field: yes, and a link only is the right shape. We'd fill it for our rows. For several of them the answer changes how the row reads. On 18 October, for example, our verifier scored 25/28 cold and 28/28 only after vector 26 showed the miss. The README the field would point to records the three misses.\n"
+  },
+  {
+   "item": "x402-foundation/tsc#4",
+   "type": "comment",
+   "author": "holistis",
+   "at": "2026-12-04T12:45:34Z",
+   "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-7411885596",
+   "text": "Thank you for checking all 31, babyblueviper1. The field will be a link only, optional for each row, and we fill it only from links that a runner posts here or in an issue of the repo: one link per row, or one link to the part of a README that covers several rows. We add the field with the first links we get.\n"
+  },
+  {
+   "item": "x402-foundation/tsc#4",
+   "type": "comment",
+   "author": "StillOSdev",
+   "at": "2026-12-04T13:06:56Z",
+   "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-7412391146",
+   "text": "@holistis the rule is right, and v1 reads correctly on our side. Three of\nour runner rows are in, and the two of ours in `considered.json` are\nclassed the way I would class them myself.\n\nClaiming 6138751809 with the pin it was missing, and replaying it rather\nthan asserting it. The run was `stillmarcus24/assurance-run` at\n`1e6ec3dc50`, 2026-10-13T03:28:43Z, 1h45m before that comment. From a\nfresh clone of both repositories today:\n\n    corpus 536681b (46 vectors)   46/46 agree\n    corpus 9f97c49 (47 vectors)   47/47 agree\n    always-accept control         4/46\n    mutation battery              "
+  },
+  {
+   "item": "x402-foundation/tsc#4",
+   "type": "comment",
+   "author": "TKCollective",
+   "at": "2026-12-04T13:51:55Z",
+   "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-7413483874",
+   "text": "@holistis, thanks for putting this together. The three TKCollective rows match what we reported. The note on our October 3 comment is accurate. We ran @babyblueviper1 checker on the corpus we wrote, and you\u2019ve listed their own rerun separately. Looks right from our side."
+  },
+  {
+   "item": "x402-foundation/tsc#4",
+   "type": "comment",
+   "author": "StillOSdev",
+   "at": "2026-12-04T14:07:33Z",
+   "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-7413860204",
+   "text": "Correcting my comment of earlier today, and an older one.\n\nBoth named `stillmarcus24/assurance-run` as the place to replay the\nfigures, and that repository is PRIVATE. Nobody here could open it. The\n2026-10-13 comment has carried the same unreachable path since October and\nI never checked it, so for 52 days those figures rested on my word in the\none thread where that is the thing we are all avoiding.\n\nThe two files the claims actually need are now public, and nothing else is:\nhttps://github.com/StillOSdev/tsc4-runs\n\n`acceptance-record-cold-check.cjs` there is byte-identical to the file the\n202"
+  },
+  {
+   "item": "x402-foundation/tsc#4",
+   "type": "comment",
+   "author": "StillOSdev",
+   "at": "2026-12-04T14:07:39Z",
+   "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-7413862432",
+   "text": "@holistis I read your rule and wrote a second reader of it, because v1's\nchecks being green says the implementation agrees with itself, and nine\nrunners now depend on one classifier.\n\nIt agrees with you on everything a script can decide.\n\n    comments read                   305\n    part 3, a figure a/b or a of b  142\n    part 4, a commit, tag, version  212\n    form pass (parts 3 and 4)       128   upper bound, part 2 not checked\n\n    rows failing form here            0 of 90\n    class C that passes form here    28\n    class B that passes form here     9\n    form pass, not classified         1 "
+  },
+  {
+   "item": "x402-foundation/tsc#4",
+   "type": "comment",
+   "author": "robertolocatelli81-dev",
+   "at": "2026-12-04T14:39:48Z",
+   "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-7414667510",
+   "text": "@holistis thank you for v1 and for reading all 301 comments one by one. We checked it against ours: 24 rows name us as runner, and for each one the body hash, the figures and the pins match the published comment; every other comment of ours with an a/b figure is in considered.json, with reasons we agree with. `node scripts/verify.mjs --online` at 84c98ad gives 90 rows, 0 problems, 0 gaps here, and it does fail when we change one recorded figure in a copy.\n\nClaiming [5884076766](https://github.com/x402-foundation/tsc/issues/4#issuecomment-5884076766) with the pin it lacked: the run was https://"
+  },
+  {
+   "item": "x402-foundation/tsc#4",
+   "type": "comment",
+   "author": "holistis",
+   "at": "2026-12-04T15:08:50Z",
+   "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-7415408905",
+   "text": "Thank you @StillOSdev, @robertolocatelli81-dev, @TKCollective and @babyblueviper1 for checking your rows against your comments. Index v1.1 is up: github.com/holistis/x402-run-index.\n\nEight comments came in after the snapshot, so it now covers 309. Two are rows: 7412391146 (StillOSdev) and 7414667510 (robertolocatelli81-dev). Each gives the pin that an earlier comment lacked and names it in the new comment, which is what the rule asks. The earlier ones, 6138751809 and 5884076766, stay in the list of close ones with a changed reason. We did not replay either run; the index re-ran nothing.\n\nStill"
+  },
+  {
+   "item": "x402-foundation/tsc#4",
+   "type": "comment",
+   "author": "ogasurfproject-jpg",
+   "at": "2026-12-04T16:19:16Z",
+   "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-7417230174",
+   "text": "@holistis thank you for v1 and v1.1. Yes, we would like the field for our three rows. Each of the three comments records, in its own text, when the verdicts were frozen and what we had or had not opened before that, so the links are to those comments:\n\n- 4 November: https://github.com/x402-foundation/tsc/issues/4#issuecomment-6618906442\n- 5 November: https://github.com/x402-foundation/tsc/issues/4#issuecomment-6646673603\n- 10 November: https://github.com/x402-foundation/tsc/issues/4#issuecomment-6765044198\n\nToshikatsu"
+  },
+  {
+   "item": "x402-foundation/tsc#4",
+   "type": "comment",
+   "author": "holistis",
+   "at": "2026-12-04T16:38:31Z",
+   "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-7417733355",
+   "text": "Thank you @ogasurfproject-jpg. Index v1.2 is up: github.com/holistis/x402-run-index.\n\nYour three rows (6618906442, 6646673603, 6765044198) now carry own_statement, with the links you gave. They point at the row comments themselves. The field is a link only: the scripts check that each link is the exact link to a comment of this issue that the index lists and that you wrote. They do not read what it says, and neither INDEX.md nor the README repeats or weighs it.\n\nWe read the three comments. Each one says when the verdicts were frozen, gives a SHA-256 of them and names what had been opened befor"
+  },
+  {
+   "item": "x402-foundation/tsc#4",
+   "type": "comment",
+   "author": "babyblueviper1",
+   "at": "2026-12-04T18:12:00Z",
+   "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-7420062534",
+   "text": "@holistis thank you for v1.2. As offered, here is `own_statement` for our rows. It covers only the rows whose comment says, in its own text, what we had opened before running:\n\n- 6239932667: https://github.com/x402-foundation/tsc/issues/4#issuecomment-6239932667 (written from the README at `d78865c` only; the reference implementation was not opened)\n- 6245277513: https://github.com/x402-foundation/tsc/issues/4#issuecomment-6245277513 (the vectors used as data only; the verifier was not opened)\n- 6321173684: https://github.com/x402-foundation/tsc/issues/4#issuecomment-6321173684 (the reference "
+  },
+  {
+   "item": "x402-foundation/tsc#4",
+   "type": "comment",
+   "author": "holistis",
+   "at": "2026-12-04T18:32:16Z",
+   "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-7420559892",
+   "text": "Thank you @babyblueviper1. Index v1.2.1 is up: github.com/holistis/x402-run-index.\n\nThe five links are in as own_statement, for rows 6239932667, 6245277513, 6321173684, 6459005403 and 6646485643. Each points at the row comment itself, and the scripts checked that each is a comment of this issue that you wrote. The table links them and does not repeat or weigh what they say. The other 26 rows stay empty, as you said. Two comments came in after v1.2, so the snapshot is now 313.\n"
+  }
+ ],
+ "failures": [],
+ "summary": {
+  "LF-Decentralized-Trust/lab-proposals#2": {
+   "title": "[Lab Proposal] recomputable-evidence",
+   "state": "closed",
+   "state_reason": "completed",
+   "labels": [
+    "Approved"
+   ],
+   "comments": 46,
+   "updated_at": "2026-09-24T08:40:46Z",
+   "last_comment": {
+    "author": "ryjones",
+    "at": "2026-09-24T08:40:46Z",
+    "url": "https://github.com/LF-Decentralized-Trust/lab-proposals/issues/2#issuecomment-5810796376",
+    "text": "Approved see #20 "
+   }
+  },
+  "Agent-Authority-Conformance/aps-conformance-suite#121": {
+   "title": "Cross-referencing with a proposed LFDT lab (recomputable-evidence)",
+   "state": "closed",
+   "state_reason": "completed",
+   "labels": [],
+   "comments": 6,
+   "updated_at": "2026-10-20T15:06:35Z",
+   "last_comment": {
+    "author": "source-origin",
+    "at": "2026-10-20T15:06:34Z",
+    "url": "https://github.com/Agent-Authority-Conformance/aps-conformance-suite/issues/121#issuecomment-6294062372",
+    "text": "Tymofii,\r\n\r\nYou closed the loop on two questions in the same thread, and you gave us a\r\ndistinction we have since used more than anything else from that exchange:\r\n*reference by pin, not host*, with criteria marked as authored judgment rather\r\nthan recomputed fact.\r\n\r\nWe used it and did not tell you. Nineteen days. Sorry.\r\n\r\n**Where it landed.** Our rubric header now carries two separate lines, because\r\nyour distinction made it obvious that one line was a lie:\r\n\r\n- `criteria_version` + `pinned_commit` \u2014 what was applied, and the exact bytes\r\n  it was applied from. If the criteria move, the pin"
+   }
+  },
+  "x402-foundation/tsc#4": {
+   "title": "AGENDA TOPIC - Answer the post-settlement accountability scope question and charter an evidence-record working group",
+   "state": "open",
+   "state_reason": null,
+   "labels": [
+    "tac-meeting-short"
+   ],
+   "comments": 314,
+   "updated_at": "2026-12-04T18:32:16Z",
+   "last_comment": {
+    "author": "holistis",
+    "at": "2026-12-04T18:32:16Z",
+    "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-7420559892",
+    "text": "Thank you @babyblueviper1. Index v1.2.1 is up: github.com/holistis/x402-run-index.\n\nThe five links are in as own_statement, for rows 6239932667, 6245277513, 6321173684, 6459005403 and 6646485643. Each points at the row comment itself, and the scripts checked that each is a comment of this issue that you wrote. The table links them and does not repeat or weigh what they say. The other 26 rows stay empty, as you said. Two comments came in after v1.2, so the snapshot is now 313.\n"
+   }
+  },
+  "x402-foundation/x402#2887": {
+   "title": "Correctness/dispute layer as the missing piece downstream of settlement",
+   "state": "open",
+   "state_reason": null,
+   "labels": [],
+   "comments": 288,
+   "updated_at": "2026-11-27T20:11:07Z",
+   "last_comment": {
+    "author": "kemppelinvestments-del",
+    "at": "2026-11-27T20:11:07Z",
+    "url": "https://github.com/x402-foundation/x402/issues/2887#issuecomment-7227256789",
+    "text": "@giskard09 thanks, that's a useful pointer. Naming the hash algorithm in the receipt is cleaner than making verifiers infer it from the job type. We may add a hash_algo field (sha256 | keccak256) to our receipts and criteria docs so an adapter can read the mode directly. Noted that your validator only covers sha256 over RFC 8785.\n\nCarter\nAgentKoin"
+   }
+  },
+  "x402-foundation/x402#3220": {
+   "title": "Add `authority` extension: bounded, offline-verifiable spending mandates",
+   "state": "open",
+   "state_reason": null,
+   "labels": [
+    "specs"
+   ],
+   "comments": 66,
+   "updated_at": "2026-11-17T12:25:50Z",
+   "last_comment": {
+    "author": "Fizzl13",
+    "at": "2026-10-27T21:02:29Z",
+    "url": "https://github.com/x402-foundation/x402/pull/3220#issuecomment-6453477294",
+    "text": "For reference: presign-guard's mandate check already refuses any payment whose nonce isn't exactly B (MANDATE_BINDING_MISMATCH), so composed slots are rejected today. We'll move our paymentId check to the 16..64 floor once the \u00a76 change lands.\n"
+   }
+  },
+  "giskard09/action-ref-conformance": {
+   "refs": {
+    "refs/heads/fix/readme-example-fail-closed": "3e7fd8ba5706d1a0f3cc75358e0d489675ca5a34",
+    "refs/heads/lab-seed": "56e25a8353ba02b76edb072c5bd405b56238bb12",
+    "refs/heads/main": "f64fe9eda4a113bb2842c079478ef9a0b4244a0d",
+    "refs/tags/v1": "2cb873a7bcedd8197ebbf1cb85bc3bff1194d3c0"
+   },
+   "main_latest": {
+    "sha": "f64fe9e",
+    "at": "2026-12-02T15:14:12Z",
+    "msg": "docs(readme): make the verify-impl example fail closed on timestamp grammar (#3)"
+   }
+  },
+  "magentixai/axes": {
+   "checked": "2026-12-05T05:56:00+00:00",
+   "stargazers_count": 1,
+   "forks_count": 0,
+   "subscribers_count": 0,
+   "open_issues_count": 8,
+   "pushed_at": "2026-11-19T23:12:50Z",
+   "issues_tracked": 28
+  },
+  "Composable-Evidence-Criteria/.github": {
+   "main_latest": {
+    "sha": "9945f2c",
+    "at": "2026-09-30T08:29:38Z",
+    "msg": "Update name"
+   },
+   "files": {},
+   "open": {},
+   "issues_tracked": 0
+  },
+  "Composable-Evidence-Criteria/governance": {
+   "main_latest": {
+    "sha": "709573d",
+    "at": "2026-09-30T08:31:12Z",
+    "msg": "Update team names add repo"
+   },
+   "files": {
+    "teams.yaml": "7d9961c"
+   },
+   "open": {},
+   "issues_tracked": 2
+  },
+  "Composable-Evidence-Criteria/action-ref-conformance": {
+   "main_latest": {
+    "sha": "5c0cf54",
+    "at": "2026-12-03T22:30:15Z",
+    "msg": "Merge pull request #8 from Composable-Evidence-Criteria/governance/commercial-use-by-committers"
+   },
+   "files": {
+    "GOVERNANCE.md": "084fbd6"
+   },
+   "open": {
+    "11": {
+     "title": "Proposal: a cross-verification round, open to any spec (first round January 2027)",
+     "pr": false,
+     "comments": 0,
+     "author": "giskard09",
+     "url": "https://github.com/Composable-Evidence-Criteria/action-ref-conformance/issues/11"
+    },
+    "9": {
+     "title": "draft-etcheverry-action-ref-04 published \u2014 Implementation Status section names this lab and AXES",
+     "pr": false,
+     "comments": 2,
+     "author": "giskard09",
+     "url": "https://github.com/Composable-Evidence-Criteria/action-ref-conformance/issues/9"
+    },
+    "7": {
+     "title": "Heads-up: Rama will offer paid conformance-QA engagements on top of this lab's public corpus",
+     "pr": false,
+     "comments": 4,
+     "author": "giskard09",
+     "url": "https://github.com/Composable-Evidence-Criteria/action-ref-conformance/issues/7"
+    },
+    "5": {
+     "title": "Lab communications: LFDT newsletter and meetup proposals, and who speaks for the lab",
+     "pr": false,
+     "comments": 5,
+     "author": "giskard09",
+     "url": "https://github.com/Composable-Evidence-Criteria/action-ref-conformance/issues/5"
+    },
+    "4": {
+     "title": "APS SDK passes the pinned action-ref v1 Action (verify-impl)",
+     "pr": false,
+     "comments": 0,
+     "author": "aeoess",
+     "url": "https://github.com/Composable-Evidence-Criteria/action-ref-conformance/issues/4"
+    },
+    "2": {
+     "title": "Lab name: recomputable-evidence is taken, proposed replacement",
+     "pr": false,
+     "comments": 7,
+     "author": "giskard09",
+     "url": "https://github.com/Composable-Evidence-Criteria/action-ref-conformance/issues/2"
+    }
+   },
+   "issues_tracked": 11
+  },
+  "user:giskard09": {
+   "events_seen": 100,
+   "latest_event": "2026-12-03T22:30:16Z"
+  }
+ },
+ "first_run": false
+}
