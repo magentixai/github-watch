@@ -820,10 +820,10 @@
    "msg": "docs(readme): make the verify-impl example fail closed on timestamp grammar (#3)"
   }
  },
- "last_checked": "2026-12-05T05:56:00+00:00",
+ "last_checked": "2026-12-05T14:37:07+00:00",
  "repos": {
   "magentixai/axes": {
-   "checked": "2026-12-05T05:56:00+00:00",
+   "checked": "2026-12-05T14:37:07+00:00",
    "items": {
     "31": {
      "title": "spec: envelope signature profile axes:envelope_signature_ed25519@1 (D-060)",

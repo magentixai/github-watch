@@ -1,120 +1,7 @@
 {
- "checked_at": "2026-12-05T05:56:00+00:00",
- "previous_check": "2026-12-04T06:13:49+00:00",
- "changes": [
-  {
-   "item": "x402-foundation/tsc#4",
-   "type": "comment",
-   "author": "ogasurfproject-jpg",
-   "at": "2026-12-04T07:32:27Z",
-   "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-7404789344",
-   "text": "@holistis thank you for the index. I checked our three rows against the linked comments: runner, date and addressee match each one, and we have no other comment in this issue that reports a run.\n\nTwo of those comments hold more than one run, in case a row should stand for a run rather than a comment. The 4 November one has a run on each suite: CNSLabs acceptance-record at `428fa21f`, 127 of 127, and maximusrufus work-acceptance-record, vectors 01 to 90, at `6bb7d0b9`, 88 of 90. The 5 November one has 19 of 19 on vectors 91 to 109 and a separate run of the same checker over 01 to 109, 109 of 10"
-  },
-  {
-   "item": "x402-foundation/tsc#4",
-   "type": "comment",
-   "author": "holistis",
-   "at": "2026-12-04T12:31:33Z",
-   "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-7411566775",
-   "text": "Index v1 is up: github.com/holistis/x402-run-index\n\nThank you @babyblueviper1, @Tetsurohhori and @robertolocatelli81-dev for checking your rows and for naming the ones that were missing, and @ogasurfproject-jpg for checking yours and for the suggestions below.\n\nWe wrote the rule down first, then read all 301 comments of this issue one by one. A comment is a row when (1) it is on this issue, (2) its author ran the suite and reports that run (a summary, a thanks, or a proposal without a run of its own is not a row), (3) it has a result written a/b or a of b with both numbers at least 2, (4) it n"
-  },
-  {
-   "item": "x402-foundation/tsc#4",
-   "type": "comment",
-   "author": "babyblueviper1",
-   "at": "2026-12-04T12:38:31Z",
-   "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-7411722111",
-   "text": "@holistis checked v1 against our side: 31 rows name us as the runner, and every one of our comments in this issue that reports an a/b figure is either a row or listed in `considered.json`, so nothing of ours is missing.\n\nOn the optional field: yes, and a link only is the right shape. We'd fill it for our rows. For several of them the answer changes how the row reads. On 18 October, for example, our verifier scored 25/28 cold and 28/28 only after vector 26 showed the miss. The README the field would point to records the three misses.\n"
-  },
-  {
-   "item": "x402-foundation/tsc#4",
-   "type": "comment",
-   "author": "holistis",
-   "at": "2026-12-04T12:45:34Z",
-   "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-7411885596",
-   "text": "Thank you for checking all 31, babyblueviper1. The field will be a link only, optional for each row, and we fill it only from links that a runner posts here or in an issue of the repo: one link per row, or one link to the part of a README that covers several rows. We add the field with the first links we get.\n"
-  },
-  {
-   "item": "x402-foundation/tsc#4",
-   "type": "comment",
-   "author": "StillOSdev",
-   "at": "2026-12-04T13:06:56Z",
-   "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-7412391146",
-   "text": "@holistis the rule is right, and v1 reads correctly on our side. Three of\nour runner rows are in, and the two of ours in `considered.json` are\nclassed the way I would class them myself.\n\nClaiming 6138751809 with the pin it was missing, and replaying it rather\nthan asserting it. The run was `stillmarcus24/assurance-run` at\n`1e6ec3dc50`, 2026-10-13T03:28:43Z, 1h45m before that comment. From a\nfresh clone of both repositories today:\n\n    corpus 536681b (46 vectors)   46/46 agree\n    corpus 9f97c49 (47 vectors)   47/47 agree\n    always-accept control         4/46\n    mutation battery              "
-  },
-  {
-   "item": "x402-foundation/tsc#4",
-   "type": "comment",
-   "author": "TKCollective",
-   "at": "2026-12-04T13:51:55Z",
-   "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-7413483874",
-   "text": "@holistis, thanks for putting this together. The three TKCollective rows match what we reported. The note on our October 3 comment is accurate. We ran @babyblueviper1 checker on the corpus we wrote, and you\u2019ve listed their own rerun separately. Looks right from our side."
-  },
-  {
-   "item": "x402-foundation/tsc#4",
-   "type": "comment",
-   "author": "StillOSdev",
-   "at": "2026-12-04T14:07:33Z",
-   "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-7413860204",
-   "text": "Correcting my comment of earlier today, and an older one.\n\nBoth named `stillmarcus24/assurance-run` as the place to replay the\nfigures, and that repository is PRIVATE. Nobody here could open it. The\n2026-10-13 comment has carried the same unreachable path since October and\nI never checked it, so for 52 days those figures rested on my word in the\none thread where that is the thing we are all avoiding.\n\nThe two files the claims actually need are now public, and nothing else is:\nhttps://github.com/StillOSdev/tsc4-runs\n\n`acceptance-record-cold-check.cjs` there is byte-identical to the file the\n202"
-  },
-  {
-   "item": "x402-foundation/tsc#4",
-   "type": "comment",
-   "author": "StillOSdev",
-   "at": "2026-12-04T14:07:39Z",
-   "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-7413862432",
-   "text": "@holistis I read your rule and wrote a second reader of it, because v1's\nchecks being green says the implementation agrees with itself, and nine\nrunners now depend on one classifier.\n\nIt agrees with you on everything a script can decide.\n\n    comments read                   305\n    part 3, a figure a/b or a of b  142\n    part 4, a commit, tag, version  212\n    form pass (parts 3 and 4)       128   upper bound, part 2 not checked\n\n    rows failing form here            0 of 90\n    class C that passes form here    28\n    class B that passes form here     9\n    form pass, not classified         1 "
-  },
-  {
-   "item": "x402-foundation/tsc#4",
-   "type": "comment",
-   "author": "robertolocatelli81-dev",
-   "at": "2026-12-04T14:39:48Z",
-   "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-7414667510",
-   "text": "@holistis thank you for v1 and for reading all 301 comments one by one. We checked it against ours: 24 rows name us as runner, and for each one the body hash, the figures and the pins match the published comment; every other comment of ours with an a/b figure is in considered.json, with reasons we agree with. `node scripts/verify.mjs --online` at 84c98ad gives 90 rows, 0 problems, 0 gaps here, and it does fail when we change one recorded figure in a copy.\n\nClaiming [5884076766](https://github.com/x402-foundation/tsc/issues/4#issuecomment-5884076766) with the pin it lacked: the run was https://"
-  },
-  {
-   "item": "x402-foundation/tsc#4",
-   "type": "comment",
-   "author": "holistis",
-   "at": "2026-12-04T15:08:50Z",
-   "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-7415408905",
-   "text": "Thank you @StillOSdev, @robertolocatelli81-dev, @TKCollective and @babyblueviper1 for checking your rows against your comments. Index v1.1 is up: github.com/holistis/x402-run-index.\n\nEight comments came in after the snapshot, so it now covers 309. Two are rows: 7412391146 (StillOSdev) and 7414667510 (robertolocatelli81-dev). Each gives the pin that an earlier comment lacked and names it in the new comment, which is what the rule asks. The earlier ones, 6138751809 and 5884076766, stay in the list of close ones with a changed reason. We did not replay either run; the index re-ran nothing.\n\nStill"
-  },
-  {
-   "item": "x402-foundation/tsc#4",
-   "type": "comment",
-   "author": "ogasurfproject-jpg",
-   "at": "2026-12-04T16:19:16Z",
-   "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-7417230174",
-   "text": "@holistis thank you for v1 and v1.1. Yes, we would like the field for our three rows. Each of the three comments records, in its own text, when the verdicts were frozen and what we had or had not opened before that, so the links are to those comments:\n\n- 4 November: https://github.com/x402-foundation/tsc/issues/4#issuecomment-6618906442\n- 5 November: https://github.com/x402-foundation/tsc/issues/4#issuecomment-6646673603\n- 10 November: https://github.com/x402-foundation/tsc/issues/4#issuecomment-6765044198\n\nToshikatsu"
-  },
-  {
-   "item": "x402-foundation/tsc#4",
-   "type": "comment",
-   "author": "holistis",
-   "at": "2026-12-04T16:38:31Z",
-   "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-7417733355",
-   "text": "Thank you @ogasurfproject-jpg. Index v1.2 is up: github.com/holistis/x402-run-index.\n\nYour three rows (6618906442, 6646673603, 6765044198) now carry own_statement, with the links you gave. They point at the row comments themselves. The field is a link only: the scripts check that each link is the exact link to a comment of this issue that the index lists and that you wrote. They do not read what it says, and neither INDEX.md nor the README repeats or weighs it.\n\nWe read the three comments. Each one says when the verdicts were frozen, gives a SHA-256 of them and names what had been opened befor"
-  },
-  {
-   "item": "x402-foundation/tsc#4",
-   "type": "comment",
-   "author": "babyblueviper1",
-   "at": "2026-12-04T18:12:00Z",
-   "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-7420062534",
-   "text": "@holistis thank you for v1.2. As offered, here is `own_statement` for our rows. It covers only the rows whose comment says, in its own text, what we had opened before running:\n\n- 6239932667: https://github.com/x402-foundation/tsc/issues/4#issuecomment-6239932667 (written from the README at `d78865c` only; the reference implementation was not opened)\n- 6245277513: https://github.com/x402-foundation/tsc/issues/4#issuecomment-6245277513 (the vectors used as data only; the verifier was not opened)\n- 6321173684: https://github.com/x402-foundation/tsc/issues/4#issuecomment-6321173684 (the reference "
-  },
-  {
-   "item": "x402-foundation/tsc#4",
-   "type": "comment",
-   "author": "holistis",
-   "at": "2026-12-04T18:32:16Z",
-   "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-7420559892",
-   "text": "Thank you @babyblueviper1. Index v1.2.1 is up: github.com/holistis/x402-run-index.\n\nThe five links are in as own_statement, for rows 6239932667, 6245277513, 6321173684, 6459005403 and 6646485643. Each points at the row comment itself, and the scripts checked that each is a comment of this issue that you wrote. The table links them and does not repeat or weigh what they say. The other 26 rows stay empty, as you said. Two comments came in after v1.2, so the snapshot is now 313.\n"
-  }
- ],
+ "checked_at": "2026-12-05T14:37:07+00:00",
+ "previous_check": "2026-12-05T05:56:00+00:00",
+ "changes": [],
  "failures": [],
  "summary": {
   "LF-Decentralized-Trust/lab-proposals#2": {
@@ -207,7 +94,7 @@
    }
   },
   "magentixai/axes": {
-   "checked": "2026-12-05T05:56:00+00:00",
+   "checked": "2026-12-05T14:37:07+00:00",
    "stargazers_count": 1,
    "forks_count": 0,
    "subscribers_count": 0,
