@@ -93,7 +93,7 @@
    "labels": [
     "tac-meeting-short"
    ],
-   "comments": 314,
+   "comments": 318,
    "comment_ids": [
     5094617711,
     5123484993,
@@ -408,14 +408,18 @@
     7417230174,
     7417733355,
     7420062534,
-    7420559892
+    7420559892,
+    7441892805,
+    7444413127,
+    7445103168,
+    7448096985
    ],
-   "updated_at": "2026-12-04T18:32:16Z",
+   "updated_at": "2026-12-06T00:06:57Z",
    "last_comment": {
-    "author": "holistis",
-    "at": "2026-12-04T18:32:16Z",
-    "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-7420559892",
-    "text": "Thank you @babyblueviper1. Index v1.2.1 is up: github.com/holistis/x402-run-index.\n\nThe five links are in as own_statement, for rows 6239932667, 6245277513, 6321173684, 6459005403 and 6646485643. Each points at the row comment itself, and the scripts checked that each is a comment of this issue that you wrote. The table links them and does not repeat or weigh what they say. The other 26 rows stay empty, as you said. Two comments came in after v1.2, so the snapshot is now 313.\n"
+    "author": "Tetsurohhori",
+    "at": "2026-12-06T00:06:57Z",
+    "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-7448096985",
+    "text": "@holistis thank you for v1.3. Here is `own_statement` for our rows. It covers only the rows whose comment says, in its own text, what we had or had not opened, or already knew, before the run. Each link points at the row comment itself:\n\n- 6126498724: https://github.com/x402-foundation/tsc/issues/4#issuecomment-6126498724 (written from the text; lists the files not opened)\n- 6134569800: https://github.com/x402-foundation/tsc/issues/4#issuecomment-6134569800\n- 6204152019: https://github.com/x402-foundation/tsc/issues/4#issuecomment-6204152019\n- 6244943187: https://github.com/x402-foundation/tsc"
    }
   },
   "x402-foundation/x402#2887": {
@@ -820,10 +824,10 @@
    "msg": "docs(readme): make the verify-impl example fail closed on timestamp grammar (#3)"
   }
  },
- "last_checked": "2026-12-05T14:37:07+00:00",
+ "last_checked": "2026-12-06T05:59:11+00:00",
  "repos": {
   "magentixai/axes": {
-   "checked": "2026-12-05T14:37:07+00:00",
+   "checked": "2026-12-06T05:59:11+00:00",
    "items": {
     "31": {
      "title": "spec: envelope signature profile axes:envelope_signature_ed25519@1 (D-060)",
@@ -1333,6 +1337,21 @@
  },
  "user_events": {
   "giskard09": [
+   "29276107892",
+   "22411844710",
+   "22411787107",
+   "22411635044",
+   "22411515620",
+   "29262910037",
+   "29250950450",
+   "29241057101",
+   "22387661195",
+   "22387639787",
+   "22385308636",
+   "22384726127",
+   "22384558453",
+   "22382698357",
+   "22382614515",
    "22195167776",
    "22175684049",
    "22175588733",
@@ -1417,22 +1436,7 @@
    "21514192928",
    "28419088526",
    "28418949298",
-   "28418670326",
-   "21441388704",
-   "21440365314",
-   "21439539261",
-   "21439361884",
-   "21439233244",
-   "21439145540",
-   "21439046128",
-   "21438948069",
-   "21438876151",
-   "21438661738",
-   "21438482421",
-   "28368328582",
-   "21438412077",
-   "28368104642",
-   "21436118934"
+   "28418670326"
   ]
  }
 }
