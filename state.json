@@ -93,7 +93,7 @@
    "labels": [
     "tac-meeting-short"
    ],
-   "comments": 318,
+   "comments": 320,
    "comment_ids": [
     5094617711,
     5123484993,
@@ -412,14 +412,16 @@
     7441892805,
     7444413127,
     7445103168,
-    7448096985
+    7448096985,
+    7455348131,
+    7456121943
    ],
-   "updated_at": "2026-12-06T00:06:57Z",
+   "updated_at": "2026-12-06T10:48:00Z",
    "last_comment": {
-    "author": "Tetsurohhori",
-    "at": "2026-12-06T00:06:57Z",
-    "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-7448096985",
-    "text": "@holistis thank you for v1.3. Here is `own_statement` for our rows. It covers only the rows whose comment says, in its own text, what we had or had not opened, or already knew, before the run. Each link points at the row comment itself:\n\n- 6126498724: https://github.com/x402-foundation/tsc/issues/4#issuecomment-6126498724 (written from the text; lists the files not opened)\n- 6134569800: https://github.com/x402-foundation/tsc/issues/4#issuecomment-6134569800\n- 6204152019: https://github.com/x402-foundation/tsc/issues/4#issuecomment-6204152019\n- 6244943187: https://github.com/x402-foundation/tsc"
+    "author": "babyblueviper1",
+    "at": "2026-12-06T10:47:59Z",
+    "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-7456121943",
+    "text": "@holistis thank you for v1.3.1. Here is `own_statement` for our rows. It covers only the rows whose comment says, in its own text, what the run was written from or what was not opened. Each link points at the row comment itself:\n\n- 5984471929: https://github.com/x402-foundation/tsc/issues/4#issuecomment-5984471929 (checker written from the table in that thread plus -03 \u00a75.4.2; expectations written by hand from the table)\n- 6352331928: https://github.com/x402-foundation/tsc/issues/4#issuecomment-6352331928 (from the text, reference unopened)\n- 6764598244: https://github.com/x402-foundation/tsc/"
    }
   },
   "x402-foundation/x402#2887": {
@@ -824,10 +826,10 @@
    "msg": "docs(readme): make the verify-impl example fail closed on timestamp grammar (#3)"
   }
  },
- "last_checked": "2026-12-06T05:59:11+00:00",
+ "last_checked": "2026-12-06T14:36:46+00:00",
  "repos": {
   "magentixai/axes": {
-   "checked": "2026-12-06T05:59:11+00:00",
+   "checked": "2026-12-06T14:36:46+00:00",
    "items": {
     "31": {
      "title": "spec: envelope signature profile axes:envelope_signature_ed25519@1 (D-060)",
