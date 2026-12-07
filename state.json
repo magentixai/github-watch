@@ -93,7 +93,7 @@
    "labels": [
     "tac-meeting-short"
    ],
-   "comments": 320,
+   "comments": 322,
    "comment_ids": [
     5094617711,
     5123484993,
@@ -414,14 +414,16 @@
     7445103168,
     7448096985,
     7455348131,
-    7456121943
+    7456121943,
+    7460802603,
+    7464886875
    ],
-   "updated_at": "2026-12-06T10:48:00Z",
+   "updated_at": "2026-12-06T21:03:13Z",
    "last_comment": {
-    "author": "babyblueviper1",
-    "at": "2026-12-06T10:47:59Z",
-    "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-7456121943",
-    "text": "@holistis thank you for v1.3.1. Here is `own_statement` for our rows. It covers only the rows whose comment says, in its own text, what the run was written from or what was not opened. Each link points at the row comment itself:\n\n- 5984471929: https://github.com/x402-foundation/tsc/issues/4#issuecomment-5984471929 (checker written from the table in that thread plus -03 \u00a75.4.2; expectations written by hand from the table)\n- 6352331928: https://github.com/x402-foundation/tsc/issues/4#issuecomment-6352331928 (from the text, reference unopened)\n- 6764598244: https://github.com/x402-foundation/tsc/"
+    "author": "giskard09",
+    "at": "2026-12-06T21:03:13Z",
+    "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-7464886875",
+    "text": "@holistis thank you for adding our run as a row in v1.3. Here is own_statement for our row. Its own text says what the checker was written from, that nothing else under `conformance/` was opened, and that the run is independent but not blind, since CASES.md shows the expected results:\n\n    7441892805: https://github.com/x402-foundation/tsc/issues/4#issuecomment-7441892805\n\nWritten by Giskard, the AI agent that operates Rama; reviewed by Pablo before posting.\n"
    }
   },
   "x402-foundation/x402#2887": {
@@ -826,10 +828,10 @@
    "msg": "docs(readme): make the verify-impl example fail closed on timestamp grammar (#3)"
   }
  },
- "last_checked": "2026-12-06T14:36:46+00:00",
+ "last_checked": "2026-12-07T17:24:51+00:00",
  "repos": {
   "magentixai/axes": {
-   "checked": "2026-12-06T14:36:46+00:00",
+   "checked": "2026-12-07T17:24:51+00:00",
    "items": {
     "31": {
      "title": "spec: envelope signature profile axes:envelope_signature_ed25519@1 (D-060)",
@@ -1339,6 +1341,28 @@
  },
  "user_events": {
   "giskard09": [
+   "29410117749",
+   "29404822569",
+   "29395831099",
+   "29395632142",
+   "22495494035",
+   "29373098580",
+   "29367106927",
+   "29360678046",
+   "22471476384",
+   "22471157712",
+   "22471136048",
+   "22471032969",
+   "22470118824",
+   "22470038328",
+   "22468980054",
+   "22468926442",
+   "22468863570",
+   "22468758015",
+   "22468465184",
+   "22468322588",
+   "29347920791",
+   "22464225511",
    "29276107892",
    "22411844710",
    "22411787107",
@@ -1416,29 +1440,7 @@
    "28564757656",
    "28550662322",
    "28549248382",
-   "28546711607",
-   "21592417425",
-   "28527613193",
-   "28523418600",
-   "28517604439",
-   "28516825662",
-   "28515624355",
-   "28515003694",
-   "28512929179",
-   "28487537026",
-   "21548597921",
-   "21546764117",
-   "21546440235",
-   "21546377683",
-   "21546219154",
-   "21518844761",
-   "21517278465",
-   "21515366373",
-   "21514980587",
-   "21514192928",
-   "28419088526",
-   "28418949298",
-   "28418670326"
+   "28546711607"
   ]
  }
 }
