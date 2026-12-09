@@ -93,7 +93,7 @@
    "labels": [
     "tac-meeting-short"
    ],
-   "comments": 322,
+   "comments": 321,
    "comment_ids": [
     5094617711,
     5123484993,
@@ -101,7 +101,6 @@
     5167591571,
     5196144852,
     5319694689,
-    5333255626,
     5333346956,
     5342013688,
     5343750893,
@@ -828,10 +827,10 @@
    "msg": "docs(readme): make the verify-impl example fail closed on timestamp grammar (#3)"
   }
  },
- "last_checked": "2026-12-08T16:59:53+00:00",
+ "last_checked": "2026-12-09T19:15:30+00:00",
  "repos": {
   "magentixai/axes": {
-   "checked": "2026-12-08T16:59:53+00:00",
+   "checked": "2026-12-09T19:15:30+00:00",
    "items": {
     "31": {
      "title": "spec: envelope signature profile axes:envelope_signature_ed25519@1 (D-060)",
@@ -1183,19 +1182,19 @@
      "title": "pairs/0002: an APS AuthorityDelegationV1 chain carried as AMEP evidence (#12)",
      "state": "open",
      "pr": true,
-     "comments": 4,
+     "comments": 5,
      "author": "stafordtituss",
      "url": "https://github.com/Composable-Evidence-Criteria/action-ref-conformance/pull/14",
-     "updated_at": "2026-12-08T01:37:07Z"
+     "updated_at": "2026-12-09T16:14:20Z"
     },
     "13": {
      "title": "rounds: README for cross-verification round 2027-01 (#11)",
-     "state": "open",
+     "state": "merged",
      "pr": true,
-     "comments": 0,
+     "comments": 1,
      "author": "giskard09",
      "url": "https://github.com/Composable-Evidence-Criteria/action-ref-conformance/pull/13",
-     "updated_at": "2026-12-07T23:05:20Z"
+     "updated_at": "2026-12-08T22:04:48Z"
     },
     "12": {
      "title": "Proposed pair 0002: APS AuthorityDelegationV1 chain carried as AMEP evidence",
@@ -1353,6 +1352,9 @@
     7501320650,
     7501825658,
     7502153023,
+    7531705204,
+    7550214834,
+    6250126806,
     5912385778,
     5575147447,
     5576576581,
@@ -1363,11 +1365,11 @@
     5386327852,
     5392631283
    ],
-   "main_sha": "5c0cf549052ecb9743c6139ad7ee75455dd0727e",
+   "main_sha": "84bec0f0ba7912b0067ab903bd85710a0eb8a307",
    "main_latest": {
-    "sha": "5c0cf54",
-    "at": "2026-12-03T22:30:15Z",
-    "msg": "Merge pull request #8 from Composable-Evidence-Criteria/governance/commercial-use-by-committers"
+    "sha": "84bec0f",
+    "at": "2026-12-08T22:04:45Z",
+    "msg": "Merge pull request #13 from Composable-Evidence-Criteria/rounds/2027-01-readme"
    },
    "files": {
     "GOVERNANCE.md": "084fbd60627cc7c5702e343b19eafa4e42d0354e"
@@ -1376,6 +1378,35 @@
  },
  "user_events": {
   "giskard09": [
+   "29635032360",
+   "29633424831",
+   "29627870776",
+   "22839895799",
+   "22816439695",
+   "22813996741",
+   "22813511712",
+   "22813241892",
+   "22812382317",
+   "22811639521",
+   "22811278636",
+   "22810143850",
+   "29591121327",
+   "29581018217",
+   "29566037392",
+   "29562378428",
+   "22745813544",
+   "22744612945",
+   "22744600186",
+   "29551045123",
+   "22739128652",
+   "22738933858",
+   "29547205883",
+   "22738012648",
+   "22735619648",
+   "29541944273",
+   "29540377331",
+   "29539558606",
+   "29538025019",
    "22703660221",
    "22702858018",
    "22702569920",
@@ -1446,36 +1477,7 @@
    "21920585449",
    "21918932622",
    "28837127184",
-   "28836997338",
-   "21866230455",
-   "21865420430",
-   "21865280121",
-   "21864904692",
-   "28823388395",
-   "28789596868",
-   "21806377798",
-   "21804468650",
-   "21804181018",
-   "28767264194",
-   "21770535714",
-   "21763245475",
-   "21762332674",
-   "21762330918",
-   "21761576882",
-   "21761476197",
-   "21759822604",
-   "21754418473",
-   "21737626786",
-   "21736060225",
-   "21736057255",
-   "21736040899",
-   "28725395569",
-   "28718537714",
-   "28710116239",
-   "28709976226",
-   "28698497398",
-   "21659108300",
-   "21658045699"
+   "28836997338"
   ]
  }
 }
