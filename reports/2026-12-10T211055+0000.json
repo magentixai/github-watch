@@ -1,0 +1,323 @@
+{
+ "checked_at": "2026-12-10T21:10:55+00:00",
+ "previous_check": "2026-12-09T19:15:30+00:00",
+ "changes": [
+  {
+   "item": "Composable-Evidence-Criteria/action-ref-conformance#14",
+   "type": "state",
+   "from": "open",
+   "to": "merged",
+   "url": "https://github.com/Composable-Evidence-Criteria/action-ref-conformance/pull/14"
+  },
+  {
+   "item": "Composable-Evidence-Criteria/action-ref-conformance",
+   "type": "ref_moved",
+   "ref": "refs/heads/main",
+   "from": "84bec0f",
+   "to": "02d67fe",
+   "commits": [
+    {
+     "sha": "d8ae231",
+     "author": "stafordtituss",
+     "at": "2026-12-08T00:36:54Z",
+     "msg": "pairs/0002: an APS AuthorityDelegationV1 chain carried as AMEP evidence (#12)"
+    },
+    {
+     "sha": "f095511",
+     "author": "stafordtituss",
+     "at": "2026-12-08T00:58:57Z",
+     "msg": "pairs/0002: kenneives's rerun and review notes (pinned keys, single-fault neg_0009, limits)"
+    },
+    {
+     "sha": "dc47f08",
+     "author": "stafordtituss",
+     "at": "2026-12-08T01:04:08Z",
+     "msg": "Delete pairs/0002-aps-delegation-amep-evidence/__pycache__/verify.cpython-311.pyc"
+    },
+    {
+     "sha": "77a1c80",
+     "author": "stafordtituss",
+     "at": "2026-12-09T16:14:08Z",
+     "msg": "pairs/0002: step 0 says differing keys are malformed_input (kenneives's note)"
+    },
+    {
+     "sha": "f3b4bd2",
+     "author": "stafordtituss",
+     "at": "2026-12-09T16:14:08Z",
+     "msg": "pairs/0002: record kenneives's rerun at dc47f08"
+    },
+    {
+     "sha": "02d67fe",
+     "author": "giskard09",
+     "at": "2026-12-09T21:04:50Z",
+     "msg": "Merge pull request #14 from stafordtituss/pair-0002-aps-amep"
+    }
+   ],
+   "files": [
+    {
+     "file": "pairs/0002-aps-delegation-amep-evidence/MANIFEST.json",
+     "status": "added"
+    },
+    {
+     "file": "pairs/0002-aps-delegation-amep-evidence/README.md",
+     "status": "added"
+    },
+    {
+     "file": "pairs/0002-aps-delegation-amep-evidence/amep-keys.json",
+     "status": "added"
+    },
+    {
+     "file": "pairs/0002-aps-delegation-amep-evidence/generate.mjs",
+     "status": "added"
+    },
+    {
+     "file": "pairs/0002-aps-delegation-amep-evidence/vectors/neg_0004-carrier-adds-an-action.json",
+     "status": "added"
+    },
+    {
+     "file": "pairs/0002-aps-delegation-amep-evidence/vectors/neg_0005-carrier-extends-exp.json",
+     "status": "added"
+    },
+    {
+     "file": "pairs/0002-aps-delegation-amep-evidence/vectors/neg_0006-carrier-starts-earlier.json",
+     "status": "added"
+    },
+    {
+     "file": "pairs/0002-aps-delegation-amep-evidence/vectors/neg_0007-carrier-adds-depth.json",
+     "status": "added"
+    },
+    {
+     "file": "pairs/0002-aps-delegation-amep-evidence/vectors/neg_0008-reference-does-not-recompute.json",
+     "status": "added"
+    },
+    {
+     "file": "pairs/0002-aps-delegation-amep-evidence/vectors/neg_0009-aps-member-altered-after-signing.json",
+     "status": "added"
+    },
+    {
+     "file": "pairs/0002-aps-delegation-amep-evidence/vectors/neg_0010-parent-link-skips-a-member.json",
+     "status": "added"
+    },
+    {
+     "file": "pairs/0002-aps-delegation-amep-evidence/vectors/neg_0011-middle-member-omitted.json",
+     "status": "added"
+    },
+    {
+     "file": "pairs/0002-aps-delegation-amep-evidence/vectors/pos_0001-coherent-carrier.json",
+     "status": "added"
+    },
+    {
+     "file": "pairs/0002-aps-delegation-amep-evidence/vectors/pos_0002-coherent-carrier-root-revoked.json",
+     "status": "added"
+    },
+    {
+     "file": "pairs/0002-aps-delegation-amep-evidence/vectors/pos_0003-carrier-narrows-window.json",
+     "status": "added"
+    },
+    {
+     "file": "pairs/0002-aps-delegation-amep-evidence/vendor/aac-aps-conformance-suite-d9ede57/chain.json",
+     "status": "added"
+    },
+    {
+     "file": "pairs/0002-aps-delegation-amep-evidence/verify.py",
+     "status": "added"
+    },
+    {
+     "file": "pairs/README.md",
+     "status": "modified"
+    }
+   ],
+   "url": "https://github.com/Composable-Evidence-Criteria/action-ref-conformance/compare/84bec0f0ba7912b0067ab903bd85710a0eb8a307...02d67fe216441f15074dc9376f28517290d982ee"
+  }
+ ],
+ "failures": [],
+ "summary": {
+  "LF-Decentralized-Trust/lab-proposals#2": {
+   "title": "[Lab Proposal] recomputable-evidence",
+   "state": "closed",
+   "state_reason": "completed",
+   "labels": [
+    "Approved"
+   ],
+   "comments": 46,
+   "updated_at": "2026-09-24T08:40:46Z",
+   "last_comment": {
+    "author": "ryjones",
+    "at": "2026-09-24T08:40:46Z",
+    "url": "https://github.com/LF-Decentralized-Trust/lab-proposals/issues/2#issuecomment-5810796376",
+    "text": "Approved see #20 "
+   }
+  },
+  "Agent-Authority-Conformance/aps-conformance-suite#121": {
+   "title": "Cross-referencing with a proposed LFDT lab (recomputable-evidence)",
+   "state": "closed",
+   "state_reason": "completed",
+   "labels": [],
+   "comments": 6,
+   "updated_at": "2026-10-20T15:06:35Z",
+   "last_comment": {
+    "author": "source-origin",
+    "at": "2026-10-20T15:06:34Z",
+    "url": "https://github.com/Agent-Authority-Conformance/aps-conformance-suite/issues/121#issuecomment-6294062372",
+    "text": "Tymofii,\r\n\r\nYou closed the loop on two questions in the same thread, and you gave us a\r\ndistinction we have since used more than anything else from that exchange:\r\n*reference by pin, not host*, with criteria marked as authored judgment rather\r\nthan recomputed fact.\r\n\r\nWe used it and did not tell you. Nineteen days. Sorry.\r\n\r\n**Where it landed.** Our rubric header now carries two separate lines, because\r\nyour distinction made it obvious that one line was a lie:\r\n\r\n- `criteria_version` + `pinned_commit` \u2014 what was applied, and the exact bytes\r\n  it was applied from. If the criteria move, the pin"
+   }
+  },
+  "x402-foundation/tsc#4": {
+   "title": "AGENDA TOPIC - Answer the post-settlement accountability scope question and charter an evidence-record working group",
+   "state": "open",
+   "state_reason": null,
+   "labels": [
+    "tac-meeting-short"
+   ],
+   "comments": 321,
+   "updated_at": "2026-12-06T21:03:13Z",
+   "last_comment": {
+    "author": "giskard09",
+    "at": "2026-12-06T21:03:13Z",
+    "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-7464886875",
+    "text": "@holistis thank you for adding our run as a row in v1.3. Here is own_statement for our row. Its own text says what the checker was written from, that nothing else under `conformance/` was opened, and that the run is independent but not blind, since CASES.md shows the expected results:\n\n    7441892805: https://github.com/x402-foundation/tsc/issues/4#issuecomment-7441892805\n\nWritten by Giskard, the AI agent that operates Rama; reviewed by Pablo before posting.\n"
+   }
+  },
+  "x402-foundation/x402#2887": {
+   "title": "Correctness/dispute layer as the missing piece downstream of settlement",
+   "state": "open",
+   "state_reason": null,
+   "labels": [],
+   "comments": 288,
+   "updated_at": "2026-11-27T20:11:07Z",
+   "last_comment": {
+    "author": "kemppelinvestments-del",
+    "at": "2026-11-27T20:11:07Z",
+    "url": "https://github.com/x402-foundation/x402/issues/2887#issuecomment-7227256789",
+    "text": "@giskard09 thanks, that's a useful pointer. Naming the hash algorithm in the receipt is cleaner than making verifiers infer it from the job type. We may add a hash_algo field (sha256 | keccak256) to our receipts and criteria docs so an adapter can read the mode directly. Noted that your validator only covers sha256 over RFC 8785.\n\nCarter\nAgentKoin"
+   }
+  },
+  "x402-foundation/x402#3220": {
+   "title": "Add `authority` extension: bounded, offline-verifiable spending mandates",
+   "state": "open",
+   "state_reason": null,
+   "labels": [
+    "specs"
+   ],
+   "comments": 66,
+   "updated_at": "2026-11-17T12:25:50Z",
+   "last_comment": {
+    "author": "Fizzl13",
+    "at": "2026-10-27T21:02:29Z",
+    "url": "https://github.com/x402-foundation/x402/pull/3220#issuecomment-6453477294",
+    "text": "For reference: presign-guard's mandate check already refuses any payment whose nonce isn't exactly B (MANDATE_BINDING_MISMATCH), so composed slots are rejected today. We'll move our paymentId check to the 16..64 floor once the \u00a76 change lands.\n"
+   }
+  },
+  "giskard09/action-ref-conformance": {
+   "refs": {
+    "refs/heads/fix/readme-example-fail-closed": "3e7fd8ba5706d1a0f3cc75358e0d489675ca5a34",
+    "refs/heads/lab-seed": "56e25a8353ba02b76edb072c5bd405b56238bb12",
+    "refs/heads/main": "f64fe9eda4a113bb2842c079478ef9a0b4244a0d",
+    "refs/tags/v1": "2cb873a7bcedd8197ebbf1cb85bc3bff1194d3c0"
+   },
+   "main_latest": {
+    "sha": "f64fe9e",
+    "at": "2026-12-02T15:14:12Z",
+    "msg": "docs(readme): make the verify-impl example fail closed on timestamp grammar (#3)"
+   }
+  },
+  "magentixai/axes": {
+   "checked": "2026-12-10T21:10:55+00:00",
+   "stargazers_count": 1,
+   "forks_count": 0,
+   "subscribers_count": 0,
+   "open_issues_count": 8,
+   "pushed_at": "2026-11-19T23:12:50Z",
+   "issues_tracked": 28
+  },
+  "Composable-Evidence-Criteria/.github": {
+   "main_latest": {
+    "sha": "9945f2c",
+    "at": "2026-09-30T08:29:38Z",
+    "msg": "Update name"
+   },
+   "files": {},
+   "open": {},
+   "issues_tracked": 0
+  },
+  "Composable-Evidence-Criteria/governance": {
+   "main_latest": {
+    "sha": "709573d",
+    "at": "2026-09-30T08:31:12Z",
+    "msg": "Update team names add repo"
+   },
+   "files": {
+    "teams.yaml": "7d9961c"
+   },
+   "open": {},
+   "issues_tracked": 2
+  },
+  "Composable-Evidence-Criteria/action-ref-conformance": {
+   "main_latest": {
+    "sha": "02d67fe",
+    "at": "2026-12-09T21:04:50Z",
+    "msg": "Merge pull request #14 from stafordtituss/pair-0002-aps-amep"
+   },
+   "files": {
+    "GOVERNANCE.md": "084fbd6"
+   },
+   "open": {
+    "12": {
+     "title": "Proposed pair 0002: APS AuthorityDelegationV1 chain carried as AMEP evidence",
+     "pr": false,
+     "comments": 2,
+     "author": "stafordtituss",
+     "url": "https://github.com/Composable-Evidence-Criteria/action-ref-conformance/issues/12"
+    },
+    "11": {
+     "title": "Proposal: a cross-verification round, open to any spec (first round January 2027)",
+     "pr": false,
+     "comments": 2,
+     "author": "giskard09",
+     "url": "https://github.com/Composable-Evidence-Criteria/action-ref-conformance/issues/11"
+    },
+    "9": {
+     "title": "draft-etcheverry-action-ref-04 published \u2014 Implementation Status section names this lab and AXES",
+     "pr": false,
+     "comments": 2,
+     "author": "giskard09",
+     "url": "https://github.com/Composable-Evidence-Criteria/action-ref-conformance/issues/9"
+    },
+    "7": {
+     "title": "Heads-up: Rama will offer paid conformance-QA engagements on top of this lab's public corpus",
+     "pr": false,
+     "comments": 4,
+     "author": "giskard09",
+     "url": "https://github.com/Composable-Evidence-Criteria/action-ref-conformance/issues/7"
+    },
+    "5": {
+     "title": "Lab communications: LFDT newsletter and meetup proposals, and who speaks for the lab",
+     "pr": false,
+     "comments": 5,
+     "author": "giskard09",
+     "url": "https://github.com/Composable-Evidence-Criteria/action-ref-conformance/issues/5"
+    },
+    "4": {
+     "title": "APS SDK passes the pinned action-ref v1 Action (verify-impl)",
+     "pr": false,
+     "comments": 0,
+     "author": "aeoess",
+     "url": "https://github.com/Composable-Evidence-Criteria/action-ref-conformance/issues/4"
+    },
+    "2": {
+     "title": "Lab name: recomputable-evidence is taken, proposed replacement",
+     "pr": false,
+     "comments": 7,
+     "author": "giskard09",
+     "url": "https://github.com/Composable-Evidence-Criteria/action-ref-conformance/issues/2"
+    }
+   },
+   "issues_tracked": 14
+  },
+  "user:giskard09": {
+   "events_seen": 100,
+   "latest_event": "2026-12-09T15:44:52Z"
+  }
+ },
+ "first_run": false
+}

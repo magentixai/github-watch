@@ -827,10 +827,10 @@
    "msg": "docs(readme): make the verify-impl example fail closed on timestamp grammar (#3)"
   }
  },
- "last_checked": "2026-12-09T19:15:30+00:00",
+ "last_checked": "2026-12-10T21:10:55+00:00",
  "repos": {
   "magentixai/axes": {
-   "checked": "2026-12-09T19:15:30+00:00",
+   "checked": "2026-12-10T21:10:55+00:00",
    "items": {
     "31": {
      "title": "spec: envelope signature profile axes:envelope_signature_ed25519@1 (D-060)",
@@ -1180,12 +1180,12 @@
    "items": {
     "14": {
      "title": "pairs/0002: an APS AuthorityDelegationV1 chain carried as AMEP evidence (#12)",
-     "state": "open",
+     "state": "merged",
      "pr": true,
      "comments": 5,
      "author": "stafordtituss",
      "url": "https://github.com/Composable-Evidence-Criteria/action-ref-conformance/pull/14",
-     "updated_at": "2026-12-09T16:14:20Z"
+     "updated_at": "2026-12-09T21:04:51Z"
     },
     "13": {
      "title": "rounds: README for cross-verification round 2027-01 (#11)",
@@ -1365,11 +1365,11 @@
     5386327852,
     5392631283
    ],
-   "main_sha": "84bec0f0ba7912b0067ab903bd85710a0eb8a307",
+   "main_sha": "02d67fe216441f15074dc9376f28517290d982ee",
    "main_latest": {
-    "sha": "84bec0f",
-    "at": "2026-12-08T22:04:45Z",
-    "msg": "Merge pull request #13 from Composable-Evidence-Criteria/rounds/2027-01-readme"
+    "sha": "02d67fe",
+    "at": "2026-12-09T21:04:50Z",
+    "msg": "Merge pull request #14 from stafordtituss/pair-0002-aps-amep"
    },
    "files": {
     "GOVERNANCE.md": "084fbd60627cc7c5702e343b19eafa4e42d0354e"
@@ -1378,6 +1378,13 @@
  },
  "user_events": {
   "giskard09": [
+   "29705849786",
+   "29700634194",
+   "29673023314",
+   "29672727364",
+   "29664944209",
+   "29661701203",
+   "29661382229",
    "29635032360",
    "29633424831",
    "29627870776",
@@ -1470,14 +1477,7 @@
    "22175120138",
    "29015470602",
    "22017096768",
-   "22017010487",
-   "28925587161",
-   "28906273822",
-   "21926513267",
-   "21920585449",
-   "21918932622",
-   "28837127184",
-   "28836997338"
+   "22017010487"
   ]
  }
 }

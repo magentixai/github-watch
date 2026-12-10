@@ -1,160 +1,133 @@
 {
- "checked_at": "2026-12-09T19:15:30+00:00",
- "previous_check": "2026-12-08T16:59:53+00:00",
+ "checked_at": "2026-12-10T21:10:55+00:00",
+ "previous_check": "2026-12-09T19:15:30+00:00",
  "changes": [
   {
-   "item": "Composable-Evidence-Criteria/action-ref-conformance#13",
+   "item": "Composable-Evidence-Criteria/action-ref-conformance#14",
    "type": "state",
    "from": "open",
    "to": "merged",
-   "url": "https://github.com/Composable-Evidence-Criteria/action-ref-conformance/pull/13"
-  },
-  {
-   "item": "Composable-Evidence-Criteria/action-ref-conformance#13",
-   "type": "comment",
-   "author": "giskard09",
-   "at": "2026-12-08T21:24:04Z",
-   "url": "https://github.com/Composable-Evidence-Criteria/action-ref-conformance/pull/13#issuecomment-7531705204",
-   "text": "@kenneives @magentixai @azender1, this needs a review from one of you before it can merge, as the description says: I wrote it, so I shouldn't be the one to approve it. Submissions open on January 4, so a merge this week gives participants a few weeks to prepare. If you'd change anything, say so here and I'll apply it in this PR.\n"
-  },
-  {
-   "item": "Composable-Evidence-Criteria/action-ref-conformance#13",
-   "type": "review",
-   "author": "kenneives",
-   "at": "2026-12-08T21:48:51Z",
-   "url": "https://github.com/Composable-Evidence-Criteria/action-ref-conformance/pull/13#pullrequestreview-6250126806",
-   "text": "[review: APPROVED] Reviewed. The rules match GOVERNANCE.md (rules 2\u20134 and \"What the lab does not do\"), and rule 3's labels match AAC's CONTRIBUTING.md at d9ede57, including the own-implementation case in the example. Approving."
-  },
-  {
-   "item": "Composable-Evidence-Criteria/action-ref-conformance#14",
-   "type": "comment",
-   "author": "giskard09",
-   "at": "2026-12-09T11:57:34Z",
-   "url": "https://github.com/Composable-Evidence-Criteria/action-ref-conformance/pull/14#issuecomment-7550214834",
-   "text": "@stafordtituss the DCO check is what blocks this: 55ec3a7 and c26ace4 have no Signed-off-by line; `git rebase --signoff HEAD~2` and a force-push should do it. Once they carry one, GOVERNANCE rule 1 is met: kenneives reran the pair at dc47f08 from the published bytes, and compared with dc47f08, the two later commits change only the pair's README (the step 0 sentence and the Runs table); the vectors, MANIFEST.json and verify.py are unchanged. I'll merge after DCO passes unless another committer objects."
+   "url": "https://github.com/Composable-Evidence-Criteria/action-ref-conformance/pull/14"
   },
   {
    "item": "Composable-Evidence-Criteria/action-ref-conformance",
    "type": "ref_moved",
    "ref": "refs/heads/main",
-   "from": "5c0cf54",
-   "to": "84bec0f",
+   "from": "84bec0f",
+   "to": "02d67fe",
    "commits": [
     {
-     "sha": "671058d",
-     "author": "giskard09",
-     "at": "2026-12-07T23:05:16Z",
-     "msg": "rounds: add README for cross-verification round 2027-01 (#11)"
+     "sha": "d8ae231",
+     "author": "stafordtituss",
+     "at": "2026-12-08T00:36:54Z",
+     "msg": "pairs/0002: an APS AuthorityDelegationV1 chain carried as AMEP evidence (#12)"
     },
     {
-     "sha": "84bec0f",
+     "sha": "f095511",
+     "author": "stafordtituss",
+     "at": "2026-12-08T00:58:57Z",
+     "msg": "pairs/0002: kenneives's rerun and review notes (pinned keys, single-fault neg_0009, limits)"
+    },
+    {
+     "sha": "dc47f08",
+     "author": "stafordtituss",
+     "at": "2026-12-08T01:04:08Z",
+     "msg": "Delete pairs/0002-aps-delegation-amep-evidence/__pycache__/verify.cpython-311.pyc"
+    },
+    {
+     "sha": "77a1c80",
+     "author": "stafordtituss",
+     "at": "2026-12-09T16:14:08Z",
+     "msg": "pairs/0002: step 0 says differing keys are malformed_input (kenneives's note)"
+    },
+    {
+     "sha": "f3b4bd2",
+     "author": "stafordtituss",
+     "at": "2026-12-09T16:14:08Z",
+     "msg": "pairs/0002: record kenneives's rerun at dc47f08"
+    },
+    {
+     "sha": "02d67fe",
      "author": "giskard09",
-     "at": "2026-12-08T22:04:45Z",
-     "msg": "Merge pull request #13 from Composable-Evidence-Criteria/rounds/2027-01-readme"
+     "at": "2026-12-09T21:04:50Z",
+     "msg": "Merge pull request #14 from stafordtituss/pair-0002-aps-amep"
     }
    ],
    "files": [
     {
-     "file": "rounds/2027-01/README.md",
+     "file": "pairs/0002-aps-delegation-amep-evidence/MANIFEST.json",
      "status": "added"
+    },
+    {
+     "file": "pairs/0002-aps-delegation-amep-evidence/README.md",
+     "status": "added"
+    },
+    {
+     "file": "pairs/0002-aps-delegation-amep-evidence/amep-keys.json",
+     "status": "added"
+    },
+    {
+     "file": "pairs/0002-aps-delegation-amep-evidence/generate.mjs",
+     "status": "added"
+    },
+    {
+     "file": "pairs/0002-aps-delegation-amep-evidence/vectors/neg_0004-carrier-adds-an-action.json",
+     "status": "added"
+    },
+    {
+     "file": "pairs/0002-aps-delegation-amep-evidence/vectors/neg_0005-carrier-extends-exp.json",
+     "status": "added"
+    },
+    {
+     "file": "pairs/0002-aps-delegation-amep-evidence/vectors/neg_0006-carrier-starts-earlier.json",
+     "status": "added"
+    },
+    {
+     "file": "pairs/0002-aps-delegation-amep-evidence/vectors/neg_0007-carrier-adds-depth.json",
+     "status": "added"
+    },
+    {
+     "file": "pairs/0002-aps-delegation-amep-evidence/vectors/neg_0008-reference-does-not-recompute.json",
+     "status": "added"
+    },
+    {
+     "file": "pairs/0002-aps-delegation-amep-evidence/vectors/neg_0009-aps-member-altered-after-signing.json",
+     "status": "added"
+    },
+    {
+     "file": "pairs/0002-aps-delegation-amep-evidence/vectors/neg_0010-parent-link-skips-a-member.json",
+     "status": "added"
+    },
+    {
+     "file": "pairs/0002-aps-delegation-amep-evidence/vectors/neg_0011-middle-member-omitted.json",
+     "status": "added"
+    },
+    {
+     "file": "pairs/0002-aps-delegation-amep-evidence/vectors/pos_0001-coherent-carrier.json",
+     "status": "added"
+    },
+    {
+     "file": "pairs/0002-aps-delegation-amep-evidence/vectors/pos_0002-coherent-carrier-root-revoked.json",
+     "status": "added"
+    },
+    {
+     "file": "pairs/0002-aps-delegation-amep-evidence/vectors/pos_0003-carrier-narrows-window.json",
+     "status": "added"
+    },
+    {
+     "file": "pairs/0002-aps-delegation-amep-evidence/vendor/aac-aps-conformance-suite-d9ede57/chain.json",
+     "status": "added"
+    },
+    {
+     "file": "pairs/0002-aps-delegation-amep-evidence/verify.py",
+     "status": "added"
+    },
+    {
+     "file": "pairs/README.md",
+     "status": "modified"
     }
    ],
-   "url": "https://github.com/Composable-Evidence-Criteria/action-ref-conformance/compare/5c0cf549052ecb9743c6139ad7ee75455dd0727e...84bec0f0ba7912b0067ab903bd85710a0eb8a307"
-  },
-  {
-   "item": "giskard09/argentum-core#220",
-   "type": "new_pr",
-   "author": "giskard09",
-   "at": "2026-12-08T21:13:37Z",
-   "title": null,
-   "url": null,
-   "source": "user:giskard09"
-  },
-  {
-   "item": "action-state-group/agent-action-capsule#850",
-   "type": "new_issue",
-   "author": "giskard09",
-   "at": "2026-12-08T22:16:46Z",
-   "title": "Cross-verification round, January 2027 (LFDT lab): open to these vectors",
-   "url": "https://github.com/action-state-group/agent-action-capsule/issues/850",
-   "source": "user:giskard09"
-  },
-  {
-   "item": "data-fidelity-register/spec#1",
-   "type": "new_issue",
-   "author": "giskard09",
-   "at": "2026-12-08T22:16:50Z",
-   "title": "Cross-verification round, January 2027 (LFDT lab): open to the 73-leaf vector",
-   "url": "https://github.com/data-fidelity-register/spec/issues/1",
-   "source": "user:giskard09"
-  },
-  {
-   "item": "google-agentic-commerce/AP2#290",
-   "type": "comment",
-   "author": "giskard09",
-   "at": "2026-12-08T22:28:54Z",
-   "url": "https://github.com/google-agentic-commerce/AP2/issues/290#issuecomment-7533290013",
-   "title": "[Feat]: Post-checkout agent action record \u2014 verifiable audit trail after Checkout Receipt",
-   "text": "Two follow-ups, as the opener of this issue.\n\n@robertolocatelli81-dev: on 23 November I said I would tell you here when the next revision of draft-etcheverry-action-ref had a date. -05 was posted today; as its Appendix C states, it makes no change to Implementation Status. Your entry, as you wrote it, is held for -06, which has no date yet.\n\nOn the byte rule your numbers measure: execution-join-ref, a separate result record in argentum-core that also has an `output_hash` field, has declared it since v1.4 (6 December). `output_hash` is the SHA-256 of the exact bytes of the result as stored or r",
-   "source": "user:giskard09"
-  },
-  {
-   "item": "google-agentic-commerce/AP2#290",
-   "type": "comment",
-   "author": "giskard09",
-   "at": "2026-12-09T10:52:58Z",
-   "url": "https://github.com/google-agentic-commerce/AP2/issues/290#issuecomment-7548634675",
-   "title": "[Feat]: Post-checkout agent action record \u2014 verifiable audit trail after Checkout Receipt",
-   "text": "@robertolocatelli81-dev it would. The round is open to any specification, so a submission naming RFC 8785 and section 2 of the Capsule draft fits as you describe it. The window is January 4-15, as an issue titled `Round 2027-01 submission: <spec>` with the fields listed under \"How to take part\" in the README linked above. Runs are made January 16-29 against the commit you submit, and anyone who ran them here can rerun and report on that issue, with the labels the README lists. As noted above, I am a committer and do not decide which specs enter.",
-   "source": "user:giskard09"
-  },
-  {
-   "item": "giskard09/argentum-core#221",
-   "type": "new_pr",
-   "author": "giskard09",
-   "at": "2026-12-09T11:04:18Z",
-   "title": null,
-   "url": null,
-   "source": "user:giskard09"
-  },
-  {
-   "item": "probityai/agent-evidence-vectors#352",
-   "type": "comment",
-   "author": "giskard09",
-   "at": "2026-12-09T11:15:27Z",
-   "url": "https://github.com/probityai/agent-evidence-vectors/issues/352#issuecomment-7549191191",
-   "title": "Open Evidence Lab: shared tests for what agents actually do",
-   "text": "@astrogilda thank you. The row reads right, including the directed label.\n",
-   "source": "user:giskard09"
-  },
-  {
-   "item": "NOSAI-Federation/agent-governance-vocabulary#311",
-   "type": "comment",
-   "author": "giskard09",
-   "at": "2026-12-09T11:24:44Z",
-   "url": "https://github.com/NOSAI-Federation/agent-governance-vocabulary/issues/311#issuecomment-7549416170",
-   "title": "Shared record forms for agent authority",
-   "text": "@aeoess thanks. I read each row against the pinned commits. One correction and two notes.\n\nOn the execution-join row, the relationship to `action-ref-v1` is stated rather than unknown: v1.5 (lines 10-21 at `4584f76`) says the two preimages differ, the two digests differ for the same action, and the join does not carry or bind an `action-ref-v1` value, so a mapping should treat them as two identifiers (line 86: \"Despite the shared name, it is not the `action_ref` of `action-ref-v1`\"). In your terms, the relationship is known and not bound by the records, which is your second distinction.\n\nSince",
-   "source": "user:giskard09"
-  },
-  {
-   "item": "giskard09/argentum-core#222",
-   "type": "new_pr",
-   "author": "giskard09",
-   "at": "2026-12-09T11:27:38Z",
-   "title": null,
-   "url": null,
-   "source": "user:giskard09"
-  },
-  {
-   "item": "data-fidelity-register/spec#1",
-   "type": "comment",
-   "author": "giskard09",
-   "at": "2026-12-09T15:44:52Z",
-   "url": "https://github.com/data-fidelity-register/spec/issues/1#issuecomment-7556714444",
-   "title": "Cross-verification round, January 2027 (LFDT lab): open to the 73-leaf vector",
-   "text": "@thmeister thanks. The round has no category for prior correspondents. Rule 3 gives three relation labels (`author`, `independent with the author's tooling`, `independent implementation`), and they describe whose code and tooling produced the run, so prior correspondence does not change them (the AAC labels in the same rule are likewise about authorship). Stating it is the right call: say it in the submission, and each runner can say it in their run comment, which stays public on the submission issue. If it should be its own column, anyone can propose it in the lab's issue #11 (still open); ro",
-   "source": "user:giskard09"
+   "url": "https://github.com/Composable-Evidence-Criteria/action-ref-conformance/compare/84bec0f0ba7912b0067ab903bd85710a0eb8a307...02d67fe216441f15074dc9376f28517290d982ee"
   }
  ],
  "failures": [],
@@ -249,7 +222,7 @@
    }
   },
   "magentixai/axes": {
-   "checked": "2026-12-09T19:15:30+00:00",
+   "checked": "2026-12-10T21:10:55+00:00",
    "stargazers_count": 1,
    "forks_count": 0,
    "subscribers_count": 0,
@@ -281,21 +254,14 @@
   },
   "Composable-Evidence-Criteria/action-ref-conformance": {
    "main_latest": {
-    "sha": "84bec0f",
-    "at": "2026-12-08T22:04:45Z",
-    "msg": "Merge pull request #13 from Composable-Evidence-Criteria/rounds/2027-01-readme"
+    "sha": "02d67fe",
+    "at": "2026-12-09T21:04:50Z",
+    "msg": "Merge pull request #14 from stafordtituss/pair-0002-aps-amep"
    },
    "files": {
     "GOVERNANCE.md": "084fbd6"
    },
    "open": {
-    "14": {
-     "title": "pairs/0002: an APS AuthorityDelegationV1 chain carried as AMEP evidence (#12)",
-     "pr": true,
-     "comments": 5,
-     "author": "stafordtituss",
-     "url": "https://github.com/Composable-Evidence-Criteria/action-ref-conformance/pull/14"
-    },
     "12": {
      "title": "Proposed pair 0002: APS AuthorityDelegationV1 chain carried as AMEP evidence",
      "pr": false,
