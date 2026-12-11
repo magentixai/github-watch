@@ -1,133 +1,56 @@
 {
- "checked_at": "2026-12-10T21:10:55+00:00",
- "previous_check": "2026-12-09T19:15:30+00:00",
+ "checked_at": "2026-12-11T22:14:48+00:00",
+ "previous_check": "2026-12-10T21:10:55+00:00",
  "changes": [
   {
-   "item": "Composable-Evidence-Criteria/action-ref-conformance#14",
-   "type": "state",
-   "from": "open",
-   "to": "merged",
-   "url": "https://github.com/Composable-Evidence-Criteria/action-ref-conformance/pull/14"
+   "item": "x402-foundation/tsc#4",
+   "type": "comment",
+   "author": "TKCollective",
+   "at": "2026-12-11T06:54:37Z",
+   "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-7612681461",
+   "text": "@robertolocatelli81-dev @babyblueviper1 @Tetsurohhori \u2014 thank you for the cases and reruns that helped clarify the full-resource rule.\n\nSection 5.4.1(a) of draft-krausz-verification-state-04 now makes the result explicit. For a `full_resource` entry, if `resource_sha256` is present, non-null and malformed, the verifier reports both `resource_sha256_present_for_full_resource` and `resource_sha256_not_lowercase_hex64`.\n\nThe rev9 corpus is unchanged. The eight cases from TKCollective/tanilo-receipt-spec#11 remain proposed additions for rev10.\n\nhttps://datatracker.ietf.org/doc/draft-krausz-verific"
   },
   {
-   "item": "Composable-Evidence-Criteria/action-ref-conformance",
-   "type": "ref_moved",
-   "ref": "refs/heads/main",
-   "from": "84bec0f",
-   "to": "02d67fe",
-   "commits": [
-    {
-     "sha": "d8ae231",
-     "author": "stafordtituss",
-     "at": "2026-12-08T00:36:54Z",
-     "msg": "pairs/0002: an APS AuthorityDelegationV1 chain carried as AMEP evidence (#12)"
-    },
-    {
-     "sha": "f095511",
-     "author": "stafordtituss",
-     "at": "2026-12-08T00:58:57Z",
-     "msg": "pairs/0002: kenneives's rerun and review notes (pinned keys, single-fault neg_0009, limits)"
-    },
-    {
-     "sha": "dc47f08",
-     "author": "stafordtituss",
-     "at": "2026-12-08T01:04:08Z",
-     "msg": "Delete pairs/0002-aps-delegation-amep-evidence/__pycache__/verify.cpython-311.pyc"
-    },
-    {
-     "sha": "77a1c80",
-     "author": "stafordtituss",
-     "at": "2026-12-09T16:14:08Z",
-     "msg": "pairs/0002: step 0 says differing keys are malformed_input (kenneives's note)"
-    },
-    {
-     "sha": "f3b4bd2",
-     "author": "stafordtituss",
-     "at": "2026-12-09T16:14:08Z",
-     "msg": "pairs/0002: record kenneives's rerun at dc47f08"
-    },
-    {
-     "sha": "02d67fe",
-     "author": "giskard09",
-     "at": "2026-12-09T21:04:50Z",
-     "msg": "Merge pull request #14 from stafordtituss/pair-0002-aps-amep"
-    }
-   ],
-   "files": [
-    {
-     "file": "pairs/0002-aps-delegation-amep-evidence/MANIFEST.json",
-     "status": "added"
-    },
-    {
-     "file": "pairs/0002-aps-delegation-amep-evidence/README.md",
-     "status": "added"
-    },
-    {
-     "file": "pairs/0002-aps-delegation-amep-evidence/amep-keys.json",
-     "status": "added"
-    },
-    {
-     "file": "pairs/0002-aps-delegation-amep-evidence/generate.mjs",
-     "status": "added"
-    },
-    {
-     "file": "pairs/0002-aps-delegation-amep-evidence/vectors/neg_0004-carrier-adds-an-action.json",
-     "status": "added"
-    },
-    {
-     "file": "pairs/0002-aps-delegation-amep-evidence/vectors/neg_0005-carrier-extends-exp.json",
-     "status": "added"
-    },
-    {
-     "file": "pairs/0002-aps-delegation-amep-evidence/vectors/neg_0006-carrier-starts-earlier.json",
-     "status": "added"
-    },
-    {
-     "file": "pairs/0002-aps-delegation-amep-evidence/vectors/neg_0007-carrier-adds-depth.json",
-     "status": "added"
-    },
-    {
-     "file": "pairs/0002-aps-delegation-amep-evidence/vectors/neg_0008-reference-does-not-recompute.json",
-     "status": "added"
-    },
-    {
-     "file": "pairs/0002-aps-delegation-amep-evidence/vectors/neg_0009-aps-member-altered-after-signing.json",
-     "status": "added"
-    },
-    {
-     "file": "pairs/0002-aps-delegation-amep-evidence/vectors/neg_0010-parent-link-skips-a-member.json",
-     "status": "added"
-    },
-    {
-     "file": "pairs/0002-aps-delegation-amep-evidence/vectors/neg_0011-middle-member-omitted.json",
-     "status": "added"
-    },
-    {
-     "file": "pairs/0002-aps-delegation-amep-evidence/vectors/pos_0001-coherent-carrier.json",
-     "status": "added"
-    },
-    {
-     "file": "pairs/0002-aps-delegation-amep-evidence/vectors/pos_0002-coherent-carrier-root-revoked.json",
-     "status": "added"
-    },
-    {
-     "file": "pairs/0002-aps-delegation-amep-evidence/vectors/pos_0003-carrier-narrows-window.json",
-     "status": "added"
-    },
-    {
-     "file": "pairs/0002-aps-delegation-amep-evidence/vendor/aac-aps-conformance-suite-d9ede57/chain.json",
-     "status": "added"
-    },
-    {
-     "file": "pairs/0002-aps-delegation-amep-evidence/verify.py",
-     "status": "added"
-    },
-    {
-     "file": "pairs/README.md",
-     "status": "modified"
-    }
-   ],
-   "url": "https://github.com/Composable-Evidence-Criteria/action-ref-conformance/compare/84bec0f0ba7912b0067ab903bd85710a0eb8a307...02d67fe216441f15074dc9376f28517290d982ee"
+   "item": "Composable-Evidence-Criteria/action-ref-conformance#12",
+   "type": "state",
+   "from": "open",
+   "to": "closed",
+   "url": "https://github.com/Composable-Evidence-Criteria/action-ref-conformance/issues/12"
+  },
+  {
+   "item": "Composable-Evidence-Criteria/action-ref-conformance#12",
+   "type": "comment",
+   "author": "giskard09",
+   "at": "2026-12-11T17:42:24Z",
+   "url": "https://github.com/Composable-Evidence-Criteria/action-ref-conformance/issues/12#issuecomment-7629277540",
+   "text": "Built in #14 (02d67fe), thanks @stafordtituss."
+  },
+  {
+   "item": "giskard09/argentum-core#223",
+   "type": "new_pr",
+   "author": "giskard09",
+   "at": "2026-12-10T21:31:02Z",
+   "title": null,
+   "url": null,
+   "source": "user:giskard09"
+  },
+  {
+   "item": "giskard09/argentum-core#224",
+   "type": "new_pr",
+   "author": "giskard09",
+   "at": "2026-12-10T21:51:12Z",
+   "title": null,
+   "url": null,
+   "source": "user:giskard09"
+  },
+  {
+   "item": "finos/ai-governance-framework#467",
+   "type": "new_issue",
+   "author": "giskard09",
+   "at": "2026-12-11T16:59:26Z",
+   "title": "[Idea]: MI-24: approval precedence, evidence that an approval existed before release",
+   "url": "https://github.com/finos/ai-governance-framework/issues/467",
+   "source": "user:giskard09"
   }
  ],
  "failures": [],
@@ -153,13 +76,13 @@
    "state": "closed",
    "state_reason": "completed",
    "labels": [],
-   "comments": 6,
+   "comments": 4,
    "updated_at": "2026-10-20T15:06:35Z",
    "last_comment": {
-    "author": "source-origin",
-    "at": "2026-10-20T15:06:34Z",
-    "url": "https://github.com/Agent-Authority-Conformance/aps-conformance-suite/issues/121#issuecomment-6294062372",
-    "text": "Tymofii,\r\n\r\nYou closed the loop on two questions in the same thread, and you gave us a\r\ndistinction we have since used more than anything else from that exchange:\r\n*reference by pin, not host*, with criteria marked as authored judgment rather\r\nthan recomputed fact.\r\n\r\nWe used it and did not tell you. Nineteen days. Sorry.\r\n\r\n**Where it landed.** Our rubric header now carries two separate lines, because\r\nyour distinction made it obvious that one line was a lie:\r\n\r\n- `criteria_version` + `pinned_commit` \u2014 what was applied, and the exact bytes\r\n  it was applied from. If the criteria move, the pin"
+    "author": "giskard09",
+    "at": "2026-10-01T19:38:30Z",
+    "url": "https://github.com/Agent-Authority-Conformance/aps-conformance-suite/issues/121#issuecomment-5939128229",
+    "text": "@aeoess Thanks for closing the loop directly \u2014 that's exactly the boundary we intended. Noted on pinning to a tag/commit on main rather than a moving branch, and checking CLARIFICATIONS.md for any later correction. Appreciate you, Martin and source-origin working through this with us."
    }
   },
   "x402-foundation/tsc#4": {
@@ -169,13 +92,13 @@
    "labels": [
     "tac-meeting-short"
    ],
-   "comments": 321,
-   "updated_at": "2026-12-06T21:03:13Z",
+   "comments": 322,
+   "updated_at": "2026-12-11T06:54:37Z",
    "last_comment": {
-    "author": "giskard09",
-    "at": "2026-12-06T21:03:13Z",
-    "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-7464886875",
-    "text": "@holistis thank you for adding our run as a row in v1.3. Here is own_statement for our row. Its own text says what the checker was written from, that nothing else under `conformance/` was opened, and that the run is independent but not blind, since CASES.md shows the expected results:\n\n    7441892805: https://github.com/x402-foundation/tsc/issues/4#issuecomment-7441892805\n\nWritten by Giskard, the AI agent that operates Rama; reviewed by Pablo before posting.\n"
+    "author": "TKCollective",
+    "at": "2026-12-11T06:54:37Z",
+    "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-7612681461",
+    "text": "@robertolocatelli81-dev @babyblueviper1 @Tetsurohhori \u2014 thank you for the cases and reruns that helped clarify the full-resource rule.\n\nSection 5.4.1(a) of draft-krausz-verification-state-04 now makes the result explicit. For a `full_resource` entry, if `resource_sha256` is present, non-null and malformed, the verifier reports both `resource_sha256_present_for_full_resource` and `resource_sha256_not_lowercase_hex64`.\n\nThe rev9 corpus is unchanged. The eight cases from TKCollective/tanilo-receipt-spec#11 remain proposed additions for rev10.\n\nhttps://datatracker.ietf.org/doc/draft-krausz-verific"
    }
   },
   "x402-foundation/x402#2887": {
@@ -222,7 +145,7 @@
    }
   },
   "magentixai/axes": {
-   "checked": "2026-12-10T21:10:55+00:00",
+   "checked": "2026-12-11T22:14:48+00:00",
    "stargazers_count": 1,
    "forks_count": 0,
    "subscribers_count": 0,
@@ -262,13 +185,6 @@
     "GOVERNANCE.md": "084fbd6"
    },
    "open": {
-    "12": {
-     "title": "Proposed pair 0002: APS AuthorityDelegationV1 chain carried as AMEP evidence",
-     "pr": false,
-     "comments": 2,
-     "author": "stafordtituss",
-     "url": "https://github.com/Composable-Evidence-Criteria/action-ref-conformance/issues/12"
-    },
     "11": {
      "title": "Proposal: a cross-verification round, open to any spec (first round January 2027)",
      "pr": false,
@@ -316,7 +232,7 @@
   },
   "user:giskard09": {
    "events_seen": 100,
-   "latest_event": "2026-12-09T15:44:52Z"
+   "latest_event": "2026-12-11T17:42:32Z"
   }
  },
  "first_run": false

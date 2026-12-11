@@ -1,0 +1,239 @@
+{
+ "checked_at": "2026-12-11T22:14:48+00:00",
+ "previous_check": "2026-12-10T21:10:55+00:00",
+ "changes": [
+  {
+   "item": "x402-foundation/tsc#4",
+   "type": "comment",
+   "author": "TKCollective",
+   "at": "2026-12-11T06:54:37Z",
+   "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-7612681461",
+   "text": "@robertolocatelli81-dev @babyblueviper1 @Tetsurohhori \u2014 thank you for the cases and reruns that helped clarify the full-resource rule.\n\nSection 5.4.1(a) of draft-krausz-verification-state-04 now makes the result explicit. For a `full_resource` entry, if `resource_sha256` is present, non-null and malformed, the verifier reports both `resource_sha256_present_for_full_resource` and `resource_sha256_not_lowercase_hex64`.\n\nThe rev9 corpus is unchanged. The eight cases from TKCollective/tanilo-receipt-spec#11 remain proposed additions for rev10.\n\nhttps://datatracker.ietf.org/doc/draft-krausz-verific"
+  },
+  {
+   "item": "Composable-Evidence-Criteria/action-ref-conformance#12",
+   "type": "state",
+   "from": "open",
+   "to": "closed",
+   "url": "https://github.com/Composable-Evidence-Criteria/action-ref-conformance/issues/12"
+  },
+  {
+   "item": "Composable-Evidence-Criteria/action-ref-conformance#12",
+   "type": "comment",
+   "author": "giskard09",
+   "at": "2026-12-11T17:42:24Z",
+   "url": "https://github.com/Composable-Evidence-Criteria/action-ref-conformance/issues/12#issuecomment-7629277540",
+   "text": "Built in #14 (02d67fe), thanks @stafordtituss."
+  },
+  {
+   "item": "giskard09/argentum-core#223",
+   "type": "new_pr",
+   "author": "giskard09",
+   "at": "2026-12-10T21:31:02Z",
+   "title": null,
+   "url": null,
+   "source": "user:giskard09"
+  },
+  {
+   "item": "giskard09/argentum-core#224",
+   "type": "new_pr",
+   "author": "giskard09",
+   "at": "2026-12-10T21:51:12Z",
+   "title": null,
+   "url": null,
+   "source": "user:giskard09"
+  },
+  {
+   "item": "finos/ai-governance-framework#467",
+   "type": "new_issue",
+   "author": "giskard09",
+   "at": "2026-12-11T16:59:26Z",
+   "title": "[Idea]: MI-24: approval precedence, evidence that an approval existed before release",
+   "url": "https://github.com/finos/ai-governance-framework/issues/467",
+   "source": "user:giskard09"
+  }
+ ],
+ "failures": [],
+ "summary": {
+  "LF-Decentralized-Trust/lab-proposals#2": {
+   "title": "[Lab Proposal] recomputable-evidence",
+   "state": "closed",
+   "state_reason": "completed",
+   "labels": [
+    "Approved"
+   ],
+   "comments": 46,
+   "updated_at": "2026-09-24T08:40:46Z",
+   "last_comment": {
+    "author": "ryjones",
+    "at": "2026-09-24T08:40:46Z",
+    "url": "https://github.com/LF-Decentralized-Trust/lab-proposals/issues/2#issuecomment-5810796376",
+    "text": "Approved see #20 "
+   }
+  },
+  "Agent-Authority-Conformance/aps-conformance-suite#121": {
+   "title": "Cross-referencing with a proposed LFDT lab (recomputable-evidence)",
+   "state": "closed",
+   "state_reason": "completed",
+   "labels": [],
+   "comments": 4,
+   "updated_at": "2026-10-20T15:06:35Z",
+   "last_comment": {
+    "author": "giskard09",
+    "at": "2026-10-01T19:38:30Z",
+    "url": "https://github.com/Agent-Authority-Conformance/aps-conformance-suite/issues/121#issuecomment-5939128229",
+    "text": "@aeoess Thanks for closing the loop directly \u2014 that's exactly the boundary we intended. Noted on pinning to a tag/commit on main rather than a moving branch, and checking CLARIFICATIONS.md for any later correction. Appreciate you, Martin and source-origin working through this with us."
+   }
+  },
+  "x402-foundation/tsc#4": {
+   "title": "AGENDA TOPIC - Answer the post-settlement accountability scope question and charter an evidence-record working group",
+   "state": "open",
+   "state_reason": null,
+   "labels": [
+    "tac-meeting-short"
+   ],
+   "comments": 322,
+   "updated_at": "2026-12-11T06:54:37Z",
+   "last_comment": {
+    "author": "TKCollective",
+    "at": "2026-12-11T06:54:37Z",
+    "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-7612681461",
+    "text": "@robertolocatelli81-dev @babyblueviper1 @Tetsurohhori \u2014 thank you for the cases and reruns that helped clarify the full-resource rule.\n\nSection 5.4.1(a) of draft-krausz-verification-state-04 now makes the result explicit. For a `full_resource` entry, if `resource_sha256` is present, non-null and malformed, the verifier reports both `resource_sha256_present_for_full_resource` and `resource_sha256_not_lowercase_hex64`.\n\nThe rev9 corpus is unchanged. The eight cases from TKCollective/tanilo-receipt-spec#11 remain proposed additions for rev10.\n\nhttps://datatracker.ietf.org/doc/draft-krausz-verific"
+   }
+  },
+  "x402-foundation/x402#2887": {
+   "title": "Correctness/dispute layer as the missing piece downstream of settlement",
+   "state": "open",
+   "state_reason": null,
+   "labels": [],
+   "comments": 288,
+   "updated_at": "2026-11-27T20:11:07Z",
+   "last_comment": {
+    "author": "kemppelinvestments-del",
+    "at": "2026-11-27T20:11:07Z",
+    "url": "https://github.com/x402-foundation/x402/issues/2887#issuecomment-7227256789",
+    "text": "@giskard09 thanks, that's a useful pointer. Naming the hash algorithm in the receipt is cleaner than making verifiers infer it from the job type. We may add a hash_algo field (sha256 | keccak256) to our receipts and criteria docs so an adapter can read the mode directly. Noted that your validator only covers sha256 over RFC 8785.\n\nCarter\nAgentKoin"
+   }
+  },
+  "x402-foundation/x402#3220": {
+   "title": "Add `authority` extension: bounded, offline-verifiable spending mandates",
+   "state": "open",
+   "state_reason": null,
+   "labels": [
+    "specs"
+   ],
+   "comments": 66,
+   "updated_at": "2026-11-17T12:25:50Z",
+   "last_comment": {
+    "author": "Fizzl13",
+    "at": "2026-10-27T21:02:29Z",
+    "url": "https://github.com/x402-foundation/x402/pull/3220#issuecomment-6453477294",
+    "text": "For reference: presign-guard's mandate check already refuses any payment whose nonce isn't exactly B (MANDATE_BINDING_MISMATCH), so composed slots are rejected today. We'll move our paymentId check to the 16..64 floor once the \u00a76 change lands.\n"
+   }
+  },
+  "giskard09/action-ref-conformance": {
+   "refs": {
+    "refs/heads/fix/readme-example-fail-closed": "3e7fd8ba5706d1a0f3cc75358e0d489675ca5a34",
+    "refs/heads/lab-seed": "56e25a8353ba02b76edb072c5bd405b56238bb12",
+    "refs/heads/main": "f64fe9eda4a113bb2842c079478ef9a0b4244a0d",
+    "refs/tags/v1": "2cb873a7bcedd8197ebbf1cb85bc3bff1194d3c0"
+   },
+   "main_latest": {
+    "sha": "f64fe9e",
+    "at": "2026-12-02T15:14:12Z",
+    "msg": "docs(readme): make the verify-impl example fail closed on timestamp grammar (#3)"
+   }
+  },
+  "magentixai/axes": {
+   "checked": "2026-12-11T22:14:48+00:00",
+   "stargazers_count": 1,
+   "forks_count": 0,
+   "subscribers_count": 0,
+   "open_issues_count": 8,
+   "pushed_at": "2026-11-19T23:12:50Z",
+   "issues_tracked": 28
+  },
+  "Composable-Evidence-Criteria/.github": {
+   "main_latest": {
+    "sha": "9945f2c",
+    "at": "2026-09-30T08:29:38Z",
+    "msg": "Update name"
+   },
+   "files": {},
+   "open": {},
+   "issues_tracked": 0
+  },
+  "Composable-Evidence-Criteria/governance": {
+   "main_latest": {
+    "sha": "709573d",
+    "at": "2026-09-30T08:31:12Z",
+    "msg": "Update team names add repo"
+   },
+   "files": {
+    "teams.yaml": "7d9961c"
+   },
+   "open": {},
+   "issues_tracked": 2
+  },
+  "Composable-Evidence-Criteria/action-ref-conformance": {
+   "main_latest": {
+    "sha": "02d67fe",
+    "at": "2026-12-09T21:04:50Z",
+    "msg": "Merge pull request #14 from stafordtituss/pair-0002-aps-amep"
+   },
+   "files": {
+    "GOVERNANCE.md": "084fbd6"
+   },
+   "open": {
+    "11": {
+     "title": "Proposal: a cross-verification round, open to any spec (first round January 2027)",
+     "pr": false,
+     "comments": 2,
+     "author": "giskard09",
+     "url": "https://github.com/Composable-Evidence-Criteria/action-ref-conformance/issues/11"
+    },
+    "9": {
+     "title": "draft-etcheverry-action-ref-04 published \u2014 Implementation Status section names this lab and AXES",
+     "pr": false,
+     "comments": 2,
+     "author": "giskard09",
+     "url": "https://github.com/Composable-Evidence-Criteria/action-ref-conformance/issues/9"
+    },
+    "7": {
+     "title": "Heads-up: Rama will offer paid conformance-QA engagements on top of this lab's public corpus",
+     "pr": false,
+     "comments": 4,
+     "author": "giskard09",
+     "url": "https://github.com/Composable-Evidence-Criteria/action-ref-conformance/issues/7"
+    },
+    "5": {
+     "title": "Lab communications: LFDT newsletter and meetup proposals, and who speaks for the lab",
+     "pr": false,
+     "comments": 5,
+     "author": "giskard09",
+     "url": "https://github.com/Composable-Evidence-Criteria/action-ref-conformance/issues/5"
+    },
+    "4": {
+     "title": "APS SDK passes the pinned action-ref v1 Action (verify-impl)",
+     "pr": false,
+     "comments": 0,
+     "author": "aeoess",
+     "url": "https://github.com/Composable-Evidence-Criteria/action-ref-conformance/issues/4"
+    },
+    "2": {
+     "title": "Lab name: recomputable-evidence is taken, proposed replacement",
+     "pr": false,
+     "comments": 7,
+     "author": "giskard09",
+     "url": "https://github.com/Composable-Evidence-Criteria/action-ref-conformance/issues/2"
+    }
+   },
+   "issues_tracked": 14
+  },
+  "user:giskard09": {
+   "events_seen": 100,
+   "latest_event": "2026-12-11T17:42:32Z"
+  }
+ },
+ "first_run": false
+}

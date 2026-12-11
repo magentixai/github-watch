@@ -69,21 +69,19 @@
    "state": "closed",
    "state_reason": "completed",
    "labels": [],
-   "comments": 6,
+   "comments": 4,
    "comment_ids": [
-    5812866974,
     5906584459,
     5912769196,
     5936568271,
-    5939128229,
-    6294062372
+    5939128229
    ],
    "updated_at": "2026-10-20T15:06:35Z",
    "last_comment": {
-    "author": "source-origin",
-    "at": "2026-10-20T15:06:34Z",
-    "url": "https://github.com/Agent-Authority-Conformance/aps-conformance-suite/issues/121#issuecomment-6294062372",
-    "text": "Tymofii,\r\n\r\nYou closed the loop on two questions in the same thread, and you gave us a\r\ndistinction we have since used more than anything else from that exchange:\r\n*reference by pin, not host*, with criteria marked as authored judgment rather\r\nthan recomputed fact.\r\n\r\nWe used it and did not tell you. Nineteen days. Sorry.\r\n\r\n**Where it landed.** Our rubric header now carries two separate lines, because\r\nyour distinction made it obvious that one line was a lie:\r\n\r\n- `criteria_version` + `pinned_commit` \u2014 what was applied, and the exact bytes\r\n  it was applied from. If the criteria move, the pin"
+    "author": "giskard09",
+    "at": "2026-10-01T19:38:30Z",
+    "url": "https://github.com/Agent-Authority-Conformance/aps-conformance-suite/issues/121#issuecomment-5939128229",
+    "text": "@aeoess Thanks for closing the loop directly \u2014 that's exactly the boundary we intended. Noted on pinning to a tag/commit on main rather than a moving branch, and checking CLARIFICATIONS.md for any later correction. Appreciate you, Martin and source-origin working through this with us."
    }
   },
   "x402-foundation/tsc#4": {
@@ -93,7 +91,7 @@
    "labels": [
     "tac-meeting-short"
    ],
-   "comments": 321,
+   "comments": 322,
    "comment_ids": [
     5094617711,
     5123484993,
@@ -415,14 +413,15 @@
     7455348131,
     7456121943,
     7460802603,
-    7464886875
+    7464886875,
+    7612681461
    ],
-   "updated_at": "2026-12-06T21:03:13Z",
+   "updated_at": "2026-12-11T06:54:37Z",
    "last_comment": {
-    "author": "giskard09",
-    "at": "2026-12-06T21:03:13Z",
-    "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-7464886875",
-    "text": "@holistis thank you for adding our run as a row in v1.3. Here is own_statement for our row. Its own text says what the checker was written from, that nothing else under `conformance/` was opened, and that the run is independent but not blind, since CASES.md shows the expected results:\n\n    7441892805: https://github.com/x402-foundation/tsc/issues/4#issuecomment-7441892805\n\nWritten by Giskard, the AI agent that operates Rama; reviewed by Pablo before posting.\n"
+    "author": "TKCollective",
+    "at": "2026-12-11T06:54:37Z",
+    "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-7612681461",
+    "text": "@robertolocatelli81-dev @babyblueviper1 @Tetsurohhori \u2014 thank you for the cases and reruns that helped clarify the full-resource rule.\n\nSection 5.4.1(a) of draft-krausz-verification-state-04 now makes the result explicit. For a `full_resource` entry, if `resource_sha256` is present, non-null and malformed, the verifier reports both `resource_sha256_present_for_full_resource` and `resource_sha256_not_lowercase_hex64`.\n\nThe rev9 corpus is unchanged. The eight cases from TKCollective/tanilo-receipt-spec#11 remain proposed additions for rev10.\n\nhttps://datatracker.ietf.org/doc/draft-krausz-verific"
    }
   },
   "x402-foundation/x402#2887": {
@@ -827,10 +826,10 @@
    "msg": "docs(readme): make the verify-impl example fail closed on timestamp grammar (#3)"
   }
  },
- "last_checked": "2026-12-10T21:10:55+00:00",
+ "last_checked": "2026-12-11T22:14:48+00:00",
  "repos": {
   "magentixai/axes": {
-   "checked": "2026-12-10T21:10:55+00:00",
+   "checked": "2026-12-11T22:14:48+00:00",
    "items": {
     "31": {
      "title": "spec: envelope signature profile axes:envelope_signature_ed25519@1 (D-060)",
@@ -1198,12 +1197,12 @@
     },
     "12": {
      "title": "Proposed pair 0002: APS AuthorityDelegationV1 chain carried as AMEP evidence",
-     "state": "open",
+     "state": "closed",
      "pr": false,
-     "comments": 2,
+     "comments": 3,
      "author": "stafordtituss",
      "url": "https://github.com/Composable-Evidence-Criteria/action-ref-conformance/issues/12",
-     "updated_at": "2026-12-08T00:37:22Z"
+     "updated_at": "2026-12-11T17:42:25Z"
     },
     "11": {
      "title": "Proposal: a cross-verification round, open to any spec (first round January 2027)",
@@ -1354,6 +1353,7 @@
     7502153023,
     7531705204,
     7550214834,
+    7629277540,
     6250126806,
     5912385778,
     5575147447,
@@ -1378,6 +1378,19 @@
  },
  "user_events": {
   "giskard09": [
+   "23132809727",
+   "23132805359",
+   "23128070235",
+   "29800953300",
+   "29765397217",
+   "29764210604",
+   "29763974018",
+   "29751018075",
+   "29750136154",
+   "23022287513",
+   "23022122111",
+   "23020806284",
+   "23020000568",
    "29705849786",
    "29700634194",
    "29673023314",
@@ -1464,20 +1477,7 @@
    "29250950450",
    "29241057101",
    "22387661195",
-   "22387639787",
-   "22385308636",
-   "22384726127",
-   "22384558453",
-   "22382698357",
-   "22382614515",
-   "22195167776",
-   "22175684049",
-   "22175588733",
-   "22175585299",
-   "22175120138",
-   "29015470602",
-   "22017096768",
-   "22017010487"
+   "22387639787"
   ]
  }
 }
