@@ -826,10 +826,10 @@
    "msg": "docs(readme): make the verify-impl example fail closed on timestamp grammar (#3)"
   }
  },
- "last_checked": "2026-12-11T22:14:48+00:00",
+ "last_checked": "2026-12-12T20:56:52+00:00",
  "repos": {
   "magentixai/axes": {
-   "checked": "2026-12-11T22:14:48+00:00",
+   "checked": "2026-12-12T20:56:52+00:00",
    "items": {
     "31": {
      "title": "spec: envelope signature profile axes:envelope_signature_ed25519@1 (D-060)",
@@ -1177,6 +1177,24 @@
   },
   "Composable-Evidence-Criteria/action-ref-conformance": {
    "items": {
+    "16": {
+     "title": "GOVERNANCE: add kenneives's co-authorship of the action-ref draft as a tie",
+     "state": "open",
+     "pr": true,
+     "comments": 0,
+     "author": "kenneives",
+     "url": "https://github.com/Composable-Evidence-Criteria/action-ref-conformance/pull/16",
+     "updated_at": "2026-12-12T15:44:23Z"
+    },
+    "15": {
+     "title": "Round 2027-01: operations (who compiles the table, and six smaller gaps)",
+     "state": "open",
+     "pr": false,
+     "comments": 3,
+     "author": "giskard09",
+     "url": "https://github.com/Composable-Evidence-Criteria/action-ref-conformance/issues/15",
+     "updated_at": "2026-12-12T04:19:07Z"
+    },
     "14": {
      "title": "pairs/0002: an APS AuthorityDelegationV1 chain carried as AMEP evidence (#12)",
      "state": "merged",
@@ -1354,6 +1372,10 @@
     7531705204,
     7550214834,
     7629277540,
+    7643801066,
+    7643887358,
+    7644257785,
+    6313811046,
     6250126806,
     5912385778,
     5575147447,
@@ -1378,6 +1400,14 @@
  },
  "user_events": {
   "giskard09": [
+   "29950040313",
+   "23222281420",
+   "23184778967",
+   "23180679750",
+   "23180210814",
+   "23179338064",
+   "23175599465",
+   "23174377102",
    "23132809727",
    "23132805359",
    "23128070235",
@@ -1469,15 +1499,7 @@
    "29347920791",
    "22464225511",
    "29276107892",
-   "22411844710",
-   "22411787107",
-   "22411635044",
-   "22411515620",
-   "29262910037",
-   "29250950450",
-   "29241057101",
-   "22387661195",
-   "22387639787"
+   "22411844710"
   ]
  }
 }

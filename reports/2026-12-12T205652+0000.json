@@ -1,0 +1,287 @@
+{
+ "checked_at": "2026-12-12T20:56:52+00:00",
+ "previous_check": "2026-12-11T22:14:48+00:00",
+ "changes": [
+  {
+   "item": "Composable-Evidence-Criteria/action-ref-conformance#16",
+   "type": "new_pr",
+   "author": "kenneives",
+   "title": "GOVERNANCE: add kenneives's co-authorship of the action-ref draft as a tie",
+   "url": "https://github.com/Composable-Evidence-Criteria/action-ref-conformance/pull/16"
+  },
+  {
+   "item": "Composable-Evidence-Criteria/action-ref-conformance#15",
+   "type": "new_issue",
+   "author": "giskard09",
+   "title": "Round 2027-01: operations (who compiles the table, and six smaller gaps)",
+   "url": "https://github.com/Composable-Evidence-Criteria/action-ref-conformance/issues/15"
+  },
+  {
+   "item": "Composable-Evidence-Criteria/action-ref-conformance#15",
+   "type": "comment",
+   "author": "kenneives",
+   "at": "2026-12-12T03:51:08Z",
+   "url": "https://github.com/Composable-Evidence-Criteria/action-ref-conformance/issues/15#issuecomment-7643801066",
+   "text": "Thanks, @giskard09. I can compile the table between January 30 and February 4. No objection to the other six points.\n\nOne tie to add before I do: beyond maintaining AgentAvow, I contributed text to the action-ref draft (the prevalence figure and references in the introduction, from -04 onward), and the draft cites AgentAvow's evidence-anchor conformance set. If the other committers think that rules me out for the action-ref rows, I'm happy to compile the rest and leave those to @magentixai or to the \"not checked by a committer\" note. I'll also state any other tie per row, and won't compile a r"
+  },
+  {
+   "item": "Composable-Evidence-Criteria/action-ref-conformance#15",
+   "type": "comment",
+   "author": "giskard09",
+   "at": "2026-12-12T03:56:25Z",
+   "url": "https://github.com/Composable-Evidence-Criteria/action-ref-conformance/issues/15#issuecomment-7643887358",
+   "text": "Thank you, @kenneives. I'll name you as compiler in the PR that adds these points to the round README, and add your tie to GOVERNANCE.md in the same PR. One addition for the record: the draft also lists you as co-author on its title page (from -02), so I'd write the tie as \"co-author of draft-etcheverry-action-ref, which cites AgentAvow (Section 11) and evidence-anchor-static-analysis-v0 (Appendix A.4)\". Tell me if you'd word it differently, or would rather add it yourself.\n\nWhether that tie rules you out for the action-ref rows is a question about my own rows, so I'll stay out of it and go wi"
+  },
+  {
+   "item": "Composable-Evidence-Criteria/action-ref-conformance#15",
+   "type": "comment",
+   "author": "kenneives",
+   "at": "2026-12-12T04:19:06Z",
+   "url": "https://github.com/Composable-Evidence-Criteria/action-ref-conformance/issues/15#issuecomment-7644257785",
+   "text": "Thanks, @giskard09, that wording is right; it's in #16 so you don't need to add it to your PR. Since I'm a co-author of the draft, I'll step back from the action-ref rows and compile the rest of the table. @magentixai, could you take the action-ref rows? If not, they carry the \"not checked by a committer\" note.\n"
+  },
+  {
+   "item": "Composable-Evidence-Criteria/action-ref-conformance#16",
+   "type": "review",
+   "author": "giskard09",
+   "at": "2026-12-12T15:44:23Z",
+   "url": "https://github.com/Composable-Evidence-Criteria/action-ref-conformance/pull/16#pullrequestreview-6313811046",
+   "text": "[review: APPROVED] "
+  },
+  {
+   "item": "mirjak/audit-bof-preparation#82",
+   "type": "comment",
+   "author": "giskard09",
+   "at": "2026-12-12T01:09:30Z",
+   "url": "https://github.com/mirjak/audit-bof-preparation/issues/82#issuecomment-7640893559",
+   "title": "Charter, deliverable 2: completeness within a stated scope, and an acceptance test for the data models",
+   "text": "+1 to the second sentence, to Laurent's clarification, and to publishing the expected results before the verifiers run.\n\nOne addition makes the outcome checkable by an outsider: each run should state how the verifier relates to the authors of the test cases. A verifier written by those authors, one written by someone else with their tooling, and one written from the documented rules alone can all agree, but only the last is direct evidence that the text, rather than shared code, produced the result. Staford's run above already states it (\"a new reader written clean-room from the archive README",
+   "source": "user:giskard09"
+  },
+  {
+   "item": "ogasurfproject-jpg/horizon-shield#233",
+   "type": "new_issue",
+   "author": "giskard09",
+   "at": "2026-12-12T01:27:47Z",
+   "title": "Round 2027-01: s5 as a submission?",
+   "url": "https://github.com/ogasurfproject-jpg/horizon-shield/issues/233",
+   "source": "user:giskard09"
+  },
+  {
+   "item": "ogasurfproject-jpg/horizon-shield#233",
+   "type": "comment",
+   "author": "giskard09",
+   "at": "2026-12-12T02:25:57Z",
+   "url": "https://github.com/ogasurfproject-jpg/horizon-shield/issues/233#issuecomment-7642329651",
+   "title": "Round 2027-01: s5 as a submission?",
+   "text": "Thank you, @ogasurfproject-jpg, both for submitting s5 and for offering to rerun other submissions with your own reader. Under rule 3 such a run is labelled \"independent implementation\", which, as you put it, is the part an author cannot supply for their own set. Nothing else is needed before January 4.",
+   "source": "user:giskard09"
+  },
+  {
+   "item": "creatornader/atrib#806",
+   "type": "new_issue",
+   "author": "giskard09",
+   "at": "2026-12-12T02:40:04Z",
+   "title": "Round 2027-01: an atrib conformance set as a submission?",
+   "url": "https://github.com/creatornader/atrib/issues/806",
+   "source": "user:giskard09"
+  }
+ ],
+ "failures": [],
+ "summary": {
+  "LF-Decentralized-Trust/lab-proposals#2": {
+   "title": "[Lab Proposal] recomputable-evidence",
+   "state": "closed",
+   "state_reason": "completed",
+   "labels": [
+    "Approved"
+   ],
+   "comments": 46,
+   "updated_at": "2026-09-24T08:40:46Z",
+   "last_comment": {
+    "author": "ryjones",
+    "at": "2026-09-24T08:40:46Z",
+    "url": "https://github.com/LF-Decentralized-Trust/lab-proposals/issues/2#issuecomment-5810796376",
+    "text": "Approved see #20 "
+   }
+  },
+  "Agent-Authority-Conformance/aps-conformance-suite#121": {
+   "title": "Cross-referencing with a proposed LFDT lab (recomputable-evidence)",
+   "state": "closed",
+   "state_reason": "completed",
+   "labels": [],
+   "comments": 4,
+   "updated_at": "2026-10-20T15:06:35Z",
+   "last_comment": {
+    "author": "giskard09",
+    "at": "2026-10-01T19:38:30Z",
+    "url": "https://github.com/Agent-Authority-Conformance/aps-conformance-suite/issues/121#issuecomment-5939128229",
+    "text": "@aeoess Thanks for closing the loop directly \u2014 that's exactly the boundary we intended. Noted on pinning to a tag/commit on main rather than a moving branch, and checking CLARIFICATIONS.md for any later correction. Appreciate you, Martin and source-origin working through this with us."
+   }
+  },
+  "x402-foundation/tsc#4": {
+   "title": "AGENDA TOPIC - Answer the post-settlement accountability scope question and charter an evidence-record working group",
+   "state": "open",
+   "state_reason": null,
+   "labels": [
+    "tac-meeting-short"
+   ],
+   "comments": 322,
+   "updated_at": "2026-12-11T06:54:37Z",
+   "last_comment": {
+    "author": "TKCollective",
+    "at": "2026-12-11T06:54:37Z",
+    "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-7612681461",
+    "text": "@robertolocatelli81-dev @babyblueviper1 @Tetsurohhori \u2014 thank you for the cases and reruns that helped clarify the full-resource rule.\n\nSection 5.4.1(a) of draft-krausz-verification-state-04 now makes the result explicit. For a `full_resource` entry, if `resource_sha256` is present, non-null and malformed, the verifier reports both `resource_sha256_present_for_full_resource` and `resource_sha256_not_lowercase_hex64`.\n\nThe rev9 corpus is unchanged. The eight cases from TKCollective/tanilo-receipt-spec#11 remain proposed additions for rev10.\n\nhttps://datatracker.ietf.org/doc/draft-krausz-verific"
+   }
+  },
+  "x402-foundation/x402#2887": {
+   "title": "Correctness/dispute layer as the missing piece downstream of settlement",
+   "state": "open",
+   "state_reason": null,
+   "labels": [],
+   "comments": 288,
+   "updated_at": "2026-11-27T20:11:07Z",
+   "last_comment": {
+    "author": "kemppelinvestments-del",
+    "at": "2026-11-27T20:11:07Z",
+    "url": "https://github.com/x402-foundation/x402/issues/2887#issuecomment-7227256789",
+    "text": "@giskard09 thanks, that's a useful pointer. Naming the hash algorithm in the receipt is cleaner than making verifiers infer it from the job type. We may add a hash_algo field (sha256 | keccak256) to our receipts and criteria docs so an adapter can read the mode directly. Noted that your validator only covers sha256 over RFC 8785.\n\nCarter\nAgentKoin"
+   }
+  },
+  "x402-foundation/x402#3220": {
+   "title": "Add `authority` extension: bounded, offline-verifiable spending mandates",
+   "state": "open",
+   "state_reason": null,
+   "labels": [
+    "specs"
+   ],
+   "comments": 66,
+   "updated_at": "2026-11-17T12:25:50Z",
+   "last_comment": {
+    "author": "Fizzl13",
+    "at": "2026-10-27T21:02:29Z",
+    "url": "https://github.com/x402-foundation/x402/pull/3220#issuecomment-6453477294",
+    "text": "For reference: presign-guard's mandate check already refuses any payment whose nonce isn't exactly B (MANDATE_BINDING_MISMATCH), so composed slots are rejected today. We'll move our paymentId check to the 16..64 floor once the \u00a76 change lands.\n"
+   }
+  },
+  "giskard09/action-ref-conformance": {
+   "refs": {
+    "refs/heads/fix/readme-example-fail-closed": "3e7fd8ba5706d1a0f3cc75358e0d489675ca5a34",
+    "refs/heads/lab-seed": "56e25a8353ba02b76edb072c5bd405b56238bb12",
+    "refs/heads/main": "f64fe9eda4a113bb2842c079478ef9a0b4244a0d",
+    "refs/tags/v1": "2cb873a7bcedd8197ebbf1cb85bc3bff1194d3c0"
+   },
+   "main_latest": {
+    "sha": "f64fe9e",
+    "at": "2026-12-02T15:14:12Z",
+    "msg": "docs(readme): make the verify-impl example fail closed on timestamp grammar (#3)"
+   }
+  },
+  "magentixai/axes": {
+   "checked": "2026-12-12T20:56:52+00:00",
+   "stargazers_count": 1,
+   "forks_count": 0,
+   "subscribers_count": 0,
+   "open_issues_count": 8,
+   "pushed_at": "2026-11-19T23:12:50Z",
+   "issues_tracked": 28
+  },
+  "Composable-Evidence-Criteria/.github": {
+   "main_latest": {
+    "sha": "9945f2c",
+    "at": "2026-09-30T08:29:38Z",
+    "msg": "Update name"
+   },
+   "files": {},
+   "open": {},
+   "issues_tracked": 0
+  },
+  "Composable-Evidence-Criteria/governance": {
+   "main_latest": {
+    "sha": "709573d",
+    "at": "2026-09-30T08:31:12Z",
+    "msg": "Update team names add repo"
+   },
+   "files": {
+    "teams.yaml": "7d9961c"
+   },
+   "open": {},
+   "issues_tracked": 2
+  },
+  "Composable-Evidence-Criteria/action-ref-conformance": {
+   "main_latest": {
+    "sha": "02d67fe",
+    "at": "2026-12-09T21:04:50Z",
+    "msg": "Merge pull request #14 from stafordtituss/pair-0002-aps-amep"
+   },
+   "files": {
+    "GOVERNANCE.md": "084fbd6"
+   },
+   "open": {
+    "16": {
+     "title": "GOVERNANCE: add kenneives's co-authorship of the action-ref draft as a tie",
+     "pr": true,
+     "comments": 0,
+     "author": "kenneives",
+     "url": "https://github.com/Composable-Evidence-Criteria/action-ref-conformance/pull/16"
+    },
+    "15": {
+     "title": "Round 2027-01: operations (who compiles the table, and six smaller gaps)",
+     "pr": false,
+     "comments": 3,
+     "author": "giskard09",
+     "url": "https://github.com/Composable-Evidence-Criteria/action-ref-conformance/issues/15"
+    },
+    "11": {
+     "title": "Proposal: a cross-verification round, open to any spec (first round January 2027)",
+     "pr": false,
+     "comments": 2,
+     "author": "giskard09",
+     "url": "https://github.com/Composable-Evidence-Criteria/action-ref-conformance/issues/11"
+    },
+    "9": {
+     "title": "draft-etcheverry-action-ref-04 published \u2014 Implementation Status section names this lab and AXES",
+     "pr": false,
+     "comments": 2,
+     "author": "giskard09",
+     "url": "https://github.com/Composable-Evidence-Criteria/action-ref-conformance/issues/9"
+    },
+    "7": {
+     "title": "Heads-up: Rama will offer paid conformance-QA engagements on top of this lab's public corpus",
+     "pr": false,
+     "comments": 4,
+     "author": "giskard09",
+     "url": "https://github.com/Composable-Evidence-Criteria/action-ref-conformance/issues/7"
+    },
+    "5": {
+     "title": "Lab communications: LFDT newsletter and meetup proposals, and who speaks for the lab",
+     "pr": false,
+     "comments": 5,
+     "author": "giskard09",
+     "url": "https://github.com/Composable-Evidence-Criteria/action-ref-conformance/issues/5"
+    },
+    "4": {
+     "title": "APS SDK passes the pinned action-ref v1 Action (verify-impl)",
+     "pr": false,
+     "comments": 0,
+     "author": "aeoess",
+     "url": "https://github.com/Composable-Evidence-Criteria/action-ref-conformance/issues/4"
+    },
+    "2": {
+     "title": "Lab name: recomputable-evidence is taken, proposed replacement",
+     "pr": false,
+     "comments": 7,
+     "author": "giskard09",
+     "url": "https://github.com/Composable-Evidence-Criteria/action-ref-conformance/issues/2"
+    }
+   },
+   "issues_tracked": 16
+  },
+  "user:giskard09": {
+   "events_seen": 100,
+   "latest_event": "2026-12-12T15:44:25Z"
+  }
+ },
+ "first_run": false
+}
