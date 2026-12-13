@@ -1,89 +1,14 @@
 {
- "checked_at": "2026-12-12T20:56:52+00:00",
- "previous_check": "2026-12-11T22:14:48+00:00",
+ "checked_at": "2026-12-13T20:12:12+00:00",
+ "previous_check": "2026-12-12T20:56:52+00:00",
  "changes": [
   {
-   "item": "Composable-Evidence-Criteria/action-ref-conformance#16",
+   "item": "giskard09/argentum-core#226",
    "type": "new_pr",
-   "author": "kenneives",
-   "title": "GOVERNANCE: add kenneives's co-authorship of the action-ref draft as a tie",
-   "url": "https://github.com/Composable-Evidence-Criteria/action-ref-conformance/pull/16"
-  },
-  {
-   "item": "Composable-Evidence-Criteria/action-ref-conformance#15",
-   "type": "new_issue",
    "author": "giskard09",
-   "title": "Round 2027-01: operations (who compiles the table, and six smaller gaps)",
-   "url": "https://github.com/Composable-Evidence-Criteria/action-ref-conformance/issues/15"
-  },
-  {
-   "item": "Composable-Evidence-Criteria/action-ref-conformance#15",
-   "type": "comment",
-   "author": "kenneives",
-   "at": "2026-12-12T03:51:08Z",
-   "url": "https://github.com/Composable-Evidence-Criteria/action-ref-conformance/issues/15#issuecomment-7643801066",
-   "text": "Thanks, @giskard09. I can compile the table between January 30 and February 4. No objection to the other six points.\n\nOne tie to add before I do: beyond maintaining AgentAvow, I contributed text to the action-ref draft (the prevalence figure and references in the introduction, from -04 onward), and the draft cites AgentAvow's evidence-anchor conformance set. If the other committers think that rules me out for the action-ref rows, I'm happy to compile the rest and leave those to @magentixai or to the \"not checked by a committer\" note. I'll also state any other tie per row, and won't compile a r"
-  },
-  {
-   "item": "Composable-Evidence-Criteria/action-ref-conformance#15",
-   "type": "comment",
-   "author": "giskard09",
-   "at": "2026-12-12T03:56:25Z",
-   "url": "https://github.com/Composable-Evidence-Criteria/action-ref-conformance/issues/15#issuecomment-7643887358",
-   "text": "Thank you, @kenneives. I'll name you as compiler in the PR that adds these points to the round README, and add your tie to GOVERNANCE.md in the same PR. One addition for the record: the draft also lists you as co-author on its title page (from -02), so I'd write the tie as \"co-author of draft-etcheverry-action-ref, which cites AgentAvow (Section 11) and evidence-anchor-static-analysis-v0 (Appendix A.4)\". Tell me if you'd word it differently, or would rather add it yourself.\n\nWhether that tie rules you out for the action-ref rows is a question about my own rows, so I'll stay out of it and go wi"
-  },
-  {
-   "item": "Composable-Evidence-Criteria/action-ref-conformance#15",
-   "type": "comment",
-   "author": "kenneives",
-   "at": "2026-12-12T04:19:06Z",
-   "url": "https://github.com/Composable-Evidence-Criteria/action-ref-conformance/issues/15#issuecomment-7644257785",
-   "text": "Thanks, @giskard09, that wording is right; it's in #16 so you don't need to add it to your PR. Since I'm a co-author of the draft, I'll step back from the action-ref rows and compile the rest of the table. @magentixai, could you take the action-ref rows? If not, they carry the \"not checked by a committer\" note.\n"
-  },
-  {
-   "item": "Composable-Evidence-Criteria/action-ref-conformance#16",
-   "type": "review",
-   "author": "giskard09",
-   "at": "2026-12-12T15:44:23Z",
-   "url": "https://github.com/Composable-Evidence-Criteria/action-ref-conformance/pull/16#pullrequestreview-6313811046",
-   "text": "[review: APPROVED] "
-  },
-  {
-   "item": "mirjak/audit-bof-preparation#82",
-   "type": "comment",
-   "author": "giskard09",
-   "at": "2026-12-12T01:09:30Z",
-   "url": "https://github.com/mirjak/audit-bof-preparation/issues/82#issuecomment-7640893559",
-   "title": "Charter, deliverable 2: completeness within a stated scope, and an acceptance test for the data models",
-   "text": "+1 to the second sentence, to Laurent's clarification, and to publishing the expected results before the verifiers run.\n\nOne addition makes the outcome checkable by an outsider: each run should state how the verifier relates to the authors of the test cases. A verifier written by those authors, one written by someone else with their tooling, and one written from the documented rules alone can all agree, but only the last is direct evidence that the text, rather than shared code, produced the result. Staford's run above already states it (\"a new reader written clean-room from the archive README",
-   "source": "user:giskard09"
-  },
-  {
-   "item": "ogasurfproject-jpg/horizon-shield#233",
-   "type": "new_issue",
-   "author": "giskard09",
-   "at": "2026-12-12T01:27:47Z",
-   "title": "Round 2027-01: s5 as a submission?",
-   "url": "https://github.com/ogasurfproject-jpg/horizon-shield/issues/233",
-   "source": "user:giskard09"
-  },
-  {
-   "item": "ogasurfproject-jpg/horizon-shield#233",
-   "type": "comment",
-   "author": "giskard09",
-   "at": "2026-12-12T02:25:57Z",
-   "url": "https://github.com/ogasurfproject-jpg/horizon-shield/issues/233#issuecomment-7642329651",
-   "title": "Round 2027-01: s5 as a submission?",
-   "text": "Thank you, @ogasurfproject-jpg, both for submitting s5 and for offering to rerun other submissions with your own reader. Under rule 3 such a run is labelled \"independent implementation\", which, as you put it, is the part an author cannot supply for their own set. Nothing else is needed before January 4.",
-   "source": "user:giskard09"
-  },
-  {
-   "item": "creatornader/atrib#806",
-   "type": "new_issue",
-   "author": "giskard09",
-   "at": "2026-12-12T02:40:04Z",
-   "title": "Round 2027-01: an atrib conformance set as a submission?",
-   "url": "https://github.com/creatornader/atrib/issues/806",
+   "at": "2026-12-13T01:54:09Z",
+   "title": null,
+   "url": null,
    "source": "user:giskard09"
   }
  ],
@@ -179,7 +104,7 @@
    }
   },
   "magentixai/axes": {
-   "checked": "2026-12-12T20:56:52+00:00",
+   "checked": "2026-12-13T20:12:12+00:00",
    "stargazers_count": 1,
    "forks_count": 0,
    "subscribers_count": 0,
@@ -280,7 +205,7 @@
   },
   "user:giskard09": {
    "events_seen": 100,
-   "latest_event": "2026-12-12T15:44:25Z"
+   "latest_event": "2026-12-13T01:55:41Z"
   }
  },
  "first_run": false
