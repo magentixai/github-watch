@@ -429,7 +429,7 @@
    "state": "open",
    "state_reason": null,
    "labels": [],
-   "comments": 288,
+   "comments": 289,
    "comment_ids": [
     5011570068,
     5015656529,
@@ -718,14 +718,15 @@
     7198938605,
     7221106990,
     7224448161,
-    7227256789
+    7227256789,
+    7711553780
    ],
-   "updated_at": "2026-11-27T20:11:07Z",
+   "updated_at": "2026-12-14T19:39:34Z",
    "last_comment": {
-    "author": "kemppelinvestments-del",
-    "at": "2026-11-27T20:11:07Z",
-    "url": "https://github.com/x402-foundation/x402/issues/2887#issuecomment-7227256789",
-    "text": "@giskard09 thanks, that's a useful pointer. Naming the hash algorithm in the receipt is cleaner than making verifiers infer it from the job type. We may add a hash_algo field (sha256 | keccak256) to our receipts and criteria docs so an adapter can read the mode directly. Noted that your validator only covers sha256 over RFC 8785.\n\nCarter\nAgentKoin"
+    "author": "hheskihoran",
+    "at": "2026-12-14T19:39:34Z",
+    "url": "https://github.com/x402-foundation/x402/issues/2887#issuecomment-7711553780",
+    "text": "@kemppelinvestments-del the adapter is written: https://github.com/inamprotocol/inam-protocol/blob/main/examples/agentkoin/adapter.ts\n\nIt reads a job's proof and builds the content of a receipt for the client and the provider to sign, with the verdict transaction in `settlement`. Following your note on hash modes, it does not infer the algorithm: it takes the bytes behind `specHash` and `deliverableHash` and refuses unless they reproduce the on-chain values under SHA-256 or keccak256. Checked on job 42 with the canary preimages you posted, from the recorded proof and from the live testnet endp"
    }
   },
   "x402-foundation/x402#3220": {
@@ -826,10 +827,10 @@
    "msg": "docs(readme): make the verify-impl example fail closed on timestamp grammar (#3)"
   }
  },
- "last_checked": "2026-12-13T20:12:12+00:00",
+ "last_checked": "2026-12-14T23:08:00+00:00",
  "repos": {
   "magentixai/axes": {
-   "checked": "2026-12-13T20:12:12+00:00",
+   "checked": "2026-12-14T23:08:00+00:00",
    "items": {
     "31": {
      "title": "spec: envelope signature profile axes:envelope_signature_ed25519@1 (D-060)",
@@ -1190,10 +1191,10 @@
      "title": "Round 2027-01: operations (who compiles the table, and six smaller gaps)",
      "state": "open",
      "pr": false,
-     "comments": 3,
+     "comments": 5,
      "author": "giskard09",
      "url": "https://github.com/Composable-Evidence-Criteria/action-ref-conformance/issues/15",
-     "updated_at": "2026-12-12T04:19:07Z"
+     "updated_at": "2026-12-14T17:07:00Z"
     },
     "14": {
      "title": "pairs/0002: an APS AuthorityDelegationV1 chain carried as AMEP evidence (#12)",
@@ -1375,6 +1376,8 @@
     7643801066,
     7643887358,
     7644257785,
+    7683050350,
+    7707238070,
     6313811046,
     6250126806,
     5912385778,
@@ -1400,6 +1403,19 @@
  },
  "user_events": {
   "giskard09": [
+   "23429919504",
+   "23429757422",
+   "23429661719",
+   "23428320155",
+   "23427862249",
+   "23427696629",
+   "23400267935",
+   "23397425572",
+   "23397084604",
+   "23396071695",
+   "23395405822",
+   "23329043538",
+   "23328837654",
    "30059090540",
    "30034062599",
    "30019425721",
@@ -1486,20 +1502,7 @@
    "29395831099",
    "29395632142",
    "22495494035",
-   "29373098580",
-   "29367106927",
-   "29360678046",
-   "22471476384",
-   "22471157712",
-   "22471136048",
-   "22471032969",
-   "22470118824",
-   "22470038328",
-   "22468980054",
-   "22468926442",
-   "22468863570",
-   "22468758015",
-   "22468465184"
+   "29373098580"
   ]
  }
 }
