@@ -429,7 +429,7 @@
    "state": "open",
    "state_reason": null,
    "labels": [],
-   "comments": 292,
+   "comments": 293,
    "comment_ids": [
     5011570068,
     5015656529,
@@ -722,14 +722,15 @@
     7711553780,
     7728090711,
     7736876631,
-    7742898139
+    7742898139,
+    7772975440
    ],
-   "updated_at": "2026-12-15T16:59:05Z",
+   "updated_at": "2026-12-16T13:51:43Z",
    "last_comment": {
-    "author": "imokokok",
-    "at": "2026-12-15T16:59:05Z",
-    "url": "https://github.com/x402-foundation/x402/issues/2887#issuecomment-7742898139",
-    "text": "@giskard09 Confirmed, and the correction stands: my three proposed fields protect a verifier only when the signature or the digest covers them. Declared beside the digest they are relay-controlled metadata, and whoever relays the receipt picking a weaker check is exactly the failure you describe. I withdraw the suggestion in that form.\n\nFor our own receipts the protection is structural rather than declared: everything a verifier needs is a signed member of the EIP-712 struct (requestHash and the bytes32 commitments), the derivation is fixed by the schema version the verifier re-derives from th"
+    "author": "kemppelinvestments-del",
+    "at": "2026-12-16T13:51:43Z",
+    "url": "https://github.com/x402-foundation/x402/issues/2887#issuecomment-7772975440",
+    "text": "@hheskihoran thanks, this is great work. Refusing unless the bytes reproduce the on-chain specHash/deliverableHash under SHA-256 or keccak256 is the right call. Good catch on job 42: for canary jobs, criteria.hashAlgorithm was wrong (the specHash is SHA-256 over the canary spec, not keccak256 of the default notary spec text). That label is corrected on testnet now. Job 42's proof reports criteria.hashAlgorithm as \"sha256(RFC8785(agentkoin-canary/v1 canary spec))\", and the served proof still verifies: https://testnet.agentcoinhq.com/v1/jobs/42/proof\n\n@giskard09 @imokokok agreed on the refined r"
    }
   },
   "x402-foundation/x402#3220": {
@@ -830,10 +831,10 @@
    "msg": "feat(vectors): add five cases for blocked and replayed actions (#4)"
   }
  },
- "last_checked": "2026-12-16T01:26:46+00:00",
+ "last_checked": "2026-12-16T16:13:22+00:00",
  "repos": {
   "magentixai/axes": {
-   "checked": "2026-12-16T01:26:46+00:00",
+   "checked": "2026-12-16T16:13:22+00:00",
    "items": {
     "31": {
      "title": "spec: envelope signature profile axes:envelope_signature_ed25519@1 (D-060)",
@@ -1406,6 +1407,11 @@
  },
  "user_events": {
   "giskard09": [
+   "23695259373",
+   "30310834376",
+   "30296209491",
+   "23631413621",
+   "23631247596",
    "23615553084",
    "23613663619",
    "30277887919",
@@ -1500,12 +1506,7 @@
    "22697223687",
    "22694815905",
    "22622099405",
-   "22620449669",
-   "22620238149",
-   "22610900422",
-   "22609505238",
-   "22607754058",
-   "22607636851"
+   "22620449669"
   ]
  }
 }

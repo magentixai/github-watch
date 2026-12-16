@@ -1,81 +1,31 @@
 {
- "checked_at": "2026-12-16T01:26:46+00:00",
- "previous_check": "2026-12-14T23:08:00+00:00",
+ "checked_at": "2026-12-16T16:13:22+00:00",
+ "previous_check": "2026-12-16T01:26:46+00:00",
  "changes": [
   {
    "item": "x402-foundation/x402#2887",
    "type": "comment",
-   "author": "imokokok",
-   "at": "2026-12-15T08:07:34Z",
-   "url": "https://github.com/x402-foundation/x402/issues/2887#issuecomment-7728090711",
-   "text": "The AgentKoin modes incident above is a clean live demonstration of a point from #2833: a hash is only usable for verification when the receipt pins what was hashed and how, and a verifier must never infer it. Naming hash_algo (as @giskard09's action-ref does) fixes one axis, but AgentKoin's four modes differ on three axes at once:\n\n- algorithm: sha256 or keccak256\n- canonicalization: RFC 8785 (JCS) bytes, raw UTF-8 of a string, or notary spec text\n- preimage kind: criteria doc, canary string `agentkoin-canary:<requestId>`, receipt, or request body\n\n`criteria.hashAlgorithm` saying \"keccak256(d"
+   "author": "kemppelinvestments-del",
+   "at": "2026-12-16T13:51:43Z",
+   "url": "https://github.com/x402-foundation/x402/issues/2887#issuecomment-7772975440",
+   "text": "@hheskihoran thanks, this is great work. Refusing unless the bytes reproduce the on-chain specHash/deliverableHash under SHA-256 or keccak256 is the right call. Good catch on job 42: for canary jobs, criteria.hashAlgorithm was wrong (the specHash is SHA-256 over the canary spec, not keccak256 of the default notary spec text). That label is corrected on testnet now. Job 42's proof reports criteria.hashAlgorithm as \"sha256(RFC8785(agentkoin-canary/v1 canary spec))\", and the served proof still verifies: https://testnet.agentcoinhq.com/v1/jobs/42/proof\n\n@giskard09 @imokokok agreed on the refined r"
   },
   {
-   "item": "x402-foundation/x402#2887",
-   "type": "comment",
+   "item": "giskard09/argentum-core#230",
+   "type": "new_pr",
    "author": "giskard09",
-   "at": "2026-12-15T13:39:18Z",
-   "url": "https://github.com/x402-foundation/x402/issues/2887#issuecomment-7736876631",
-   "text": "@imokokok a correction on our side, since you cite action-ref for `hash_algo`. Our spec changed on 8 Dec: `hash_algo` and `preimage_format` are not part of the preimage, and the spec defines no signature over the envelope, so anyone handling a receipt can rewrite them without changing the digest. A verifier must not choose a hash function or a serialization from them. It reads the derivation from the `action_ref` string itself (a bare 64-character lowercase hex string is v1, SHA-256 over JCS; a `v2:` prefix is v2), and a different function or serialization gets a new marker in that string, not"
-  },
-  {
-   "item": "x402-foundation/x402#2887",
-   "type": "comment",
-   "author": "imokokok",
-   "at": "2026-12-15T16:59:05Z",
-   "url": "https://github.com/x402-foundation/x402/issues/2887#issuecomment-7742898139",
-   "text": "@giskard09 Confirmed, and the correction stands: my three proposed fields protect a verifier only when the signature or the digest covers them. Declared beside the digest they are relay-controlled metadata, and whoever relays the receipt picking a weaker check is exactly the failure you describe. I withdraw the suggestion in that form.\n\nFor our own receipts the protection is structural rather than declared: everything a verifier needs is a signed member of the EIP-712 struct (requestHash and the bytes32 commitments), the derivation is fixed by the schema version the verifier re-derives from th"
-  },
-  {
-   "item": "giskard09/action-ref-conformance",
-   "type": "ref_moved",
-   "ref": "refs/heads/main",
-   "from": "f64fe9e",
-   "to": "2ec568a",
-   "commits": [
-    {
-     "sha": "2ec568a",
-     "author": "Arian Gogani",
-     "at": "2026-12-15T23:25:26Z",
-     "msg": "feat(vectors): add five cases for blocked and replayed actions (#4)"
-    }
-   ],
-   "files": [
-    {
-     "file": "vectors/behaviors/blocked-and-replayed.json",
-     "status": "added"
-    }
-   ],
-   "url": "https://github.com/giskard09/action-ref-conformance/compare/f64fe9eda4a113bb2842c079478ef9a0b4244a0d...2ec568a5b1c623c72de9bbd2e94516888533651d"
-  },
-  {
-   "item": "x402-foundation/x402#3304",
-   "type": "review",
-   "author": "giskard09",
-   "at": "2026-12-15T02:30:55Z",
-   "url": "https://github.com/x402-foundation/x402/pull/3304#pullrequestreview-6343320753",
+   "at": "2026-12-16T02:45:15Z",
    "title": null,
-   "text": "Approving at the current head, `c7cc8b3`. My previous approval was on `7f7489b`, so it does not cover this commit.\n\nI read the diff against `7f7489b`: one file, text only, and `responseHash`, the fixed point and the worked vector are unchanged.\n\nI checked the facts the new text relies on. The extension's identifier is `offer-receipt`, as used under `extensions` in its spec. Its version-1 receipt payload (\u00a75.2) lists `version`, `network`, `resourceUrl`, `payer`, `issuedAt` and an optional `transaction`, and \u00a75.3 fixes the same members as the EIP-712 `Receipt` type, so neither `responseHash` nor",
+   "url": null,
    "source": "user:giskard09"
   },
   {
-   "item": "x402-foundation/x402#2833",
-   "type": "comment",
+   "item": "AMathur20/draft-laurie-scitt-tmif-profile#3",
+   "type": "new_issue",
    "author": "giskard09",
-   "at": "2026-12-15T13:50:22Z",
-   "url": "https://github.com/x402-foundation/x402/issues/2833#issuecomment-7737187550",
-   "title": "Extension proposal: delivery-receipt attestation (proof-of-delivery for x402 responses)",
-   "text": "@nutstrut the set linked in my correction above (3f94107) also covers the other half of your distinction, byte-identical requests that are separate orders. Before settlement, a key minted per order (d06) and `order_binding_ref` (d08) tell the two orders apart; `action_ref` does so only through its timestamp, and not within one millisecond (d01, d02), and a key derived from the offer does not at all (d07). Vectors r01 to r03 are the retry half. Vectors g01 to g04 are downgrades; in g04 the ref travels only in our own unsigned action-ref envelope, so removing it is caught by no check, only by a ",
-   "source": "user:giskard09"
-  },
-  {
-   "item": "a2aproject/a2a-tck#228",
-   "type": "comment",
-   "author": "giskard09",
-   "at": "2026-12-15T23:44:43Z",
-   "url": "https://github.com/a2aproject/a2a-tck/pull/228#issuecomment-7753667264",
-   "title": "Add RFC 8785 canonicalization conformance vectors (a2a-jcs-v01, Layer A)",
-   "text": "@astrogilda thanks for letting me know, and no problem. We'll look for the result here.",
+   "at": "2026-12-16T14:28:59Z",
+   "title": "Section 4.2.2: what the anchored value encodes, and RFC 3161 tokens under a policy that requires anchoring",
+   "url": "https://github.com/AMathur20/draft-laurie-scitt-tmif-profile/issues/3",
    "source": "user:giskard09"
   }
  ],
@@ -132,13 +82,13 @@
    "state": "open",
    "state_reason": null,
    "labels": [],
-   "comments": 292,
-   "updated_at": "2026-12-15T16:59:05Z",
+   "comments": 293,
+   "updated_at": "2026-12-16T13:51:43Z",
    "last_comment": {
-    "author": "imokokok",
-    "at": "2026-12-15T16:59:05Z",
-    "url": "https://github.com/x402-foundation/x402/issues/2887#issuecomment-7742898139",
-    "text": "@giskard09 Confirmed, and the correction stands: my three proposed fields protect a verifier only when the signature or the digest covers them. Declared beside the digest they are relay-controlled metadata, and whoever relays the receipt picking a weaker check is exactly the failure you describe. I withdraw the suggestion in that form.\n\nFor our own receipts the protection is structural rather than declared: everything a verifier needs is a signed member of the EIP-712 struct (requestHash and the bytes32 commitments), the derivation is fixed by the schema version the verifier re-derives from th"
+    "author": "kemppelinvestments-del",
+    "at": "2026-12-16T13:51:43Z",
+    "url": "https://github.com/x402-foundation/x402/issues/2887#issuecomment-7772975440",
+    "text": "@hheskihoran thanks, this is great work. Refusing unless the bytes reproduce the on-chain specHash/deliverableHash under SHA-256 or keccak256 is the right call. Good catch on job 42: for canary jobs, criteria.hashAlgorithm was wrong (the specHash is SHA-256 over the canary spec, not keccak256 of the default notary spec text). That label is corrected on testnet now. Job 42's proof reports criteria.hashAlgorithm as \"sha256(RFC8785(agentkoin-canary/v1 canary spec))\", and the served proof still verifies: https://testnet.agentcoinhq.com/v1/jobs/42/proof\n\n@giskard09 @imokokok agreed on the refined r"
    }
   },
   "x402-foundation/x402#3220": {
@@ -171,7 +121,7 @@
    }
   },
   "magentixai/axes": {
-   "checked": "2026-12-16T01:26:46+00:00",
+   "checked": "2026-12-16T16:13:22+00:00",
    "stargazers_count": 1,
    "forks_count": 0,
    "subscribers_count": 0,
@@ -272,7 +222,7 @@
   },
   "user:giskard09": {
    "events_seen": 100,
-   "latest_event": "2026-12-15T23:44:43Z"
+   "latest_event": "2026-12-16T14:28:59Z"
   }
  },
  "first_run": false
