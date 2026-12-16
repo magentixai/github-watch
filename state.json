@@ -429,7 +429,7 @@
    "state": "open",
    "state_reason": null,
    "labels": [],
-   "comments": 289,
+   "comments": 292,
    "comment_ids": [
     5011570068,
     5015656529,
@@ -719,14 +719,17 @@
     7221106990,
     7224448161,
     7227256789,
-    7711553780
+    7711553780,
+    7728090711,
+    7736876631,
+    7742898139
    ],
-   "updated_at": "2026-12-14T19:39:34Z",
+   "updated_at": "2026-12-15T16:59:05Z",
    "last_comment": {
-    "author": "hheskihoran",
-    "at": "2026-12-14T19:39:34Z",
-    "url": "https://github.com/x402-foundation/x402/issues/2887#issuecomment-7711553780",
-    "text": "@kemppelinvestments-del the adapter is written: https://github.com/inamprotocol/inam-protocol/blob/main/examples/agentkoin/adapter.ts\n\nIt reads a job's proof and builds the content of a receipt for the client and the provider to sign, with the verdict transaction in `settlement`. Following your note on hash modes, it does not infer the algorithm: it takes the bytes behind `specHash` and `deliverableHash` and refuses unless they reproduce the on-chain values under SHA-256 or keccak256. Checked on job 42 with the canary preimages you posted, from the recorded proof and from the live testnet endp"
+    "author": "imokokok",
+    "at": "2026-12-15T16:59:05Z",
+    "url": "https://github.com/x402-foundation/x402/issues/2887#issuecomment-7742898139",
+    "text": "@giskard09 Confirmed, and the correction stands: my three proposed fields protect a verifier only when the signature or the digest covers them. Declared beside the digest they are relay-controlled metadata, and whoever relays the receipt picking a weaker check is exactly the failure you describe. I withdraw the suggestion in that form.\n\nFor our own receipts the protection is structural rather than declared: everything a verifier needs is a signed member of the EIP-712 struct (requestHash and the bytes32 commitments), the derivation is fixed by the schema version the verifier re-derives from th"
    }
   },
   "x402-foundation/x402#3220": {
@@ -818,19 +821,19 @@
   "refs": {
    "refs/heads/fix/readme-example-fail-closed": "3e7fd8ba5706d1a0f3cc75358e0d489675ca5a34",
    "refs/heads/lab-seed": "56e25a8353ba02b76edb072c5bd405b56238bb12",
-   "refs/heads/main": "f64fe9eda4a113bb2842c079478ef9a0b4244a0d",
+   "refs/heads/main": "2ec568a5b1c623c72de9bbd2e94516888533651d",
    "refs/tags/v1": "2cb873a7bcedd8197ebbf1cb85bc3bff1194d3c0"
   },
   "main_latest": {
-   "sha": "f64fe9e",
-   "at": "2026-12-02T15:14:12Z",
-   "msg": "docs(readme): make the verify-impl example fail closed on timestamp grammar (#3)"
+   "sha": "2ec568a",
+   "at": "2026-12-15T23:25:26Z",
+   "msg": "feat(vectors): add five cases for blocked and replayed actions (#4)"
   }
  },
- "last_checked": "2026-12-14T23:08:00+00:00",
+ "last_checked": "2026-12-16T01:26:46+00:00",
  "repos": {
   "magentixai/axes": {
-   "checked": "2026-12-14T23:08:00+00:00",
+   "checked": "2026-12-16T01:26:46+00:00",
    "items": {
     "31": {
      "title": "spec: envelope signature profile axes:envelope_signature_ed25519@1 (D-060)",
@@ -1403,6 +1406,14 @@
  },
  "user_events": {
   "giskard09": [
+   "23615553084",
+   "23613663619",
+   "30277887919",
+   "23547450703",
+   "23546187636",
+   "23482081922",
+   "30182354227",
+   "30179772695",
    "23429919504",
    "23429757422",
    "23429661719",
@@ -1494,15 +1505,7 @@
    "22610900422",
    "22609505238",
    "22607754058",
-   "22607636851",
-   "22607609465",
-   "22606995177",
-   "29410117749",
-   "29404822569",
-   "29395831099",
-   "29395632142",
-   "22495494035",
-   "29373098580"
+   "22607636851"
   ]
  }
 }

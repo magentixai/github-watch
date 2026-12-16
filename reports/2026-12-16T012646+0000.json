@@ -1,0 +1,279 @@
+{
+ "checked_at": "2026-12-16T01:26:46+00:00",
+ "previous_check": "2026-12-14T23:08:00+00:00",
+ "changes": [
+  {
+   "item": "x402-foundation/x402#2887",
+   "type": "comment",
+   "author": "imokokok",
+   "at": "2026-12-15T08:07:34Z",
+   "url": "https://github.com/x402-foundation/x402/issues/2887#issuecomment-7728090711",
+   "text": "The AgentKoin modes incident above is a clean live demonstration of a point from #2833: a hash is only usable for verification when the receipt pins what was hashed and how, and a verifier must never infer it. Naming hash_algo (as @giskard09's action-ref does) fixes one axis, but AgentKoin's four modes differ on three axes at once:\n\n- algorithm: sha256 or keccak256\n- canonicalization: RFC 8785 (JCS) bytes, raw UTF-8 of a string, or notary spec text\n- preimage kind: criteria doc, canary string `agentkoin-canary:<requestId>`, receipt, or request body\n\n`criteria.hashAlgorithm` saying \"keccak256(d"
+  },
+  {
+   "item": "x402-foundation/x402#2887",
+   "type": "comment",
+   "author": "giskard09",
+   "at": "2026-12-15T13:39:18Z",
+   "url": "https://github.com/x402-foundation/x402/issues/2887#issuecomment-7736876631",
+   "text": "@imokokok a correction on our side, since you cite action-ref for `hash_algo`. Our spec changed on 8 Dec: `hash_algo` and `preimage_format` are not part of the preimage, and the spec defines no signature over the envelope, so anyone handling a receipt can rewrite them without changing the digest. A verifier must not choose a hash function or a serialization from them. It reads the derivation from the `action_ref` string itself (a bare 64-character lowercase hex string is v1, SHA-256 over JCS; a `v2:` prefix is v2), and a different function or serialization gets a new marker in that string, not"
+  },
+  {
+   "item": "x402-foundation/x402#2887",
+   "type": "comment",
+   "author": "imokokok",
+   "at": "2026-12-15T16:59:05Z",
+   "url": "https://github.com/x402-foundation/x402/issues/2887#issuecomment-7742898139",
+   "text": "@giskard09 Confirmed, and the correction stands: my three proposed fields protect a verifier only when the signature or the digest covers them. Declared beside the digest they are relay-controlled metadata, and whoever relays the receipt picking a weaker check is exactly the failure you describe. I withdraw the suggestion in that form.\n\nFor our own receipts the protection is structural rather than declared: everything a verifier needs is a signed member of the EIP-712 struct (requestHash and the bytes32 commitments), the derivation is fixed by the schema version the verifier re-derives from th"
+  },
+  {
+   "item": "giskard09/action-ref-conformance",
+   "type": "ref_moved",
+   "ref": "refs/heads/main",
+   "from": "f64fe9e",
+   "to": "2ec568a",
+   "commits": [
+    {
+     "sha": "2ec568a",
+     "author": "Arian Gogani",
+     "at": "2026-12-15T23:25:26Z",
+     "msg": "feat(vectors): add five cases for blocked and replayed actions (#4)"
+    }
+   ],
+   "files": [
+    {
+     "file": "vectors/behaviors/blocked-and-replayed.json",
+     "status": "added"
+    }
+   ],
+   "url": "https://github.com/giskard09/action-ref-conformance/compare/f64fe9eda4a113bb2842c079478ef9a0b4244a0d...2ec568a5b1c623c72de9bbd2e94516888533651d"
+  },
+  {
+   "item": "x402-foundation/x402#3304",
+   "type": "review",
+   "author": "giskard09",
+   "at": "2026-12-15T02:30:55Z",
+   "url": "https://github.com/x402-foundation/x402/pull/3304#pullrequestreview-6343320753",
+   "title": null,
+   "text": "Approving at the current head, `c7cc8b3`. My previous approval was on `7f7489b`, so it does not cover this commit.\n\nI read the diff against `7f7489b`: one file, text only, and `responseHash`, the fixed point and the worked vector are unchanged.\n\nI checked the facts the new text relies on. The extension's identifier is `offer-receipt`, as used under `extensions` in its spec. Its version-1 receipt payload (\u00a75.2) lists `version`, `network`, `resourceUrl`, `payer`, `issuedAt` and an optional `transaction`, and \u00a75.3 fixes the same members as the EIP-712 `Receipt` type, so neither `responseHash` nor",
+   "source": "user:giskard09"
+  },
+  {
+   "item": "x402-foundation/x402#2833",
+   "type": "comment",
+   "author": "giskard09",
+   "at": "2026-12-15T13:50:22Z",
+   "url": "https://github.com/x402-foundation/x402/issues/2833#issuecomment-7737187550",
+   "title": "Extension proposal: delivery-receipt attestation (proof-of-delivery for x402 responses)",
+   "text": "@nutstrut the set linked in my correction above (3f94107) also covers the other half of your distinction, byte-identical requests that are separate orders. Before settlement, a key minted per order (d06) and `order_binding_ref` (d08) tell the two orders apart; `action_ref` does so only through its timestamp, and not within one millisecond (d01, d02), and a key derived from the offer does not at all (d07). Vectors r01 to r03 are the retry half. Vectors g01 to g04 are downgrades; in g04 the ref travels only in our own unsigned action-ref envelope, so removing it is caught by no check, only by a ",
+   "source": "user:giskard09"
+  },
+  {
+   "item": "a2aproject/a2a-tck#228",
+   "type": "comment",
+   "author": "giskard09",
+   "at": "2026-12-15T23:44:43Z",
+   "url": "https://github.com/a2aproject/a2a-tck/pull/228#issuecomment-7753667264",
+   "title": "Add RFC 8785 canonicalization conformance vectors (a2a-jcs-v01, Layer A)",
+   "text": "@astrogilda thanks for letting me know, and no problem. We'll look for the result here.",
+   "source": "user:giskard09"
+  }
+ ],
+ "failures": [],
+ "summary": {
+  "LF-Decentralized-Trust/lab-proposals#2": {
+   "title": "[Lab Proposal] recomputable-evidence",
+   "state": "closed",
+   "state_reason": "completed",
+   "labels": [
+    "Approved"
+   ],
+   "comments": 46,
+   "updated_at": "2026-09-24T08:40:46Z",
+   "last_comment": {
+    "author": "ryjones",
+    "at": "2026-09-24T08:40:46Z",
+    "url": "https://github.com/LF-Decentralized-Trust/lab-proposals/issues/2#issuecomment-5810796376",
+    "text": "Approved see #20 "
+   }
+  },
+  "Agent-Authority-Conformance/aps-conformance-suite#121": {
+   "title": "Cross-referencing with a proposed LFDT lab (recomputable-evidence)",
+   "state": "closed",
+   "state_reason": "completed",
+   "labels": [],
+   "comments": 4,
+   "updated_at": "2026-10-20T15:06:35Z",
+   "last_comment": {
+    "author": "giskard09",
+    "at": "2026-10-01T19:38:30Z",
+    "url": "https://github.com/Agent-Authority-Conformance/aps-conformance-suite/issues/121#issuecomment-5939128229",
+    "text": "@aeoess Thanks for closing the loop directly \u2014 that's exactly the boundary we intended. Noted on pinning to a tag/commit on main rather than a moving branch, and checking CLARIFICATIONS.md for any later correction. Appreciate you, Martin and source-origin working through this with us."
+   }
+  },
+  "x402-foundation/tsc#4": {
+   "title": "AGENDA TOPIC - Answer the post-settlement accountability scope question and charter an evidence-record working group",
+   "state": "open",
+   "state_reason": null,
+   "labels": [
+    "tac-meeting-short"
+   ],
+   "comments": 322,
+   "updated_at": "2026-12-11T06:54:37Z",
+   "last_comment": {
+    "author": "TKCollective",
+    "at": "2026-12-11T06:54:37Z",
+    "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-7612681461",
+    "text": "@robertolocatelli81-dev @babyblueviper1 @Tetsurohhori \u2014 thank you for the cases and reruns that helped clarify the full-resource rule.\n\nSection 5.4.1(a) of draft-krausz-verification-state-04 now makes the result explicit. For a `full_resource` entry, if `resource_sha256` is present, non-null and malformed, the verifier reports both `resource_sha256_present_for_full_resource` and `resource_sha256_not_lowercase_hex64`.\n\nThe rev9 corpus is unchanged. The eight cases from TKCollective/tanilo-receipt-spec#11 remain proposed additions for rev10.\n\nhttps://datatracker.ietf.org/doc/draft-krausz-verific"
+   }
+  },
+  "x402-foundation/x402#2887": {
+   "title": "Correctness/dispute layer as the missing piece downstream of settlement",
+   "state": "open",
+   "state_reason": null,
+   "labels": [],
+   "comments": 292,
+   "updated_at": "2026-12-15T16:59:05Z",
+   "last_comment": {
+    "author": "imokokok",
+    "at": "2026-12-15T16:59:05Z",
+    "url": "https://github.com/x402-foundation/x402/issues/2887#issuecomment-7742898139",
+    "text": "@giskard09 Confirmed, and the correction stands: my three proposed fields protect a verifier only when the signature or the digest covers them. Declared beside the digest they are relay-controlled metadata, and whoever relays the receipt picking a weaker check is exactly the failure you describe. I withdraw the suggestion in that form.\n\nFor our own receipts the protection is structural rather than declared: everything a verifier needs is a signed member of the EIP-712 struct (requestHash and the bytes32 commitments), the derivation is fixed by the schema version the verifier re-derives from th"
+   }
+  },
+  "x402-foundation/x402#3220": {
+   "title": "Add `authority` extension: bounded, offline-verifiable spending mandates",
+   "state": "open",
+   "state_reason": null,
+   "labels": [
+    "specs"
+   ],
+   "comments": 66,
+   "updated_at": "2026-11-17T12:25:50Z",
+   "last_comment": {
+    "author": "Fizzl13",
+    "at": "2026-10-27T21:02:29Z",
+    "url": "https://github.com/x402-foundation/x402/pull/3220#issuecomment-6453477294",
+    "text": "For reference: presign-guard's mandate check already refuses any payment whose nonce isn't exactly B (MANDATE_BINDING_MISMATCH), so composed slots are rejected today. We'll move our paymentId check to the 16..64 floor once the \u00a76 change lands.\n"
+   }
+  },
+  "giskard09/action-ref-conformance": {
+   "refs": {
+    "refs/heads/fix/readme-example-fail-closed": "3e7fd8ba5706d1a0f3cc75358e0d489675ca5a34",
+    "refs/heads/lab-seed": "56e25a8353ba02b76edb072c5bd405b56238bb12",
+    "refs/heads/main": "2ec568a5b1c623c72de9bbd2e94516888533651d",
+    "refs/tags/v1": "2cb873a7bcedd8197ebbf1cb85bc3bff1194d3c0"
+   },
+   "main_latest": {
+    "sha": "2ec568a",
+    "at": "2026-12-15T23:25:26Z",
+    "msg": "feat(vectors): add five cases for blocked and replayed actions (#4)"
+   }
+  },
+  "magentixai/axes": {
+   "checked": "2026-12-16T01:26:46+00:00",
+   "stargazers_count": 1,
+   "forks_count": 0,
+   "subscribers_count": 0,
+   "open_issues_count": 8,
+   "pushed_at": "2026-11-19T23:12:50Z",
+   "issues_tracked": 28
+  },
+  "Composable-Evidence-Criteria/.github": {
+   "main_latest": {
+    "sha": "9945f2c",
+    "at": "2026-09-30T08:29:38Z",
+    "msg": "Update name"
+   },
+   "files": {},
+   "open": {},
+   "issues_tracked": 0
+  },
+  "Composable-Evidence-Criteria/governance": {
+   "main_latest": {
+    "sha": "709573d",
+    "at": "2026-09-30T08:31:12Z",
+    "msg": "Update team names add repo"
+   },
+   "files": {
+    "teams.yaml": "7d9961c"
+   },
+   "open": {},
+   "issues_tracked": 2
+  },
+  "Composable-Evidence-Criteria/action-ref-conformance": {
+   "main_latest": {
+    "sha": "02d67fe",
+    "at": "2026-12-09T21:04:50Z",
+    "msg": "Merge pull request #14 from stafordtituss/pair-0002-aps-amep"
+   },
+   "files": {
+    "GOVERNANCE.md": "084fbd6"
+   },
+   "open": {
+    "16": {
+     "title": "GOVERNANCE: add kenneives's co-authorship of the action-ref draft as a tie",
+     "pr": true,
+     "comments": 0,
+     "author": "kenneives",
+     "url": "https://github.com/Composable-Evidence-Criteria/action-ref-conformance/pull/16"
+    },
+    "15": {
+     "title": "Round 2027-01: operations (who compiles the table, and six smaller gaps)",
+     "pr": false,
+     "comments": 5,
+     "author": "giskard09",
+     "url": "https://github.com/Composable-Evidence-Criteria/action-ref-conformance/issues/15"
+    },
+    "11": {
+     "title": "Proposal: a cross-verification round, open to any spec (first round January 2027)",
+     "pr": false,
+     "comments": 2,
+     "author": "giskard09",
+     "url": "https://github.com/Composable-Evidence-Criteria/action-ref-conformance/issues/11"
+    },
+    "9": {
+     "title": "draft-etcheverry-action-ref-04 published \u2014 Implementation Status section names this lab and AXES",
+     "pr": false,
+     "comments": 2,
+     "author": "giskard09",
+     "url": "https://github.com/Composable-Evidence-Criteria/action-ref-conformance/issues/9"
+    },
+    "7": {
+     "title": "Heads-up: Rama will offer paid conformance-QA engagements on top of this lab's public corpus",
+     "pr": false,
+     "comments": 4,
+     "author": "giskard09",
+     "url": "https://github.com/Composable-Evidence-Criteria/action-ref-conformance/issues/7"
+    },
+    "5": {
+     "title": "Lab communications: LFDT newsletter and meetup proposals, and who speaks for the lab",
+     "pr": false,
+     "comments": 5,
+     "author": "giskard09",
+     "url": "https://github.com/Composable-Evidence-Criteria/action-ref-conformance/issues/5"
+    },
+    "4": {
+     "title": "APS SDK passes the pinned action-ref v1 Action (verify-impl)",
+     "pr": false,
+     "comments": 0,
+     "author": "aeoess",
+     "url": "https://github.com/Composable-Evidence-Criteria/action-ref-conformance/issues/4"
+    },
+    "2": {
+     "title": "Lab name: recomputable-evidence is taken, proposed replacement",
+     "pr": false,
+     "comments": 7,
+     "author": "giskard09",
+     "url": "https://github.com/Composable-Evidence-Criteria/action-ref-conformance/issues/2"
+    }
+   },
+   "issues_tracked": 16
+  },
+  "user:giskard09": {
+   "events_seen": 100,
+   "latest_event": "2026-12-15T23:44:43Z"
+  }
+ },
+ "first_run": false
+}

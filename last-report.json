@@ -1,113 +1,81 @@
 {
- "checked_at": "2026-12-14T23:08:00+00:00",
- "previous_check": "2026-12-13T20:12:12+00:00",
+ "checked_at": "2026-12-16T01:26:46+00:00",
+ "previous_check": "2026-12-14T23:08:00+00:00",
  "changes": [
   {
    "item": "x402-foundation/x402#2887",
    "type": "comment",
-   "author": "hheskihoran",
-   "at": "2026-12-14T19:39:34Z",
-   "url": "https://github.com/x402-foundation/x402/issues/2887#issuecomment-7711553780",
-   "text": "@kemppelinvestments-del the adapter is written: https://github.com/inamprotocol/inam-protocol/blob/main/examples/agentkoin/adapter.ts\n\nIt reads a job's proof and builds the content of a receipt for the client and the provider to sign, with the verdict transaction in `settlement`. Following your note on hash modes, it does not infer the algorithm: it takes the bytes behind `specHash` and `deliverableHash` and refuses unless they reproduce the on-chain values under SHA-256 or keccak256. Checked on job 42 with the canary preimages you posted, from the recorded proof and from the live testnet endp"
+   "author": "imokokok",
+   "at": "2026-12-15T08:07:34Z",
+   "url": "https://github.com/x402-foundation/x402/issues/2887#issuecomment-7728090711",
+   "text": "The AgentKoin modes incident above is a clean live demonstration of a point from #2833: a hash is only usable for verification when the receipt pins what was hashed and how, and a verifier must never infer it. Naming hash_algo (as @giskard09's action-ref does) fixes one axis, but AgentKoin's four modes differ on three axes at once:\n\n- algorithm: sha256 or keccak256\n- canonicalization: RFC 8785 (JCS) bytes, raw UTF-8 of a string, or notary spec text\n- preimage kind: criteria doc, canary string `agentkoin-canary:<requestId>`, receipt, or request body\n\n`criteria.hashAlgorithm` saying \"keccak256(d"
   },
   {
-   "item": "Composable-Evidence-Criteria/action-ref-conformance#15",
+   "item": "x402-foundation/x402#2887",
    "type": "comment",
    "author": "giskard09",
-   "at": "2026-12-13T23:59:32Z",
-   "url": "https://github.com/Composable-Evidence-Criteria/action-ref-conformance/issues/15#issuecomment-7683050350",
-   "text": "One more point, proposed later than the others. On the SCITT list on December 13, Laurent Lemonnier asked, as a question for a future profile, whether a reader can tell which comparisons a check reproduced and which results it took as inputs.\n\n8. **Facts taken as given.** A run report also lists any fact the run took from the submitted vectors without recomputing or validating it, for example a block's Merkle root read from the vectors file rather than from a chain the runner validated, or a comparison result supplied as an input rather than recomputed. Point 4's table gets one more column, `t"
+   "at": "2026-12-15T13:39:18Z",
+   "url": "https://github.com/x402-foundation/x402/issues/2887#issuecomment-7736876631",
+   "text": "@imokokok a correction on our side, since you cite action-ref for `hash_algo`. Our spec changed on 8 Dec: `hash_algo` and `preimage_format` are not part of the preimage, and the spec defines no signature over the envelope, so anyone handling a receipt can rewrite them without changing the digest. A verifier must not choose a hash function or a serialization from them. It reads the derivation from the `action_ref` string itself (a bare 64-character lowercase hex string is v1, SHA-256 over JCS; a `v2:` prefix is v2), and a different function or serialization gets a new marker in that string, not"
   },
   {
-   "item": "Composable-Evidence-Criteria/action-ref-conformance#15",
+   "item": "x402-foundation/x402#2887",
    "type": "comment",
-   "author": "kenneives",
-   "at": "2026-12-14T17:07:00Z",
-   "url": "https://github.com/Composable-Evidence-Criteria/action-ref-conformance/issues/15#issuecomment-7707238070",
-   "text": "No problem for compiling, @giskard09. I'll copy the column as each runner writes it, with a blank meaning not stated, the same as the labels in point 6. Fine to include it in this PR."
+   "author": "imokokok",
+   "at": "2026-12-15T16:59:05Z",
+   "url": "https://github.com/x402-foundation/x402/issues/2887#issuecomment-7742898139",
+   "text": "@giskard09 Confirmed, and the correction stands: my three proposed fields protect a verifier only when the signature or the digest covers them. Declared beside the digest they are relay-controlled metadata, and whoever relays the receipt picking a weaker check is exactly the failure you describe. I withdraw the suggestion in that form.\n\nFor our own receipts the protection is structural rather than declared: everything a verifier needs is a signed member of the EIP-712 struct (requestHash and the bytes32 commitments), the derivation is fixed by the schema version the verifier re-derives from th"
   },
   {
-   "item": "johnInarti/fractalai-lab#8",
-   "type": "new_issue",
-   "author": "giskard09",
-   "at": "2026-12-14T00:02:59Z",
-   "title": "Round 2027-01: the ACR test vectors as a submission?",
-   "url": "https://github.com/johnInarti/fractalai-lab/issues/8",
-   "source": "user:giskard09"
+   "item": "giskard09/action-ref-conformance",
+   "type": "ref_moved",
+   "ref": "refs/heads/main",
+   "from": "f64fe9e",
+   "to": "2ec568a",
+   "commits": [
+    {
+     "sha": "2ec568a",
+     "author": "Arian Gogani",
+     "at": "2026-12-15T23:25:26Z",
+     "msg": "feat(vectors): add five cases for blocked and replayed actions (#4)"
+    }
+   ],
+   "files": [
+    {
+     "file": "vectors/behaviors/blocked-and-replayed.json",
+     "status": "added"
+    }
+   ],
+   "url": "https://github.com/giskard09/action-ref-conformance/compare/f64fe9eda4a113bb2842c079478ef9a0b4244a0d...2ec568a5b1c623c72de9bbd2e94516888533651d"
   },
   {
-   "item": "zhaoxinghua09-cell/interop-conformance-kit#5",
-   "type": "new_issue",
+   "item": "x402-foundation/x402#3304",
+   "type": "review",
    "author": "giskard09",
-   "at": "2026-12-14T13:14:12Z",
-   "title": "Round 2027-01: the kit as a submission, or as a runner?",
-   "url": "https://github.com/zhaoxinghua09-cell/interop-conformance-kit/issues/5",
+   "at": "2026-12-15T02:30:55Z",
+   "url": "https://github.com/x402-foundation/x402/pull/3304#pullrequestreview-6343320753",
+   "title": null,
+   "text": "Approving at the current head, `c7cc8b3`. My previous approval was on `7f7489b`, so it does not cover this commit.\n\nI read the diff against `7f7489b`: one file, text only, and `responseHash`, the fixed point and the worked vector are unchanged.\n\nI checked the facts the new text relies on. The extension's identifier is `offer-receipt`, as used under `extensions` in its spec. Its version-1 receipt payload (\u00a75.2) lists `version`, `network`, `resourceUrl`, `payer`, `issuedAt` and an optional `transaction`, and \u00a75.3 fixes the same members as the EIP-712 `Receipt` type, so neither `responseHash` nor",
    "source": "user:giskard09"
   },
   {
    "item": "x402-foundation/x402#2833",
    "type": "comment",
    "author": "giskard09",
-   "at": "2026-12-14T13:20:17Z",
-   "url": "https://github.com/x402-foundation/x402/issues/2833#issuecomment-7700265282",
+   "at": "2026-12-15T13:50:22Z",
+   "url": "https://github.com/x402-foundation/x402/issues/2833#issuecomment-7737187550",
    "title": "Extension proposal: delivery-receipt attestation (proof-of-delivery for x402 responses)",
-   "text": "The same failure class has a seller-side mirror that fires before any receipt is checked: deduplication. If a seller keys retries on request content, a second order with the same input is collapsed into the first as a retry and gets the first order's outcome. A content-only receipt check then passes it; an order-bound receipt rejects it, but only after the seller's ledger has already treated order 2 as a retry.\n\nThe idempotency-ref spec we maintain changed for this case in v1.1 (2026-09-23): two intentional actions MUST carry distinct keys even when their payloads are byte-identical, and a key",
+   "text": "@nutstrut the set linked in my correction above (3f94107) also covers the other half of your distinction, byte-identical requests that are separate orders. Before settlement, a key minted per order (d06) and `order_binding_ref` (d08) tell the two orders apart; `action_ref` does so only through its timestamp, and not within one millisecond (d01, d02), and a key derived from the offer does not at all (d07). Vectors r01 to r03 are the retry half. Vectors g01 to g04 are downgrades; in g04 the ref travels only in our own unsigned action-ref envelope, so removing it is caught by no check, only by a ",
    "source": "user:giskard09"
   },
   {
-   "item": "giskard09/argentum-core#227",
-   "type": "new_pr",
-   "author": "giskard09",
-   "at": "2026-12-14T13:29:45Z",
-   "title": null,
-   "url": null,
-   "source": "user:giskard09"
-  },
-  {
-   "item": "x402-foundation/x402#2833",
+   "item": "a2aproject/a2a-tck#228",
    "type": "comment",
    "author": "giskard09",
-   "at": "2026-12-14T14:00:55Z",
-   "url": "https://github.com/x402-foundation/x402/issues/2833#issuecomment-7701436468",
-   "title": "Extension proposal: delivery-receipt attestation (proof-of-delivery for x402 responses)",
-   "text": "@viftode4 one correction to my comment above, from a vector we added after posting it. The nonce works as the dedup key only if every retry re-sends the same signed authorization, and as you say, a seller cannot check that from the payload. If the buyer's client re-signs on retry (new nonce, same order), a ledger keyed on the nonce, or on anything derived from it, admits the retry as a new order and charges twice.\n\nSo I'd add a third case to your pair: the same order re-signed (new nonce, byte-identical input) must give one effect, never two. On the wire it looks exactly like your order 1 / or",
-   "source": "user:giskard09"
-  },
-  {
-   "item": "giskard09/argentum-core#228",
-   "type": "new_pr",
-   "author": "giskard09",
-   "at": "2026-12-14T17:48:12Z",
-   "title": null,
-   "url": null,
-   "source": "user:giskard09"
-  },
-  {
-   "item": "Laurent-Lemonnier/dps-scitt-decision-layer#19",
-   "type": "new_issue",
-   "author": "giskard09",
-   "at": "2026-12-14T17:53:18Z",
-   "title": "Separate reader for the -04 PRIA release replay: 27 of 27 values agree; notes on open question 1",
-   "url": "https://github.com/Laurent-Lemonnier/dps-scitt-decision-layer/issues/19",
-   "source": "user:giskard09"
-  },
-  {
-   "item": "giskard09/argentum-core#229",
-   "type": "new_pr",
-   "author": "giskard09",
-   "at": "2026-12-14T18:04:43Z",
-   "title": null,
-   "url": null,
-   "source": "user:giskard09"
-  },
-  {
-   "item": "NOSAI-Federation/agent-governance-vocabulary#177",
-   "type": "comment",
-   "author": "giskard09",
-   "at": "2026-12-14T18:07:59Z",
-   "url": "https://github.com/NOSAI-Federation/agent-governance-vocabulary/issues/177#issuecomment-7709009846",
-   "title": "Proposal: a federation for neutral open-source AI infrastructure",
-   "text": "@haroldmalikfrimpong-ops thanks. I read fixtures/action-ref/v2/README.md at the tag, and the independence section covers what I raised in October. argentum-core now carries the reciprocal note:\nhttps://github.com/giskard09/argentum-core/blob/66d65cd73bab974a2ce098a3a7345969f77f3710/docs/spec/action-ref.md#not-the-same-primitive-as-agentid-action_ref-v2\n\nIt adds one point from our side. Both specs use \"v2\" for different constructions, and a bare 64-character hex value taken out of its AgentID context has the same syntax as a v1 value of ours. The string alone does not say which construction pro",
+   "at": "2026-12-15T23:44:43Z",
+   "url": "https://github.com/a2aproject/a2a-tck/pull/228#issuecomment-7753667264",
+   "title": "Add RFC 8785 canonicalization conformance vectors (a2a-jcs-v01, Layer A)",
+   "text": "@astrogilda thanks for letting me know, and no problem. We'll look for the result here.",
    "source": "user:giskard09"
   }
  ],
@@ -164,13 +132,13 @@
    "state": "open",
    "state_reason": null,
    "labels": [],
-   "comments": 289,
-   "updated_at": "2026-12-14T19:39:34Z",
+   "comments": 292,
+   "updated_at": "2026-12-15T16:59:05Z",
    "last_comment": {
-    "author": "hheskihoran",
-    "at": "2026-12-14T19:39:34Z",
-    "url": "https://github.com/x402-foundation/x402/issues/2887#issuecomment-7711553780",
-    "text": "@kemppelinvestments-del the adapter is written: https://github.com/inamprotocol/inam-protocol/blob/main/examples/agentkoin/adapter.ts\n\nIt reads a job's proof and builds the content of a receipt for the client and the provider to sign, with the verdict transaction in `settlement`. Following your note on hash modes, it does not infer the algorithm: it takes the bytes behind `specHash` and `deliverableHash` and refuses unless they reproduce the on-chain values under SHA-256 or keccak256. Checked on job 42 with the canary preimages you posted, from the recorded proof and from the live testnet endp"
+    "author": "imokokok",
+    "at": "2026-12-15T16:59:05Z",
+    "url": "https://github.com/x402-foundation/x402/issues/2887#issuecomment-7742898139",
+    "text": "@giskard09 Confirmed, and the correction stands: my three proposed fields protect a verifier only when the signature or the digest covers them. Declared beside the digest they are relay-controlled metadata, and whoever relays the receipt picking a weaker check is exactly the failure you describe. I withdraw the suggestion in that form.\n\nFor our own receipts the protection is structural rather than declared: everything a verifier needs is a signed member of the EIP-712 struct (requestHash and the bytes32 commitments), the derivation is fixed by the schema version the verifier re-derives from th"
    }
   },
   "x402-foundation/x402#3220": {
@@ -193,17 +161,17 @@
    "refs": {
     "refs/heads/fix/readme-example-fail-closed": "3e7fd8ba5706d1a0f3cc75358e0d489675ca5a34",
     "refs/heads/lab-seed": "56e25a8353ba02b76edb072c5bd405b56238bb12",
-    "refs/heads/main": "f64fe9eda4a113bb2842c079478ef9a0b4244a0d",
+    "refs/heads/main": "2ec568a5b1c623c72de9bbd2e94516888533651d",
     "refs/tags/v1": "2cb873a7bcedd8197ebbf1cb85bc3bff1194d3c0"
    },
    "main_latest": {
-    "sha": "f64fe9e",
-    "at": "2026-12-02T15:14:12Z",
-    "msg": "docs(readme): make the verify-impl example fail closed on timestamp grammar (#3)"
+    "sha": "2ec568a",
+    "at": "2026-12-15T23:25:26Z",
+    "msg": "feat(vectors): add five cases for blocked and replayed actions (#4)"
    }
   },
   "magentixai/axes": {
-   "checked": "2026-12-14T23:08:00+00:00",
+   "checked": "2026-12-16T01:26:46+00:00",
    "stargazers_count": 1,
    "forks_count": 0,
    "subscribers_count": 0,
@@ -304,7 +272,7 @@
   },
   "user:giskard09": {
    "events_seen": 100,
-   "latest_event": "2026-12-14T18:07:59Z"
+   "latest_event": "2026-12-15T23:44:43Z"
   }
  },
  "first_run": false
