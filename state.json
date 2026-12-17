@@ -831,10 +831,10 @@
    "msg": "feat(vectors): add five cases for blocked and replayed actions (#4)"
   }
  },
- "last_checked": "2026-12-16T16:13:22+00:00",
+ "last_checked": "2026-12-17T11:51:01+00:00",
  "repos": {
   "magentixai/axes": {
-   "checked": "2026-12-16T16:13:22+00:00",
+   "checked": "2026-12-17T11:51:01+00:00",
    "items": {
     "31": {
      "title": "spec: envelope signature profile axes:envelope_signature_ed25519@1 (D-060)",

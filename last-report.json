@@ -1,34 +1,7 @@
 {
- "checked_at": "2026-12-16T16:13:22+00:00",
- "previous_check": "2026-12-16T01:26:46+00:00",
- "changes": [
-  {
-   "item": "x402-foundation/x402#2887",
-   "type": "comment",
-   "author": "kemppelinvestments-del",
-   "at": "2026-12-16T13:51:43Z",
-   "url": "https://github.com/x402-foundation/x402/issues/2887#issuecomment-7772975440",
-   "text": "@hheskihoran thanks, this is great work. Refusing unless the bytes reproduce the on-chain specHash/deliverableHash under SHA-256 or keccak256 is the right call. Good catch on job 42: for canary jobs, criteria.hashAlgorithm was wrong (the specHash is SHA-256 over the canary spec, not keccak256 of the default notary spec text). That label is corrected on testnet now. Job 42's proof reports criteria.hashAlgorithm as \"sha256(RFC8785(agentkoin-canary/v1 canary spec))\", and the served proof still verifies: https://testnet.agentcoinhq.com/v1/jobs/42/proof\n\n@giskard09 @imokokok agreed on the refined r"
-  },
-  {
-   "item": "giskard09/argentum-core#230",
-   "type": "new_pr",
-   "author": "giskard09",
-   "at": "2026-12-16T02:45:15Z",
-   "title": null,
-   "url": null,
-   "source": "user:giskard09"
-  },
-  {
-   "item": "AMathur20/draft-laurie-scitt-tmif-profile#3",
-   "type": "new_issue",
-   "author": "giskard09",
-   "at": "2026-12-16T14:28:59Z",
-   "title": "Section 4.2.2: what the anchored value encodes, and RFC 3161 tokens under a policy that requires anchoring",
-   "url": "https://github.com/AMathur20/draft-laurie-scitt-tmif-profile/issues/3",
-   "source": "user:giskard09"
-  }
- ],
+ "checked_at": "2026-12-17T11:51:01+00:00",
+ "previous_check": "2026-12-16T16:13:22+00:00",
+ "changes": [],
  "failures": [],
  "summary": {
   "LF-Decentralized-Trust/lab-proposals#2": {
@@ -121,7 +94,7 @@
    }
   },
   "magentixai/axes": {
-   "checked": "2026-12-16T16:13:22+00:00",
+   "checked": "2026-12-17T11:51:01+00:00",
    "stargazers_count": 1,
    "forks_count": 0,
    "subscribers_count": 0,
