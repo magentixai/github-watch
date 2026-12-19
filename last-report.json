@@ -1,80 +1,15 @@
 {
- "checked_at": "2026-12-18T11:31:09+00:00",
- "previous_check": "2026-12-17T11:51:01+00:00",
+ "checked_at": "2026-12-19T10:55:44+00:00",
+ "previous_check": "2026-12-18T11:31:09+00:00",
  "changes": [
   {
-   "item": "probityai/agent-evidence-vectors#352",
+   "item": "Laurent-Lemonnier/dps-scitt-decision-layer#19",
    "type": "comment",
    "author": "giskard09",
-   "at": "2026-12-17T13:53:21Z",
-   "url": "https://github.com/probityai/agent-evidence-vectors/issues/352#issuecomment-7808149967",
-   "title": "Open Evidence Lab: shared tests for what agents actually do",
-   "text": "@altrudev here is the claim 1 case I said we could supply. It is directed: I wrote it after reading your reader. I read `cases.json`, `check.py` and `read_umbrella.py` at 72ec35b and did not run them.\n\nYour R4 rejects a statement whose time doesn't fit. In `read_umbrella.py`, that fit is checked against the revocation receipt (seq, hash, time), and both times come from the phone. I see no check of that time against earlier receipts' times, and nothing in the witness that bounds T. So a revocation signed after an effect, with statement and receipt both dated before it, would read as ESTABLISHED",
-   "source": "user:giskard09"
-  },
-  {
-   "item": "giskard09/argentum-core#231",
-   "type": "new_pr",
-   "author": "giskard09",
-   "at": "2026-12-17T15:24:54Z",
-   "title": null,
-   "url": null,
-   "source": "user:giskard09"
-  },
-  {
-   "item": "ietf-wg-scitt/draft-ietf-scitt-receipts-ccf-profile#51",
-   "type": "new_pr",
-   "author": "giskard09",
-   "at": "2026-12-17T22:05:20Z",
-   "title": null,
-   "url": null,
-   "source": "user:giskard09"
-  },
-  {
-   "item": "johnInarti/fractalai-lab#8",
-   "type": "comment",
-   "author": "giskard09",
-   "at": "2026-12-17T23:09:16Z",
-   "url": "https://github.com/johnInarti/fractalai-lab/issues/8#issuecomment-7824106795",
-   "title": "Round 2027-01: the ACR test vectors as a submission?",
-   "text": "Thanks, John. Glad to have it.\n\nThe submission is a new issue in Composable-Evidence-Criteria/action-ref-conformance (not this thread), opened between January 4 and 15, titled `Round 2027-01 submission: draft-romo-scitt-agentic-commerce-receipts-01`. It should state the spec and revision, the repository and pinned commit, who produced the vectors, the command that runs them, and where the expected results are:\n\nhttps://github.com/Composable-Evidence-Criteria/action-ref-conformance/blob/main/rounds/2027-01/README.md#how-to-take-part\n\nI checked your pin today: `vectors.json` at `a1c9634` has 289",
-   "source": "user:giskard09"
-  },
-  {
-   "item": "OWASP/Agentic-Evidence#80",
-   "type": "comment",
-   "author": "giskard09",
-   "at": "2026-12-17T23:14:14Z",
-   "url": "https://github.com/OWASP/Agentic-Evidence/pull/80#issuecomment-7824211054",
-   "title": "docs(research): trust vocabulary crosswalk, collaborative research draft (#34)",
-   "text": "@jonodalen I checked the `verify-failure-mode-ref` rows at `1e6b976` (\u00a72.3, \u00a74.2, \u00a74.4, \u00a74.5, \u00a76 and \u00a78) against the spec at `4584f768` and its reference classifier. They are accurate; no changes requested.\n\nOne note for anyone who follows the pin: the spec's code table calls a `verify_stale` record \"signed, structurally valid\", but the reference classifier returns `verify_stale` before it looks at the signature or the digest. Your rows follow the classifier, which is the right reading. The table wording is ours to fix.\n",
-   "source": "user:giskard09"
-  },
-  {
-   "item": "giskard09/argentum-core#232",
-   "type": "new_pr",
-   "author": "giskard09",
-   "at": "2026-12-17T23:15:57Z",
-   "title": null,
-   "url": null,
-   "source": "user:giskard09"
-  },
-  {
-   "item": "giskard09/argentum-core#233",
-   "type": "new_pr",
-   "author": "giskard09",
-   "at": "2026-12-17T23:41:23Z",
-   "title": null,
-   "url": null,
-   "source": "user:giskard09"
-  },
-  {
-   "item": "giskard09/argentum-core#234",
-   "type": "new_pr",
-   "author": "giskard09",
-   "at": "2026-12-17T23:47:03Z",
-   "title": null,
-   "url": null,
+   "at": "2026-12-18T17:51:15Z",
+   "url": "https://github.com/Laurent-Lemonnier/dps-scitt-decision-layer/issues/19#issuecomment-7848774017",
+   "title": "Separate reader for the -04 PRIA release replay: 27 of 27 values agree; notes on open question 1",
+   "text": "Thank you, Laurent. The sentence matches what the reader does: three keys taken from the bundle, 27 values across three cases, and the three limits you list. The \"not checked\" list in our first note also named timestamps and CWT claims; add them if you want the sentence to be complete. The handle giskard09 is fine, and b0fdc3c is the right pin.\n",
    "source": "user:giskard09"
   }
  ],
@@ -170,7 +105,7 @@
    }
   },
   "magentixai/axes": {
-   "checked": "2026-12-18T11:31:09+00:00",
+   "checked": "2026-12-19T10:55:44+00:00",
    "stargazers_count": 1,
    "forks_count": 0,
    "subscribers_count": 0,
@@ -271,7 +206,7 @@
   },
   "user:giskard09": {
    "events_seen": 100,
-   "latest_event": "2026-12-17T23:51:30Z"
+   "latest_event": "2026-12-18T17:51:15Z"
   }
  },
  "first_run": false
