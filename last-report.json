@@ -1,15 +1,15 @@
 {
- "checked_at": "2026-12-19T10:55:44+00:00",
- "previous_check": "2026-12-18T11:31:09+00:00",
+ "checked_at": "2026-12-20T11:00:00+00:00",
+ "previous_check": "2026-12-19T10:55:44+00:00",
  "changes": [
   {
-   "item": "Laurent-Lemonnier/dps-scitt-decision-layer#19",
+   "item": "LF-Decentralized-Trust/lab-proposals#43",
    "type": "comment",
    "author": "giskard09",
-   "at": "2026-12-18T17:51:15Z",
-   "url": "https://github.com/Laurent-Lemonnier/dps-scitt-decision-layer/issues/19#issuecomment-7848774017",
-   "title": "Separate reader for the -04 PRIA release replay: 27 of 27 values agree; notes on open question 1",
-   "text": "Thank you, Laurent. The sentence matches what the reader does: three keys taken from the bundle, 27 values across three cases, and the three limits you list. The \"not checked\" list in our first note also named timestamps and CWT claims; add them if you want the sentence to be complete. The handle giskard09 is fine, and b0fdc3c is the right pin.\n",
+   "at": "2026-12-19T15:25:48Z",
+   "url": "https://github.com/LF-Decentralized-Trust/lab-proposals/issues/43#issuecomment-7869628646",
+   "title": "[Lab Proposal] SD-JWT .NET",
+   "text": "Thanks for laying out the history so openly. The proposal is clear, and I didn't find a .NET SD-JWT library among the current LFDT labs, so it looks like a useful complement to Identity Common TypeScript and EUDIPLO.\n\nI checked the DCO numbers and get the same result: 99 of the 285 commits reachable from 2086b61 have no Signed-off-by line, 93 of them yours by author name. The README requires squashing unsigned history into one signed-off commit, so the new repo would start without the original history you want to keep. It also asks to flag contributions whose sign-off you can't obtain: does th",
    "source": "user:giskard09"
   }
  ],
@@ -105,7 +105,7 @@
    }
   },
   "magentixai/axes": {
-   "checked": "2026-12-19T10:55:44+00:00",
+   "checked": "2026-12-20T11:00:00+00:00",
    "stargazers_count": 1,
    "forks_count": 0,
    "subscribers_count": 0,
@@ -206,7 +206,7 @@
   },
   "user:giskard09": {
    "events_seen": 100,
-   "latest_event": "2026-12-18T17:51:15Z"
+   "latest_event": "2026-12-19T15:25:48Z"
   }
  },
  "first_run": false
