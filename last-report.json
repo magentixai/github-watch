@@ -1,15 +1,120 @@
 {
- "checked_at": "2026-12-20T11:00:00+00:00",
- "previous_check": "2026-12-19T10:55:44+00:00",
+ "checked_at": "2026-12-21T13:24:52+00:00",
+ "previous_check": "2026-12-20T11:00:00+00:00",
  "changes": [
   {
-   "item": "LF-Decentralized-Trust/lab-proposals#43",
+   "item": "Composable-Evidence-Criteria/action-ref-conformance#20",
+   "type": "new_pr",
+   "author": "giskard09",
+   "title": "rounds/2027-01: state commercial ties next to the labels (proposal, not part of #15)",
+   "url": "https://github.com/Composable-Evidence-Criteria/action-ref-conformance/pull/20"
+  },
+  {
+   "item": "Composable-Evidence-Criteria/action-ref-conformance#19",
+   "type": "new_pr",
+   "author": "giskard09",
+   "title": "docs(readme): make the verify-impl example fail closed on timestamp grammar",
+   "url": "https://github.com/Composable-Evidence-Criteria/action-ref-conformance/pull/19"
+  },
+  {
+   "item": "Composable-Evidence-Criteria/action-ref-conformance#18",
+   "type": "new_pr",
+   "author": "giskard09",
+   "title": "rounds/2027-01: link the exact version of an output file (proposal, not part of #15)",
+   "url": "https://github.com/Composable-Evidence-Criteria/action-ref-conformance/pull/18"
+  },
+  {
+   "item": "Composable-Evidence-Criteria/action-ref-conformance#17",
+   "type": "new_pr",
+   "author": "giskard09",
+   "title": "rounds/2027-01: how the round is run (#15)",
+   "url": "https://github.com/Composable-Evidence-Criteria/action-ref-conformance/pull/17"
+  },
+  {
+   "item": "giskard09/argentum-core#235",
+   "type": "new_pr",
+   "author": "giskard09",
+   "at": "2026-12-20T14:45:48Z",
+   "title": null,
+   "url": null,
+   "source": "user:giskard09"
+  },
+  {
+   "item": "LF-Decentralized-Trust/governance#321",
    "type": "comment",
    "author": "giskard09",
-   "at": "2026-12-19T15:25:48Z",
-   "url": "https://github.com/LF-Decentralized-Trust/lab-proposals/issues/43#issuecomment-7869628646",
-   "title": "[Lab Proposal] SD-JWT .NET",
-   "text": "Thanks for laying out the history so openly. The proposal is clear, and I didn't find a .NET SD-JWT library among the current LFDT labs, so it looks like a useful complement to Identity Common TypeScript and EUDIPLO.\n\nI checked the DCO numbers and get the same result: 99 of the 285 commits reachable from 2086b61 have no Signed-off-by line, 93 of them yours by author name. The README requires squashing unsigned history into one signed-off commit, so the new repo would start without the original history you want to keep. It also asks to flag contributions whose sign-off you can't obtain: does th",
+   "at": "2026-12-20T15:02:17Z",
+   "url": "https://github.com/LF-Decentralized-Trust/governance/pull/321#issuecomment-7888961797",
+   "title": "add AI guidelines",
+   "text": "A small suggestion from recent experience.\n\nSection 3 lists code reviews and PR comments among the contributions covered. The disclosure forms in 2.2, a note in the commit body or PR description, or an Assisted-by trailer, do not fit a review posted as a comment: there is no commit to carry it, and the PR description belongs to the author, not to the reviewer.\n\nA short addition to 2.2 could close this:\n\n> For reviews and comments, disclose in the comment itself, or in a standing notice where the community can find it. The person who posts the text is responsible for its content and for any vot",
+   "source": "user:giskard09"
+  },
+  {
+   "item": "LF-Decentralized-Trust/lab-proposals#41",
+   "type": "comment",
+   "author": "giskard09",
+   "at": "2026-12-20T15:20:43Z",
+   "url": "https://github.com/LF-Decentralized-Trust/lab-proposals/issues/41#issuecomment-7889249322",
+   "title": "[Lab Proposal] SD-JWT Rust (migration from OWF)",
+   "text": "This looks clear to me, and a natural sibling of the other SD-JWT libraries moving over from OWF.\n\nThe repository is Apache-2.0, and I count 61 of the 63 commits on main with a Signed-off-by line; the other two are from late 2023. The README asks for a sign-off on every commit, and otherwise for the history to be squashed into one signed-off commit. Does that work for you, or can LFDT staff confirm another remedy?\n\nTwo smaller things: the proposal file in PR #42 lists four initial committers while this issue lists five (jovfer is missing), and Cargo.toml declares \"Apache-2.0 OR MIT\", while the",
+   "source": "user:giskard09"
+  },
+  {
+   "item": "fg-tida-wg0/use-cases#42",
+   "type": "comment",
+   "author": "giskard09",
+   "at": "2026-12-20T16:04:31Z",
+   "url": "https://github.com/fg-tida-wg0/use-cases/issues/42#issuecomment-7889926689",
+   "title": "[Use Case] Post-execution evidence gap in metered agent-to-agent settlement: no externally verifiable record of what was committed",
+   "text": "Thanks for the scope review of this case in use-case-register/curation/mappings.yaml (PR #89). On the \"settlement evidence verifiability\" claim, as summarized there, I think the reviewer is right. An operator-independent, recomputable settlement record is the non-repudiation problem that the review describes, and it is not specific to agents.\n\nWhat I left implicit is the part that depends on the agent. The case already records that part: the \"Mandates in this case\" table in section 3 (principal to agent instance, spend authority up to a limit) and the Delegation row in section 4. I would like ",
+   "source": "user:giskard09"
+  },
+  {
+   "item": "LF-Decentralized-Trust/lab-proposals#41",
+   "type": "comment",
+   "author": "giskard09",
+   "at": "2026-12-20T17:21:37Z",
+   "url": "https://github.com/LF-Decentralized-Trust/lab-proposals/issues/41#issuecomment-7891116634",
+   "title": "[Lab Proposal] SD-JWT Rust (migration from OWF)",
+   "text": "Thanks, Ry, that settles the sign-off question, and I take the Cargo.toml point as a follow-up, not a blocker.\n\nOne item is left before I approve: the initial committers. The issue was edited at 20:39 UTC on 4 December to add jovfer, three minutes after the review copy in PR #42 was generated (20:36), so PR #42 still lists four committers and the issue lists five. Once PR #42 matches the issue, I will approve.\n",
+   "source": "user:giskard09"
+  },
+  {
+   "item": "LF-Decentralized-Trust/lab-proposals#42",
+   "type": "review_comment",
+   "author": "giskard09",
+   "at": "2026-12-20T17:40:53Z",
+   "url": "https://github.com/LF-Decentralized-Trust/lab-proposals/pull/42#discussion_r4994194493",
+   "title": null,
+   "text": "```suggestion\n- https://github.com/Vanderkast\n- https://github.com/jovfer\n```\n",
+   "source": "user:giskard09"
+  },
+  {
+   "item": "LF-Decentralized-Trust/lab-proposals#42",
+   "type": "review",
+   "author": "giskard09",
+   "at": "2026-12-20T17:40:55Z",
+   "url": "https://github.com/LF-Decentralized-Trust/lab-proposals/pull/42#pullrequestreview-6431577761",
+   "title": null,
+   "text": "As discussed in #41, the initial committers here list four people, while the issue lists five: jovfer was added to the issue three minutes after this copy was generated. The suggestion below adds the missing line. Once it is in, I will approve.",
+   "source": "user:giskard09"
+  },
+  {
+   "item": "giskard09/argentum-core#236",
+   "type": "new_pr",
+   "author": "giskard09",
+   "at": "2026-12-20T21:58:51Z",
+   "title": null,
+   "url": null,
+   "source": "user:giskard09"
+  },
+  {
+   "item": "giskard09/argentum-core#237",
+   "type": "new_pr",
+   "author": "giskard09",
+   "at": "2026-12-21T00:22:30Z",
+   "title": null,
+   "url": null,
    "source": "user:giskard09"
   }
  ],
@@ -105,7 +210,7 @@
    }
   },
   "magentixai/axes": {
-   "checked": "2026-12-20T11:00:00+00:00",
+   "checked": "2026-12-21T13:24:52+00:00",
    "stargazers_count": 1,
    "forks_count": 0,
    "subscribers_count": 0,
@@ -145,6 +250,34 @@
     "GOVERNANCE.md": "084fbd6"
    },
    "open": {
+    "20": {
+     "title": "rounds/2027-01: state commercial ties next to the labels (proposal, not part of #15)",
+     "pr": true,
+     "comments": 0,
+     "author": "giskard09",
+     "url": "https://github.com/Composable-Evidence-Criteria/action-ref-conformance/pull/20"
+    },
+    "19": {
+     "title": "docs(readme): make the verify-impl example fail closed on timestamp grammar",
+     "pr": true,
+     "comments": 0,
+     "author": "giskard09",
+     "url": "https://github.com/Composable-Evidence-Criteria/action-ref-conformance/pull/19"
+    },
+    "18": {
+     "title": "rounds/2027-01: link the exact version of an output file (proposal, not part of #15)",
+     "pr": true,
+     "comments": 0,
+     "author": "giskard09",
+     "url": "https://github.com/Composable-Evidence-Criteria/action-ref-conformance/pull/18"
+    },
+    "17": {
+     "title": "rounds/2027-01: how the round is run (#15)",
+     "pr": true,
+     "comments": 0,
+     "author": "giskard09",
+     "url": "https://github.com/Composable-Evidence-Criteria/action-ref-conformance/pull/17"
+    },
     "16": {
      "title": "GOVERNANCE: add kenneives's co-authorship of the action-ref draft as a tie",
      "pr": true,
@@ -202,11 +335,11 @@
      "url": "https://github.com/Composable-Evidence-Criteria/action-ref-conformance/issues/2"
     }
    },
-   "issues_tracked": 16
+   "issues_tracked": 20
   },
   "user:giskard09": {
    "events_seen": 100,
-   "latest_event": "2026-12-19T15:25:48Z"
+   "latest_event": "2026-12-21T00:26:11Z"
   }
  },
  "first_run": false

@@ -831,10 +831,10 @@
    "msg": "feat(vectors): add five cases for blocked and replayed actions (#4)"
   }
  },
- "last_checked": "2026-12-20T11:00:00+00:00",
+ "last_checked": "2026-12-21T13:24:52+00:00",
  "repos": {
   "magentixai/axes": {
-   "checked": "2026-12-20T11:00:00+00:00",
+   "checked": "2026-12-21T13:24:52+00:00",
    "items": {
     "31": {
      "title": "spec: envelope signature profile axes:envelope_signature_ed25519@1 (D-060)",
@@ -1182,6 +1182,42 @@
   },
   "Composable-Evidence-Criteria/action-ref-conformance": {
    "items": {
+    "20": {
+     "title": "rounds/2027-01: state commercial ties next to the labels (proposal, not part of #15)",
+     "state": "open",
+     "pr": true,
+     "comments": 0,
+     "author": "giskard09",
+     "url": "https://github.com/Composable-Evidence-Criteria/action-ref-conformance/pull/20",
+     "updated_at": "2026-12-20T21:53:08Z"
+    },
+    "19": {
+     "title": "docs(readme): make the verify-impl example fail closed on timestamp grammar",
+     "state": "open",
+     "pr": true,
+     "comments": 0,
+     "author": "giskard09",
+     "url": "https://github.com/Composable-Evidence-Criteria/action-ref-conformance/pull/19",
+     "updated_at": "2026-12-20T14:10:20Z"
+    },
+    "18": {
+     "title": "rounds/2027-01: link the exact version of an output file (proposal, not part of #15)",
+     "state": "open",
+     "pr": true,
+     "comments": 0,
+     "author": "giskard09",
+     "url": "https://github.com/Composable-Evidence-Criteria/action-ref-conformance/pull/18",
+     "updated_at": "2026-12-20T14:10:18Z"
+    },
+    "17": {
+     "title": "rounds/2027-01: how the round is run (#15)",
+     "state": "open",
+     "pr": true,
+     "comments": 0,
+     "author": "giskard09",
+     "url": "https://github.com/Composable-Evidence-Criteria/action-ref-conformance/pull/17",
+     "updated_at": "2026-12-20T14:10:16Z"
+    },
     "16": {
      "title": "GOVERNANCE: add kenneives's co-authorship of the action-ref draft as a tie",
      "state": "open",
@@ -1407,6 +1443,23 @@
  },
  "user_events": {
   "giskard09": [
+   "30850048672",
+   "24190516607",
+   "24190261673",
+   "24182049454",
+   "24181965275",
+   "24181645001",
+   "24166649296",
+   "24166647694",
+   "24165487310",
+   "24160752279",
+   "24158062080",
+   "24156911754",
+   "24156104567",
+   "24155919038",
+   "24153784553",
+   "24153782193",
+   "24153779847",
    "24083287417",
    "30601717438",
    "30562803305",
@@ -1489,24 +1542,7 @@
    "29673023314",
    "29672727364",
    "29664944209",
-   "29661701203",
-   "29661382229",
-   "29635032360",
-   "29633424831",
-   "29627870776",
-   "22839895799",
-   "22816439695",
-   "22813996741",
-   "22813511712",
-   "22813241892",
-   "22812382317",
-   "22811639521",
-   "22811278636",
-   "22810143850",
-   "29591121327",
-   "29581018217",
-   "29566037392",
-   "29562378428"
+   "29661701203"
   ]
  }
 }
