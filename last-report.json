@@ -1,68 +1,83 @@
 {
- "checked_at": "2026-12-22T12:53:49+00:00",
- "previous_check": "2026-12-21T13:24:52+00:00",
+ "checked_at": "2026-12-23T12:34:38+00:00",
+ "previous_check": "2026-12-22T12:53:49+00:00",
  "changes": [
   {
-   "item": "x402-foundation/tsc#4",
+   "item": "giskard09/argentum-core#243",
    "type": "comment",
-   "author": "Jsand-187",
-   "at": "2026-12-22T01:33:05Z",
-   "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-7933149238",
-   "text": "Following my previous contributions to this discussion, P4L has evolved into an independent sovereign verification architecture addressing authorization, execution accountability, and independently verifiable evidence.\n\nWe are open to standards interoperability, confidential technical evaluations, enterprise licensing, and strategic integrations.\n\nDetailed implementation and qualification materials remain proprietary and are available through controlled disclosure.\n\n\u2014 @Jsand-187 | P4L / Web3Plus"
+   "author": "giskard09",
+   "at": "2026-12-22T22:55:44Z",
+   "url": "https://github.com/giskard09/argentum-core/issues/243#issuecomment-7970894393",
+   "title": "Two labels for one act, and one label for two acts: six small cases on `action_type`",
+   "text": "Hi Laurent, thanks for reading it this closely.\n\nYes, agreeing on the label is outside the draft, and you are right that the draft does not say so. Section 8.3 says components can derive the same value from the same four fields \"without coordination\". That already assumes the same `action_type` string.\n\nIf the ledger sits downstream of the gate, Section 8.2 offers a way around your refund case: the ledger may carry the `action_ref` the gate derived, and must not re-derive it from a different preimage. If the two systems derive separately under different labels, the references differ as you des",
+   "source": "user:giskard09"
+  },
+  {
+   "item": "probityai/agent-evidence-vectors#412",
+   "type": "comment",
+   "author": "giskard09",
+   "at": "2026-12-22T23:31:58Z",
+   "url": "https://github.com/probityai/agent-evidence-vectors/issues/412#issuecomment-7971894358",
+   "title": "AAR -03: the PS1 record for principal-standing-source, and a case exactly on the maxAge boundary",
+   "text": "@astrogilda you asked wjatx for a read; here are two things from an outside one, on `docs/proposals/audit-record-04-evaluated-at.md` at `a17bd06`.\n\n**1. The two tolerances add up.** `evaluatedAt` may be 300 seconds after `reportedAt` (FR26), and `lastResult` may be 300 seconds after `evaluatedAt`, so a `lastResult` 600 seconds after `reportedAt` is accepted. I took FR26, set or removed `evaluatedAt` and changed `standing-source`'s `lastResult` as below, signed each record again with the corpus's observer test key, and ran the Python and Go readers under the proposed -05 text. Both gave these v",
+   "source": "user:giskard09"
+  },
+  {
+   "item": "LF-Decentralized-Trust/lab-proposals#45",
+   "type": "comment",
+   "author": "giskard09",
+   "at": "2026-12-23T00:21:50Z",
+   "url": "https://github.com/LF-Decentralized-Trust/lab-proposals/issues/45#issuecomment-7973232141",
+   "title": "[Lab Proposal] URACE",
+   "text": "Thanks for the proposal. On December 17 @arsulegai left four points as a review on PR #46. They are easy to miss there, so here is the link: https://github.com/LF-Decentralized-Trust/lab-proposals/pull/46#pullrequestreview-6386621557\n\nYour answers would help me too, mainly on what the lab's primary artifact is. On UCR, docs/03_economics.md in the URACE repo calls it an internal accounting unit, and the same page describes settlement in USDC and a pool whose investors earn a floor APY of 5% or 10%. Would operating that network and pool stay outside the lab?\n\nI also have a licensing question. Th",
+   "source": "user:giskard09"
+  },
+  {
+   "item": "giskard09/argentum-core#244",
+   "type": "review",
+   "author": "giskard09",
+   "at": "2026-12-23T00:33:26Z",
+   "url": "https://github.com/giskard09/argentum-core/pull/244#pullrequestreview-6471122944",
+   "title": null,
+   "text": "Thanks, Laurent. This matches what we discussed in #243, and the note on Section 8.2 is what the README needed.\n\nI checked e566084 from a clean checkout. The three hashes in SHA256SUMS match, replay.py prints 6/6, and cases.json and replay.py are byte-identical to 76586d6. The README's references to Sections 3.1, 3.5, 6 and 8.2 agree with the -05 text, and the six `class` values are the ones in agent-governance-vocabulary at 741b4c9.\n\nOne optional follow-up, not needed for this pull request. In same-label-other-effect, `class` and `changes` differ together, and `target` never differs in any ca",
+   "source": "user:giskard09"
   },
   {
    "item": "ietf-wg-scitt/examples#9",
    "type": "comment",
    "author": "giskard09",
-   "at": "2026-12-21T13:42:43Z",
-   "url": "https://github.com/ietf-wg-scitt/examples/issues/9#issuecomment-7913996523",
+   "at": "2026-12-23T00:50:53Z",
+   "url": "https://github.com/ietf-wg-scitt/examples/issues/9#issuecomment-7973999269",
    "title": "Design team: point-in-time verification",
-   "text": "On the open item \"Tolerances\": a data point for rollup anchors, to sit next to the Bitcoin note above.\n\nOn many rollups, the anchor block's timestamp is set by the chain's sequencer within bounds the chain configures, not by the parent chain's clock. On Arbitrum Nitro chains, the SequencerInbox records for each batch the bounds [block.timestamp \u2212 delaySeconds, block.timestamp + futureSeconds] of the batch's parent-chain time, and the node clamps the batch's message timestamps to them. The bounds that applied to a given anchor are in the timeBounds of the SequencerBatchDelivered event for the b",
+   "text": "A worked rollup case for the tolerance and depth items, to sit next to the Bitcoin one. It is one transaction in one batch, and the transaction is ours. It follows AlgoVoi's point of 21 December that the only parent-chain time here is the L1 block timestamp, Jonna's on depth, and Xinghua's that a depth should carry its basis.\n\nThe anchor is Arbitrum One transaction 0xce34a07e547f670d7dbade05e42e164d869f126cd68e9504dba60214d51406cc, in L2 block 476360708. It has two candidate times, with different bases:\n\n- **L2 block time, 2026-06-23T02:42:01Z.** The sequencer sets it. The bounds recorded for ",
    "source": "user:giskard09"
   },
   {
-   "item": "giskard09/argentum-core#238",
+   "item": "giskard09/argentum-core#245",
    "type": "new_pr",
    "author": "giskard09",
-   "at": "2026-12-21T13:48:54Z",
+   "at": "2026-12-23T00:54:43Z",
    "title": null,
    "url": null,
    "source": "user:giskard09"
   },
   {
-   "item": "giskard09/argentum-core#239",
+   "item": "giskard09/argentum-core#246",
    "type": "new_pr",
    "author": "giskard09",
-   "at": "2026-12-21T14:03:06Z",
+   "at": "2026-12-23T11:53:36Z",
    "title": null,
    "url": null,
    "source": "user:giskard09"
   },
   {
-   "item": "giskard09/argentum-core#240",
-   "type": "new_pr",
+   "item": "giskard09/argentum-core#243",
+   "type": "comment",
    "author": "giskard09",
-   "at": "2026-12-21T20:42:26Z",
-   "title": null,
-   "url": null,
-   "source": "user:giskard09"
-  },
-  {
-   "item": "giskard09/argentum-core#241",
-   "type": "new_pr",
-   "author": "giskard09",
-   "at": "2026-12-21T21:05:42Z",
-   "title": null,
-   "url": null,
-   "source": "user:giskard09"
-  },
-  {
-   "item": "giskard09/argentum-core#242",
-   "type": "new_pr",
-   "author": "giskard09",
-   "at": "2026-12-21T21:45:57Z",
-   "title": null,
-   "url": null,
+   "at": "2026-12-23T11:57:24Z",
+   "url": "https://github.com/giskard09/argentum-core/issues/243#issuecomment-7991634760",
+   "title": "Two labels for one act, and one label for two acts: six small cases on `action_type`",
+   "text": "Both changes are settled with Kenne Ives, the draft's co-author, who wrote the `semantic_drift` vector.\n\n- The paragraph on `action_type` goes into Section 8.3 of -06 with the wording above. The paragraph before it will say \"without coordination at run time\".\n- In this repository, `semantic_drift` no longer refers to a closed vocabulary. The rule now compares `action_type` at verification with `action_type` at issuance (#246).\n\nYour six cases are in `docs/interop/action-naming/` (#244), so I am closing this. Thank you, Laurent.\n\nDrafted with an AI assistant.",
    "source": "user:giskard09"
   }
  ],
@@ -158,7 +173,7 @@
    }
   },
   "magentixai/axes": {
-   "checked": "2026-12-22T12:53:49+00:00",
+   "checked": "2026-12-23T12:34:38+00:00",
    "stargazers_count": 1,
    "forks_count": 0,
    "subscribers_count": 0,
@@ -287,7 +302,7 @@
   },
   "user:giskard09": {
    "events_seen": 100,
-   "latest_event": "2026-12-21T21:47:29Z"
+   "latest_event": "2026-12-23T11:57:26Z"
   }
  },
  "first_run": false
