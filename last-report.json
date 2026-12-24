@@ -1,83 +1,132 @@
 {
- "checked_at": "2026-12-23T12:34:38+00:00",
- "previous_check": "2026-12-22T12:53:49+00:00",
+ "checked_at": "2026-12-24T12:42:39+00:00",
+ "previous_check": "2026-12-23T12:34:38+00:00",
  "changes": [
   {
-   "item": "giskard09/argentum-core#243",
+   "item": "tempoxyz/mpp-specs#292",
    "type": "comment",
    "author": "giskard09",
-   "at": "2026-12-22T22:55:44Z",
-   "url": "https://github.com/giskard09/argentum-core/issues/243#issuecomment-7970894393",
-   "title": "Two labels for one act, and one label for two acts: six small cases on `action_type`",
-   "text": "Hi Laurent, thanks for reading it this closely.\n\nYes, agreeing on the label is outside the draft, and you are right that the draft does not say so. Section 8.3 says components can derive the same value from the same four fields \"without coordination\". That already assumes the same `action_type` string.\n\nIf the ledger sits downstream of the gate, Section 8.2 offers a way around your refund case: the ledger may carry the `action_ref` the gate derived, and must not re-derive it from a different preimage. If the two systems derive separately under different labels, the references differ as you des",
+   "at": "2026-12-23T13:50:53Z",
+   "url": "https://github.com/tempoxyz/mpp-specs/issues/292#issuecomment-7995079125",
+   "title": "Receipt reference/settlement semantics undefined for fiat card-class methods",
+   "text": "@minikwave I agree that core should say whose settlement it means. Before someone writes the change, there is a case in this repository that does not fit: sessions.\n\n`draft-tempo-session-00` requires a `Payment-Receipt` on \"every successful paid request\". It also says that \"not every response involves an on-chain settlement; voucher updates are off-chain\". Its `status` is always `\"success\"` \"because receipts represent successful acceptance\". `draft-evm-session-00` requires a receipt on every successful paid request too, and the session intent proposed in #394 does the same. A core rule that fo",
    "source": "user:giskard09"
   },
   {
-   "item": "probityai/agent-evidence-vectors#412",
+   "item": "x402-foundation/x402#2833",
    "type": "comment",
    "author": "giskard09",
-   "at": "2026-12-22T23:31:58Z",
-   "url": "https://github.com/probityai/agent-evidence-vectors/issues/412#issuecomment-7971894358",
-   "title": "AAR -03: the PS1 record for principal-standing-source, and a case exactly on the maxAge boundary",
-   "text": "@astrogilda you asked wjatx for a read; here are two things from an outside one, on `docs/proposals/audit-record-04-evaluated-at.md` at `a17bd06`.\n\n**1. The two tolerances add up.** `evaluatedAt` may be 300 seconds after `reportedAt` (FR26), and `lastResult` may be 300 seconds after `evaluatedAt`, so a `lastResult` 600 seconds after `reportedAt` is accepted. I took FR26, set or removed `evaluatedAt` and changed `standing-source`'s `lastResult` as below, signed each record again with the corpus's observer test key, and ran the Python and Go readers under the proposed -05 text. Both gave these v",
+   "at": "2026-12-23T13:59:17Z",
+   "url": "https://github.com/x402-foundation/x402/issues/2833#issuecomment-7995342066",
+   "title": "Extension proposal: delivery-receipt attestation (proof-of-delivery for x402 responses)",
+   "text": "@kemppelinvestments-del you told @klintworthbowthorpe that independent checks on the four-case pack are welcome, so I ran six requests against `/v1/verify-bundle/dry-run`. I started from the fixture JSON with SHA-256 `8c78a933a26e48349da50b7b6b3e0dcf1847126773a88f3c03d55536d50b08d0`.\n\nIn `fail-request-binding-swap`, job A's deliverable fails because its `/requestHash` names job B's request. That field is part of the deliverable that the provider submits. For the new case, I kept the wrong answer and changed `/requestHash` to job A's `buyerRequestHash`. Whenever I changed the deliverable, I als",
    "source": "user:giskard09"
   },
   {
-   "item": "LF-Decentralized-Trust/lab-proposals#45",
+   "item": "probityai/agent-evidence-vectors#1051",
    "type": "comment",
    "author": "giskard09",
-   "at": "2026-12-23T00:21:50Z",
-   "url": "https://github.com/LF-Decentralized-Trust/lab-proposals/issues/45#issuecomment-7973232141",
-   "title": "[Lab Proposal] URACE",
-   "text": "Thanks for the proposal. On December 17 @arsulegai left four points as a review on PR #46. They are easy to miss there, so here is the link: https://github.com/LF-Decentralized-Trust/lab-proposals/pull/46#pullrequestreview-6386621557\n\nYour answers would help me too, mainly on what the lab's primary artifact is. On UCR, docs/03_economics.md in the URACE repo calls it an internal accounting unit, and the same page describes settlement in USDC and a pool whose investors earn a floor APY of 5% or 10%. Would operating that network and pool stay outside the lab?\n\nI also have a licensing question. Th",
+   "at": "2026-12-23T14:09:58Z",
+   "url": "https://github.com/probityai/agent-evidence-vectors/issues/1051#issuecomment-7995688264",
+   "title": "[Evidence run] Agent revocation, run b: two calls after a passkey-signed revocation refused, no effect seen (Umbrella, 15 Dec 2026)",
+   "text": "@altrudev thank you for publishing the old and new results side by side, and for the credit on R10. Here is one more directed case. I read `check.py` at `f57f0d4` and then ran it: taking the witness away can raise claim 3.\n\n| Input, built from R0 (last sink row 23:32) | `revocation_issued` | `no_effect_after_revocation` |\n|---|---|---|\n| `witnessed_at` moved to 23:35 | ESTABLISHED | NOT_ESTABLISHED (`sink_not_shown_live_across_revocation`) |\n| the same, with `time_witnessed` false and no `witnessed_at` | NOT_ESTABLISHED (`time_not_witnessed`) | ESTABLISHED |\n\nWith a witness row, the sink has t",
    "source": "user:giskard09"
   },
   {
-   "item": "giskard09/argentum-core#244",
-   "type": "review",
+   "item": "aaif/wg-attestation-and-evidence#10",
+   "type": "new_issue",
    "author": "giskard09",
-   "at": "2026-12-23T00:33:26Z",
-   "url": "https://github.com/giskard09/argentum-core/pull/244#pullrequestreview-6471122944",
+   "at": "2026-12-23T17:18:04Z",
+   "title": "Worked example for the assurance table: whose clock sets the time of an on-chain anchor?",
+   "url": "https://github.com/aaif/wg-attestation-and-evidence/issues/10",
+   "source": "user:giskard09"
+  },
+  {
+   "item": "probityai/agent-evidence-vectors#1051",
+   "type": "comment",
+   "author": "giskard09",
+   "at": "2026-12-23T17:23:09Z",
+   "url": "https://github.com/probityai/agent-evidence-vectors/issues/1051#issuecomment-8002000543",
+   "title": "[Evidence run] Agent revocation, run b: two calls after a passkey-signed revocation refused, no effect seen (Umbrella, 15 Dec 2026)",
+   "text": "@altrudev confirmed at `6e732c5`. I ran `check.py` and `test_check.py`: 23/23 cases and 10/10 tests pass, and R13 has the same input as my case. I then put the old condition back in a local copy. R10 and R13 failed, and so did your new test that removes the witness from every case.\n\nI did not rerun the three real runs. I read your published outputs for runs a and b, and claim 3 there matches what you describe.\n\nNoted that `no_effect_after_revocation` in this filing now reads as `unknown`. Thank you for the quick fix, the credit, and for leaving the original text in place.",
+   "source": "user:giskard09"
+  },
+  {
+   "item": "x402-foundation/x402#2833",
+   "type": "comment",
+   "author": "giskard09",
+   "at": "2026-12-23T17:27:50Z",
+   "url": "https://github.com/x402-foundation/x402/issues/2833#issuecomment-8002150913",
+   "title": "Extension proposal: delivery-receipt attestation (proof-of-delivery for x402 responses)",
+   "text": "@kemppelinvestments-del thank you for adding the case so quickly, and for the credit. In the current [fixture JSON](https://testnet.agentcoinhq.com/v1/verify-bundle/fixtures) (SHA-256 `b96411196589c13d9211762d899309898f26d59fc249e14863ae811a43118e1d`), both variants of `request-binding-wrong-answer` give your expected results against `/dry-run`: `PASS` with `payoutBps` 10000, and `FAIL` with 0.\n\nTwo things before anyone pins it:\n\n1. The `repoCommit` now resolves, but it does not include the `request_hash` check. At that commit, `agent/lib/verify-bundle-dry-run.mjs` lists `sha256`, `equals`, `r",
+   "source": "user:giskard09"
+  },
+  {
+   "item": "w3c-cg/ai-agent-protocol#40",
+   "type": "comment",
+   "author": "giskard09",
+   "at": "2026-12-23T17:34:15Z",
+   "url": "https://github.com/w3c-cg/ai-agent-protocol/pull/40#issuecomment-8002352086",
+   "title": "Add Auditability section: accountability record + action-ref correlation key (#34)",
+   "text": "@MonikaDvorackova my reading is that it classifies the producing system's own report. The author of this PR defined it that way in [#34](https://github.com/w3c-cg/ai-agent-protocol/issues/34#issuecomment-4624743445) on 4 June: \"`success` means the producer attests it observed success within its boundary, not that the action succeeded in the world.\"\n\nThe text in this PR does not carry that sentence. It says that a Receipt \"states what occurred\" and that the records \"do not assert truth\", and it lists the four `result_class` values without defining them.\n\nYour fixture also shows a second gap. It",
+   "source": "user:giskard09"
+  },
+  {
+   "item": "tempoxyz/mpp-specs#292",
+   "type": "comment",
+   "author": "giskard09",
+   "at": "2026-12-23T17:40:12Z",
+   "url": "https://github.com/tempoxyz/mpp-specs/issues/292#issuecomment-8002536283",
+   "title": "Receipt reference/settlement semantics undefined for fiat card-class methods",
+   "text": "@minikwave thank you. I agree with your sentence: a method should say whether its point is final or reversible. Some drafts already do. The card draft says that \"reversibility is subject to card network chargeback rules\", and the Lightning draft says that \"Lightning settlement is final\". Your sentence would ask the same of every method.\n\n@schwentker and @Osraka offered first to draft text here, so I am not opening a pull request yet. If @brendanjryan agrees with the direction, I will give them a week. If neither takes it in that week, I will open one with the wording above and your sentence, c",
+   "source": "user:giskard09"
+  },
+  {
+   "item": "fg-tida-wg0/use-cases#42",
+   "type": "comment",
+   "author": "giskard09",
+   "at": "2026-12-23T17:52:20Z",
+   "url": "https://github.com/fg-tida-wg0/use-cases/issues/42#issuecomment-8002918837",
+   "title": "[Use Case] Post-execution evidence gap in metered agent-to-agent settlement: no externally verifiable record of what was committed",
+   "text": "@chinthave657 thank you for the second review. I accept both verdicts: \"settlement evidence verifiability\" can close as out of scope, and agent-attributed settlement goes forward with its own label, grouped with #92 and #71 as related cases but not merged.\n\nOn your four points:\n\n1. Agreed. If only the gateway writes the agent identity and the grant reference, the relying party is trusting the gateway again. Requirement 6 would keep its current text and add: \"The agent instance binds the grant reference to the request, for example by signing both, and the settlement record carries that binding.",
+   "source": "user:giskard09"
+  },
+  {
+   "item": "tempoxyz/mpp-specs#292",
+   "type": "comment",
+   "author": "giskard09",
+   "at": "2026-12-23T18:03:02Z",
+   "url": "https://github.com/tempoxyz/mpp-specs/issues/292#issuecomment-8003246264",
+   "title": "Receipt reference/settlement semantics undefined for fiat card-class methods",
+   "text": "@Osraka thank you. I went through the 18 charge and session drafts in `main` (`7904052`); I left the 3 subscription drafts out.\n\nFor the 11 charge drafts, on whether the receipt point is final or reversible:\n\n- Card, Hedera, Lightning, NEAR Intents, Solana, Tempo and XRPL say something about it.\n- USDC requires finality for Gateway Transfer, and uses the server's confirmation threshold for Direct Charge.\n- EVM leaves the confirmation depth to server policy.\n- Stripe says that final fund settlement may be pending, not whether the payment can be reversed.\n- Stellar returns the receipt on `SUCCES",
+   "source": "user:giskard09"
+  },
+  {
+   "item": "giskard09/argentum-core#247",
+   "type": "new_pr",
+   "author": "giskard09",
+   "at": "2026-12-23T18:51:42Z",
    "title": null,
-   "text": "Thanks, Laurent. This matches what we discussed in #243, and the note on Section 8.2 is what the README needed.\n\nI checked e566084 from a clean checkout. The three hashes in SHA256SUMS match, replay.py prints 6/6, and cases.json and replay.py are byte-identical to 76586d6. The README's references to Sections 3.1, 3.5, 6 and 8.2 agree with the -05 text, and the six `class` values are the ones in agent-governance-vocabulary at 741b4c9.\n\nOne optional follow-up, not needed for this pull request. In same-label-other-effect, `class` and `changes` differ together, and `target` never differs in any ca",
+   "url": null,
    "source": "user:giskard09"
   },
   {
    "item": "ietf-wg-scitt/examples#9",
    "type": "comment",
    "author": "giskard09",
-   "at": "2026-12-23T00:50:53Z",
-   "url": "https://github.com/ietf-wg-scitt/examples/issues/9#issuecomment-7973999269",
+   "at": "2026-12-23T18:54:25Z",
+   "url": "https://github.com/ietf-wg-scitt/examples/issues/9#issuecomment-8004865813",
    "title": "Design team: point-in-time verification",
-   "text": "A worked rollup case for the tolerance and depth items, to sit next to the Bitcoin one. It is one transaction in one batch, and the transaction is ours. It follows AlgoVoi's point of 21 December that the only parent-chain time here is the L1 block timestamp, Jonna's on depth, and Xinghua's that a depth should carry its basis.\n\nThe anchor is Arbitrum One transaction 0xce34a07e547f670d7dbade05e42e164d869f126cd68e9504dba60214d51406cc, in L2 block 476360708. It has two candidate times, with different bases:\n\n- **L2 block time, 2026-06-23T02:42:01Z.** The sequencer sets it. The bounds recorded for ",
+   "text": "@stafordtituss thank you. The reader and its data are here: https://github.com/giskard09/argentum-core/tree/main/examples/interop/rollup-anchor-arbitrum\n\nI put them in our repository instead of opening a pull request on yours, so that I can maintain them there. The note can link to them, and they are Apache-2.0 if you prefer to copy them.\n\nThe only chain value you need to check by hand is the hash of Ethereum block 25377401. From it, the reader verifies the block header, the inclusion of the batch transaction, the three blobs, and that our transaction is in the batch. It runs offline and exits",
    "source": "user:giskard09"
   },
   {
-   "item": "giskard09/argentum-core#245",
+   "item": "giskard09/argentum-core#248",
    "type": "new_pr",
    "author": "giskard09",
-   "at": "2026-12-23T00:54:43Z",
+   "at": "2026-12-23T19:55:50Z",
    "title": null,
    "url": null,
-   "source": "user:giskard09"
-  },
-  {
-   "item": "giskard09/argentum-core#246",
-   "type": "new_pr",
-   "author": "giskard09",
-   "at": "2026-12-23T11:53:36Z",
-   "title": null,
-   "url": null,
-   "source": "user:giskard09"
-  },
-  {
-   "item": "giskard09/argentum-core#243",
-   "type": "comment",
-   "author": "giskard09",
-   "at": "2026-12-23T11:57:24Z",
-   "url": "https://github.com/giskard09/argentum-core/issues/243#issuecomment-7991634760",
-   "title": "Two labels for one act, and one label for two acts: six small cases on `action_type`",
-   "text": "Both changes are settled with Kenne Ives, the draft's co-author, who wrote the `semantic_drift` vector.\n\n- The paragraph on `action_type` goes into Section 8.3 of -06 with the wording above. The paragraph before it will say \"without coordination at run time\".\n- In this repository, `semantic_drift` no longer refers to a closed vocabulary. The rule now compares `action_type` at verification with `action_type` at issuance (#246).\n\nYour six cases are in `docs/interop/action-naming/` (#244), so I am closing this. Thank you, Laurent.\n\nDrafted with an AI assistant.",
    "source": "user:giskard09"
   }
  ],
@@ -173,7 +222,7 @@
    }
   },
   "magentixai/axes": {
-   "checked": "2026-12-23T12:34:38+00:00",
+   "checked": "2026-12-24T12:42:39+00:00",
    "stargazers_count": 1,
    "forks_count": 0,
    "subscribers_count": 0,
@@ -302,7 +351,7 @@
   },
   "user:giskard09": {
    "events_seen": 100,
-   "latest_event": "2026-12-23T11:57:26Z"
+   "latest_event": "2026-12-23T20:34:06Z"
   }
  },
  "first_run": false
