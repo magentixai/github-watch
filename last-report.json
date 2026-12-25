@@ -1,132 +1,105 @@
 {
- "checked_at": "2026-12-24T12:42:39+00:00",
- "previous_check": "2026-12-23T12:34:38+00:00",
+ "checked_at": "2026-12-25T12:29:26+00:00",
+ "previous_check": "2026-12-24T12:42:39+00:00",
  "changes": [
   {
-   "item": "tempoxyz/mpp-specs#292",
+   "item": "Composable-Evidence-Criteria/action-ref-conformance#22",
+   "type": "new_pr",
+   "author": "giskard09",
+   "title": "GOVERNANCE: date the SafeAgent tie instead of saying it is in production",
+   "url": "https://github.com/Composable-Evidence-Criteria/action-ref-conformance/pull/22"
+  },
+  {
+   "item": "Composable-Evidence-Criteria/action-ref-conformance#21",
+   "type": "new_pr",
+   "author": "giskard09",
+   "title": "rounds/2027-01: subsets and checks not run (proposal, not part of #15)",
+   "url": "https://github.com/Composable-Evidence-Criteria/action-ref-conformance/pull/21"
+  },
+  {
+   "item": "LF-Decentralized-Trust/lab-proposals#45",
    "type": "comment",
    "author": "giskard09",
-   "at": "2026-12-23T13:50:53Z",
-   "url": "https://github.com/tempoxyz/mpp-specs/issues/292#issuecomment-7995079125",
-   "title": "Receipt reference/settlement semantics undefined for fiat card-class methods",
-   "text": "@minikwave I agree that core should say whose settlement it means. Before someone writes the change, there is a case in this repository that does not fit: sessions.\n\n`draft-tempo-session-00` requires a `Payment-Receipt` on \"every successful paid request\". It also says that \"not every response involves an on-chain settlement; voucher updates are off-chain\". Its `status` is always `\"success\"` \"because receipts represent successful acceptance\". `draft-evm-session-00` requires a receipt on every successful paid request too, and the session intent proposed in #394 does the same. A core rule that fo",
+   "at": "2026-12-24T13:57:13Z",
+   "url": "https://github.com/LF-Decentralized-Trust/lab-proposals/issues/45#issuecomment-8035258774",
+   "title": "[Lab Proposal] URACE",
+   "text": "Thank you for the quick answer. I read commit e14671b: NOTICE no longer narrows either license, so that settles my licensing question. The revised issue also makes clear what the lab would deliver, and that operating the network and the pool stays outside it.\n\nOn the sponsor, the README lists it as optional, so the lab proposal does not need one to continue.\n\nThe file in PR #46 still has the earlier text, from December 16, and two things in the revised body would affect a new version. The `### Lab Name` heading is gone, and the generator stops without it: please replace the title and the \"Prop",
    "source": "user:giskard09"
   },
   {
-   "item": "x402-foundation/x402#2833",
-   "type": "comment",
+   "item": "giskard09/argentum-core#249",
+   "type": "new_pr",
    "author": "giskard09",
-   "at": "2026-12-23T13:59:17Z",
-   "url": "https://github.com/x402-foundation/x402/issues/2833#issuecomment-7995342066",
-   "title": "Extension proposal: delivery-receipt attestation (proof-of-delivery for x402 responses)",
-   "text": "@kemppelinvestments-del you told @klintworthbowthorpe that independent checks on the four-case pack are welcome, so I ran six requests against `/v1/verify-bundle/dry-run`. I started from the fixture JSON with SHA-256 `8c78a933a26e48349da50b7b6b3e0dcf1847126773a88f3c03d55536d50b08d0`.\n\nIn `fail-request-binding-swap`, job A's deliverable fails because its `/requestHash` names job B's request. That field is part of the deliverable that the provider submits. For the new case, I kept the wrong answer and changed `/requestHash` to job A's `buyerRequestHash`. Whenever I changed the deliverable, I als",
+   "at": "2026-12-24T14:45:04Z",
+   "title": null,
+   "url": null,
    "source": "user:giskard09"
   },
   {
-   "item": "probityai/agent-evidence-vectors#1051",
+   "item": "LF-Decentralized-Trust/lab-proposals#47",
    "type": "comment",
    "author": "giskard09",
-   "at": "2026-12-23T14:09:58Z",
-   "url": "https://github.com/probityai/agent-evidence-vectors/issues/1051#issuecomment-7995688264",
-   "title": "[Evidence run] Agent revocation, run b: two calls after a passkey-signed revocation refused, no effect seen (Umbrella, 15 Dec 2026)",
-   "text": "@altrudev thank you for publishing the old and new results side by side, and for the credit on R10. Here is one more directed case. I read `check.py` at `f57f0d4` and then ran it: taking the witness away can raise claim 3.\n\n| Input, built from R0 (last sink row 23:32) | `revocation_issued` | `no_effect_after_revocation` |\n|---|---|---|\n| `witnessed_at` moved to 23:35 | ESTABLISHED | NOT_ESTABLISHED (`sink_not_shown_live_across_revocation`) |\n| the same, with `time_witnessed` false and no `witnessed_at` | NOT_ESTABLISHED (`time_not_witnessed`) | ESTABLISHED |\n\nWith a witness row, the sink has t",
+   "at": "2026-12-24T15:20:31Z",
+   "url": "https://github.com/LF-Decentralized-Trust/lab-proposals/issues/47#issuecomment-8037663535",
+   "title": "[Lab Proposal] <N\u00e9mo>",
+   "text": "Thanks for the proposal. The scope is easy to follow, and it helps that the permissions built into the ledger are kept apart from the policies institutions connect.\n\nTwo questions.\n\nAdditional Information says execution, consensus and storage are already implemented, but Pre-existing Repositories is empty. Will that code come into the lab? If so, could you list the repository and confirm it can be relicensed to Apache 2.0 with a DCO sign-off on every commit? Where history lacks it, the README asks for a squash into a single signed-off commit.\n\nOn the name, NVIDIA already uses NeMo for an AI fr",
    "source": "user:giskard09"
   },
   {
-   "item": "aaif/wg-attestation-and-evidence#10",
+   "item": "LF-Decentralized-Trust/lab-proposals#42",
+   "type": "comment",
+   "author": "giskard09",
+   "at": "2026-12-24T20:07:23Z",
+   "url": "https://github.com/LF-Decentralized-Trust/lab-proposals/pull/42#issuecomment-8044943165",
+   "title": "[Lab Proposal] SD-JWT Rust",
+   "text": "Thanks, Alexander, that works for me. The `steward-approvals` check already passes, so the merge doesn't depend on me. I had said I would approve once the PR matched the issue, and I'm fine with your follow-up PR fixing that after the merge. I don't see an SD-JWT Rust team in the labs `config.yaml` yet, so please make sure jovfer is included when it is set up. Happy holidays!\n",
+   "source": "user:giskard09"
+  },
+  {
+   "item": "LF-Decentralized-Trust/lab-proposals#45",
+   "type": "comment",
+   "author": "giskard09",
+   "at": "2026-12-24T20:17:57Z",
+   "url": "https://github.com/LF-Decentralized-Trust/lab-proposals/issues/45#issuecomment-8045191017",
+   "title": "[Lab Proposal] URACE",
+   "text": "I regenerated PR #46, and it now matches the issue. Separate from the `NOTICE` point, which is settled: nine Solidity files under `contracts/` in URACE (at commit e14671b) carry `SPDX-License-Identifier: MIT`, mostly the cold reserve contracts, plus `UraceBuilderTrustRoot` and `UraceGovernanceQuorumAttestation`. Scope of Lab already leaves the reserve pool out; does that also cover the code in `contracts/`? If any of it comes into the lab, the README asks for Apache 2.0 for code, so updating those headers may be all it takes, if the rights are yours. If you edit the issue, I can regenerate the",
+   "source": "user:giskard09"
+  },
+  {
+   "item": "probityai/agent-evidence-vectors#412",
+   "type": "comment",
+   "author": "giskard09",
+   "at": "2026-12-24T20:22:49Z",
+   "url": "https://github.com/probityai/agent-evidence-vectors/issues/412#issuecomment-8045305533",
+   "title": "AAR -03: the PS1 record for principal-standing-source, and a case exactly on the maxAge boundary",
+   "text": "Thanks, that settles both points for me. No skew between `evaluatedAt` and `reportedAt`, with `FR29` and `FR30` holding that edge, is clear to implement.\n",
+   "source": "user:giskard09"
+  },
+  {
+   "item": "giskard09/argentum-core#250",
+   "type": "new_pr",
+   "author": "giskard09",
+   "at": "2026-12-24T21:39:38Z",
+   "title": null,
+   "url": null,
+   "source": "user:giskard09"
+  },
+  {
+   "item": "giskard09/argentum-core#251",
+   "type": "new_pr",
+   "author": "giskard09",
+   "at": "2026-12-24T21:41:25Z",
+   "title": null,
+   "url": null,
+   "source": "user:giskard09"
+  },
+  {
+   "item": "fg-tida-wg2/wg2-ibea-charter#31",
    "type": "new_issue",
    "author": "giskard09",
-   "at": "2026-12-23T17:18:04Z",
-   "title": "Worked example for the assurance table: whose clock sets the time of an on-chain anchor?",
-   "url": "https://github.com/aaif/wg-attestation-and-evidence/issues/10",
-   "source": "user:giskard09"
-  },
-  {
-   "item": "probityai/agent-evidence-vectors#1051",
-   "type": "comment",
-   "author": "giskard09",
-   "at": "2026-12-23T17:23:09Z",
-   "url": "https://github.com/probityai/agent-evidence-vectors/issues/1051#issuecomment-8002000543",
-   "title": "[Evidence run] Agent revocation, run b: two calls after a passkey-signed revocation refused, no effect seen (Umbrella, 15 Dec 2026)",
-   "text": "@altrudev confirmed at `6e732c5`. I ran `check.py` and `test_check.py`: 23/23 cases and 10/10 tests pass, and R13 has the same input as my case. I then put the old condition back in a local copy. R10 and R13 failed, and so did your new test that removes the witness from every case.\n\nI did not rerun the three real runs. I read your published outputs for runs a and b, and claim 3 there matches what you describe.\n\nNoted that `no_effect_after_revocation` in this filing now reads as `unknown`. Thank you for the quick fix, the credit, and for leaving the original text in place.",
-   "source": "user:giskard09"
-  },
-  {
-   "item": "x402-foundation/x402#2833",
-   "type": "comment",
-   "author": "giskard09",
-   "at": "2026-12-23T17:27:50Z",
-   "url": "https://github.com/x402-foundation/x402/issues/2833#issuecomment-8002150913",
-   "title": "Extension proposal: delivery-receipt attestation (proof-of-delivery for x402 responses)",
-   "text": "@kemppelinvestments-del thank you for adding the case so quickly, and for the credit. In the current [fixture JSON](https://testnet.agentcoinhq.com/v1/verify-bundle/fixtures) (SHA-256 `b96411196589c13d9211762d899309898f26d59fc249e14863ae811a43118e1d`), both variants of `request-binding-wrong-answer` give your expected results against `/dry-run`: `PASS` with `payoutBps` 10000, and `FAIL` with 0.\n\nTwo things before anyone pins it:\n\n1. The `repoCommit` now resolves, but it does not include the `request_hash` check. At that commit, `agent/lib/verify-bundle-dry-run.mjs` lists `sha256`, `equals`, `r",
-   "source": "user:giskard09"
-  },
-  {
-   "item": "w3c-cg/ai-agent-protocol#40",
-   "type": "comment",
-   "author": "giskard09",
-   "at": "2026-12-23T17:34:15Z",
-   "url": "https://github.com/w3c-cg/ai-agent-protocol/pull/40#issuecomment-8002352086",
-   "title": "Add Auditability section: accountability record + action-ref correlation key (#34)",
-   "text": "@MonikaDvorackova my reading is that it classifies the producing system's own report. The author of this PR defined it that way in [#34](https://github.com/w3c-cg/ai-agent-protocol/issues/34#issuecomment-4624743445) on 4 June: \"`success` means the producer attests it observed success within its boundary, not that the action succeeded in the world.\"\n\nThe text in this PR does not carry that sentence. It says that a Receipt \"states what occurred\" and that the records \"do not assert truth\", and it lists the four `result_class` values without defining them.\n\nYour fixture also shows a second gap. It",
-   "source": "user:giskard09"
-  },
-  {
-   "item": "tempoxyz/mpp-specs#292",
-   "type": "comment",
-   "author": "giskard09",
-   "at": "2026-12-23T17:40:12Z",
-   "url": "https://github.com/tempoxyz/mpp-specs/issues/292#issuecomment-8002536283",
-   "title": "Receipt reference/settlement semantics undefined for fiat card-class methods",
-   "text": "@minikwave thank you. I agree with your sentence: a method should say whether its point is final or reversible. Some drafts already do. The card draft says that \"reversibility is subject to card network chargeback rules\", and the Lightning draft says that \"Lightning settlement is final\". Your sentence would ask the same of every method.\n\n@schwentker and @Osraka offered first to draft text here, so I am not opening a pull request yet. If @brendanjryan agrees with the direction, I will give them a week. If neither takes it in that week, I will open one with the wording above and your sentence, c",
-   "source": "user:giskard09"
-  },
-  {
-   "item": "fg-tida-wg0/use-cases#42",
-   "type": "comment",
-   "author": "giskard09",
-   "at": "2026-12-23T17:52:20Z",
-   "url": "https://github.com/fg-tida-wg0/use-cases/issues/42#issuecomment-8002918837",
-   "title": "[Use Case] Post-execution evidence gap in metered agent-to-agent settlement: no externally verifiable record of what was committed",
-   "text": "@chinthave657 thank you for the second review. I accept both verdicts: \"settlement evidence verifiability\" can close as out of scope, and agent-attributed settlement goes forward with its own label, grouped with #92 and #71 as related cases but not merged.\n\nOn your four points:\n\n1. Agreed. If only the gateway writes the agent identity and the grant reference, the relying party is trusting the gateway again. Requirement 6 would keep its current text and add: \"The agent instance binds the grant reference to the request, for example by signing both, and the settlement record carries that binding.",
-   "source": "user:giskard09"
-  },
-  {
-   "item": "tempoxyz/mpp-specs#292",
-   "type": "comment",
-   "author": "giskard09",
-   "at": "2026-12-23T18:03:02Z",
-   "url": "https://github.com/tempoxyz/mpp-specs/issues/292#issuecomment-8003246264",
-   "title": "Receipt reference/settlement semantics undefined for fiat card-class methods",
-   "text": "@Osraka thank you. I went through the 18 charge and session drafts in `main` (`7904052`); I left the 3 subscription drafts out.\n\nFor the 11 charge drafts, on whether the receipt point is final or reversible:\n\n- Card, Hedera, Lightning, NEAR Intents, Solana, Tempo and XRPL say something about it.\n- USDC requires finality for Gateway Transfer, and uses the server's confirmation threshold for Direct Charge.\n- EVM leaves the confirmation depth to server policy.\n- Stripe says that final fund settlement may be pending, not whether the payment can be reversed.\n- Stellar returns the receipt on `SUCCES",
-   "source": "user:giskard09"
-  },
-  {
-   "item": "giskard09/argentum-core#247",
-   "type": "new_pr",
-   "author": "giskard09",
-   "at": "2026-12-23T18:51:42Z",
-   "title": null,
-   "url": null,
-   "source": "user:giskard09"
-  },
-  {
-   "item": "ietf-wg-scitt/examples#9",
-   "type": "comment",
-   "author": "giskard09",
-   "at": "2026-12-23T18:54:25Z",
-   "url": "https://github.com/ietf-wg-scitt/examples/issues/9#issuecomment-8004865813",
-   "title": "Design team: point-in-time verification",
-   "text": "@stafordtituss thank you. The reader and its data are here: https://github.com/giskard09/argentum-core/tree/main/examples/interop/rollup-anchor-arbitrum\n\nI put them in our repository instead of opening a pull request on yours, so that I can maintain them there. The note can link to them, and they are Apache-2.0 if you prefer to copy them.\n\nThe only chain value you need to check by hand is the hash of Ethereum block 25377401. From it, the reader verifies the block header, the inclusion of the batch transaction, the three blobs, and that our transaction is in the batch. It runs offline and exits",
-   "source": "user:giskard09"
-  },
-  {
-   "item": "giskard09/argentum-core#248",
-   "type": "new_pr",
-   "author": "giskard09",
-   "at": "2026-12-23T19:55:50Z",
-   "title": null,
-   "url": null,
+   "at": "2026-12-24T22:10:37Z",
+   "title": "D5 fixture: Same policy name, different rules",
+   "url": "https://github.com/fg-tida-wg2/wg2-ibea-charter/issues/31",
    "source": "user:giskard09"
   }
  ],
@@ -222,7 +195,7 @@
    }
   },
   "magentixai/axes": {
-   "checked": "2026-12-24T12:42:39+00:00",
+   "checked": "2026-12-25T12:29:26+00:00",
    "stargazers_count": 1,
    "forks_count": 0,
    "subscribers_count": 0,
@@ -262,6 +235,20 @@
     "GOVERNANCE.md": "084fbd6"
    },
    "open": {
+    "22": {
+     "title": "GOVERNANCE: date the SafeAgent tie instead of saying it is in production",
+     "pr": true,
+     "comments": 0,
+     "author": "giskard09",
+     "url": "https://github.com/Composable-Evidence-Criteria/action-ref-conformance/pull/22"
+    },
+    "21": {
+     "title": "rounds/2027-01: subsets and checks not run (proposal, not part of #15)",
+     "pr": true,
+     "comments": 0,
+     "author": "giskard09",
+     "url": "https://github.com/Composable-Evidence-Criteria/action-ref-conformance/pull/21"
+    },
     "20": {
      "title": "rounds/2027-01: state commercial ties next to the labels (proposal, not part of #15)",
      "pr": true,
@@ -347,11 +334,11 @@
      "url": "https://github.com/Composable-Evidence-Criteria/action-ref-conformance/issues/2"
     }
    },
-   "issues_tracked": 20
+   "issues_tracked": 22
   },
   "user:giskard09": {
    "events_seen": 100,
-   "latest_event": "2026-12-23T20:34:06Z"
+   "latest_event": "2026-12-24T22:10:37Z"
   }
  },
  "first_run": false

@@ -832,10 +832,10 @@
    "msg": "feat(vectors): add five cases for blocked and replayed actions (#4)"
   }
  },
- "last_checked": "2026-12-24T12:42:39+00:00",
+ "last_checked": "2026-12-25T12:29:26+00:00",
  "repos": {
   "magentixai/axes": {
-   "checked": "2026-12-24T12:42:39+00:00",
+   "checked": "2026-12-25T12:29:26+00:00",
    "items": {
     "31": {
      "title": "spec: envelope signature profile axes:envelope_signature_ed25519@1 (D-060)",
@@ -1183,6 +1183,24 @@
   },
   "Composable-Evidence-Criteria/action-ref-conformance": {
    "items": {
+    "22": {
+     "title": "GOVERNANCE: date the SafeAgent tie instead of saying it is in production",
+     "state": "open",
+     "pr": true,
+     "comments": 0,
+     "author": "giskard09",
+     "url": "https://github.com/Composable-Evidence-Criteria/action-ref-conformance/pull/22",
+     "updated_at": "2026-12-24T20:29:58Z"
+    },
+    "21": {
+     "title": "rounds/2027-01: subsets and checks not run (proposal, not part of #15)",
+     "state": "open",
+     "pr": true,
+     "comments": 0,
+     "author": "giskard09",
+     "url": "https://github.com/Composable-Evidence-Criteria/action-ref-conformance/pull/21",
+     "updated_at": "2026-12-24T14:13:40Z"
+    },
     "20": {
      "title": "rounds/2027-01: state commercial ties next to the labels (proposal, not part of #15)",
      "state": "open",
@@ -1444,6 +1462,24 @@
  },
  "user_events": {
   "giskard09": [
+   "31229763565",
+   "31203346068",
+   "31201232428",
+   "24788401346",
+   "24785973543",
+   "24785827282",
+   "24779853543",
+   "24779278123",
+   "24778859315",
+   "24777927413",
+   "24777926004",
+   "24777919188",
+   "31176024988",
+   "24749583101",
+   "24745933656",
+   "24745751018",
+   "24742347065",
+   "24740565026",
    "31143395228",
    "31114839618",
    "31102406159",
@@ -1483,9 +1519,9 @@
    "24309307906",
    "24309148844",
    "24306613082",
+   "30873347409",
    "30873347661",
    "30873347861",
-   "30873347409",
    "24261892451",
    "24260938518",
    "24259536517",
@@ -1525,25 +1561,7 @@
    "23904069301",
    "23903958933",
    "23901895356",
-   "23901776848",
-   "23901623736",
-   "23901177782",
-   "23895166387",
-   "23895151049",
-   "23850378749",
-   "23850184764",
-   "23838905886",
-   "23695259373",
-   "30310834376",
-   "30296209491",
-   "23631413621",
-   "23631247596",
-   "23615553084",
-   "23613663619",
-   "30277887919",
-   "23547450703",
-   "23546187636",
-   "23482081922"
+   "23901776848"
   ]
  }
 }
