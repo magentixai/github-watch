@@ -1,0 +1,325 @@
+{
+ "checked_at": "2026-12-26T11:50:29+00:00",
+ "previous_check": "2026-12-25T12:29:26+00:00",
+ "changes": [
+  {
+   "item": "fg-tida-wg2/wg2-ibea-charter#31",
+   "type": "comment",
+   "author": "giskard09",
+   "at": "2026-12-25T14:55:29Z",
+   "url": "https://github.com/fg-tida-wg2/wg2-ibea-charter/issues/31#issuecomment-8069241841",
+   "title": "D5 fixture: Same policy name, different rules",
+   "text": "Dr. Gouda, thank you. The two times are worth keeping. The case already records which rules the approval names and which rules were applied, but not when the approval was given or when the rules in force took effect. I will add both to the expected record content in v0.2, with no change to the six expected decisions.\n\nOn notification, I would keep it optional and outside the expected record. The expected decisions do not depend on it, and nothing in this environment says that E can see it. Where a deployment has that evidence, it can sit beside the record. Its absence alone would not show that",
+   "source": "user:giskard09"
+  },
+  {
+   "item": "OWASP/Agentic-Evidence#113",
+   "type": "comment",
+   "author": "giskard09",
+   "at": "2026-12-25T14:55:32Z",
+   "url": "https://github.com/OWASP/Agentic-Evidence/issues/113#issuecomment-8069242824",
+   "title": "Schema change: authority grant, revocation and decision evidence for scenario D (#21)",
+   "text": "One point for the ADR, offered as a limitation or a later variant, not as a change to the proposed records.\n\nADR-0020 clause 4 accepts, as a stated limit, that a `contradicted` conclusion resting on an asserted revocation time is the authority source's statement, and names backdating as a risk. An external append-only log can narrow that for one side of the ordering. If a digest of the revocation's payload is entered at log time T in a log the authority source does not control, then that content was committed to no later than T, within the log's own time bound, whatever the source's clock says",
+   "source": "user:giskard09"
+  },
+  {
+   "item": "LF-Decentralized-Trust/lab-proposals#45",
+   "type": "comment",
+   "author": "giskard09",
+   "at": "2026-12-25T16:51:24Z",
+   "url": "https://github.com/LF-Decentralized-Trust/lab-proposals/issues/45#issuecomment-8071562932",
+   "title": "[Lab Proposal] Trusted AI Assets Lab",
+   "text": "Thanks for checking before touching code. I don't see anything in the README or the labs governance document that requires this rewrite for the review. Stewards check that the proposal is cogent and novel, fits LFDT's mission, has an appropriate name, and handles licensing and any existing repository properly. I read the stack, the crate hosting and the mock server as your design choices.\n\nI would hold off on archiving URACE for now. An archived repository is read-only, so it could not take a fix that comes out of the review, and its replacement is not set up yet. The README also says not to t",
+   "source": "user:giskard09"
+  },
+  {
+   "item": "NOSAI-Federation/agent-governance-vocabulary#177",
+   "type": "comment",
+   "author": "giskard09",
+   "at": "2026-12-25T17:00:35Z",
+   "url": "https://github.com/NOSAI-Federation/agent-governance-vocabulary/issues/177#issuecomment-8071740266",
+   "title": "Proposal: a federation for neutral open-source AI infrastructure",
+   "text": "Merry Christmas from Argentina, everyone!\n\nI'd like to follow this in the new year too. For the table: I'm an independent developer based in Argentina. My open work here is argentum-core (Apache 2.0), including action_ref, a shared identifier for matching records of one agent action, with conformance vectors. It is also described in draft-etcheverry-action-ref, an individual-submission Internet-Draft I co-authored.\n\nWhat I could bring to a joint piece of work is running other projects' published vectors and reporting what matched and what did not.",
+   "source": "user:giskard09"
+  },
+  {
+   "item": "NOSAI-Federation/agent-governance-vocabulary#177",
+   "type": "comment",
+   "author": "giskard09",
+   "at": "2026-12-25T20:25:25Z",
+   "url": "https://github.com/NOSAI-Federation/agent-governance-vocabulary/issues/177#issuecomment-8075663488",
+   "title": "Proposal: a federation for neutral open-source AI infrastructure",
+   "text": "Thank you, Tymofii. Here is my proposal for the research question column.\n\nQuestion: can a third party tell that evidence produced by independently built systems is about the same agent action?\n\nSeveral topics raised here may depend on it: whether the agent had authority when it acted, what was authorized, what happened afterwards, and the reassessment question proposed just above, when its evidence comes from more than one system. Each can keep its own method and records.\n\nWhat I know: an exact identifier such as action_ref matches only when its inputs are identical in every system. What I do",
+   "source": "user:giskard09"
+  },
+  {
+   "item": "LF-Decentralized-Trust/lab-proposals#45",
+   "type": "comment",
+   "author": "giskard09",
+   "at": "2026-12-25T23:38:59Z",
+   "url": "https://github.com/LF-Decentralized-Trust/lab-proposals/issues/45#issuecomment-8079226006",
+   "title": "[Lab Proposal] Trusted AI Assets Lab",
+   "text": "Thanks, the note under Additional Information makes it clear that the URACE name stays outside the donation. PR #46 still showed the old name, so I removed the New Proposal label and added it back to regenerate it.\n\nOne thing on the new name. The governance document asks stewards to check that a name is not confusing, and \"Agent Economy\" reads to me as a lab about the economy itself, while your scope leaves marketplace and settlement out. Could you add a few alternates under Additional Information, as the README suggests?",
+   "source": "user:giskard09"
+  },
+  {
+   "item": "NOSAI-Federation/agent-governance-vocabulary#177",
+   "type": "comment",
+   "author": "giskard09",
+   "at": "2026-12-26T00:49:20Z",
+   "url": "https://github.com/NOSAI-Federation/agent-governance-vocabulary/issues/177#issuecomment-8080542992",
+   "title": "Proposal: a federation for neutral open-source AI infrastructure",
+   "text": "Thank you, Toshikatsu. My row is right as it stands.\n\nOn the scripted actions: I will post a first draft here by 8 January. For each action it will say which of the three questions in your table it tests, and how, so we can see whether one set of runs really serves them. Anyone can change it or drop it.",
+   "source": "user:giskard09"
+  },
+  {
+   "item": "OWASP/Agentic-Evidence#113",
+   "type": "comment",
+   "author": "giskard09",
+   "at": "2026-12-26T02:15:00Z",
+   "url": "https://github.com/OWASP/Agentic-Evidence/issues/113#issuecomment-8082213267",
+   "title": "Schema change: authority grant, revocation and decision evidence for scenario D (#21)",
+   "text": "Thanks, both conditions work. As proposed, `authority.revocation` requires `grant_id` and `version` in its payload, so a digest over the whole payload covers them. Agreed that the log's independence has to be declared.\n\nI'll add the three cases with the variant once the PR is up.",
+   "source": "user:giskard09"
+  }
+ ],
+ "failures": [],
+ "summary": {
+  "LF-Decentralized-Trust/lab-proposals#2": {
+   "title": "[Lab Proposal] recomputable-evidence",
+   "state": "closed",
+   "state_reason": "completed",
+   "labels": [
+    "Approved"
+   ],
+   "comments": 46,
+   "updated_at": "2026-09-24T08:40:46Z",
+   "last_comment": {
+    "author": "ryjones",
+    "at": "2026-09-24T08:40:46Z",
+    "url": "https://github.com/LF-Decentralized-Trust/lab-proposals/issues/2#issuecomment-5810796376",
+    "text": "Approved see #20 "
+   }
+  },
+  "Agent-Authority-Conformance/aps-conformance-suite#121": {
+   "title": "Cross-referencing with a proposed LFDT lab (recomputable-evidence)",
+   "state": "closed",
+   "state_reason": "completed",
+   "labels": [],
+   "comments": 4,
+   "updated_at": "2026-10-20T15:06:35Z",
+   "last_comment": {
+    "author": "giskard09",
+    "at": "2026-10-01T19:38:30Z",
+    "url": "https://github.com/Agent-Authority-Conformance/aps-conformance-suite/issues/121#issuecomment-5939128229",
+    "text": "@aeoess Thanks for closing the loop directly \u2014 that's exactly the boundary we intended. Noted on pinning to a tag/commit on main rather than a moving branch, and checking CLARIFICATIONS.md for any later correction. Appreciate you, Martin and source-origin working through this with us."
+   }
+  },
+  "x402-foundation/tsc#4": {
+   "title": "AGENDA TOPIC - Answer the post-settlement accountability scope question and charter an evidence-record working group",
+   "state": "open",
+   "state_reason": null,
+   "labels": [
+    "tac-meeting-short"
+   ],
+   "comments": 323,
+   "updated_at": "2026-12-22T01:33:06Z",
+   "last_comment": {
+    "author": "Jsand-187",
+    "at": "2026-12-22T01:33:05Z",
+    "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-7933149238",
+    "text": "Following my previous contributions to this discussion, P4L has evolved into an independent sovereign verification architecture addressing authorization, execution accountability, and independently verifiable evidence.\n\nWe are open to standards interoperability, confidential technical evaluations, enterprise licensing, and strategic integrations.\n\nDetailed implementation and qualification materials remain proprietary and are available through controlled disclosure.\n\n\u2014 @Jsand-187 | P4L / Web3Plus"
+   }
+  },
+  "x402-foundation/x402#2887": {
+   "title": "Correctness/dispute layer as the missing piece downstream of settlement",
+   "state": "open",
+   "state_reason": null,
+   "labels": [],
+   "comments": 293,
+   "updated_at": "2026-12-16T13:51:43Z",
+   "last_comment": {
+    "author": "kemppelinvestments-del",
+    "at": "2026-12-16T13:51:43Z",
+    "url": "https://github.com/x402-foundation/x402/issues/2887#issuecomment-7772975440",
+    "text": "@hheskihoran thanks, this is great work. Refusing unless the bytes reproduce the on-chain specHash/deliverableHash under SHA-256 or keccak256 is the right call. Good catch on job 42: for canary jobs, criteria.hashAlgorithm was wrong (the specHash is SHA-256 over the canary spec, not keccak256 of the default notary spec text). That label is corrected on testnet now. Job 42's proof reports criteria.hashAlgorithm as \"sha256(RFC8785(agentkoin-canary/v1 canary spec))\", and the served proof still verifies: https://testnet.agentcoinhq.com/v1/jobs/42/proof\n\n@giskard09 @imokokok agreed on the refined r"
+   }
+  },
+  "x402-foundation/x402#3220": {
+   "title": "Add `authority` extension: bounded, offline-verifiable spending mandates",
+   "state": "open",
+   "state_reason": null,
+   "labels": [
+    "specs"
+   ],
+   "comments": 66,
+   "updated_at": "2026-11-17T12:25:50Z",
+   "last_comment": {
+    "author": "Fizzl13",
+    "at": "2026-10-27T21:02:29Z",
+    "url": "https://github.com/x402-foundation/x402/pull/3220#issuecomment-6453477294",
+    "text": "For reference: presign-guard's mandate check already refuses any payment whose nonce isn't exactly B (MANDATE_BINDING_MISMATCH), so composed slots are rejected today. We'll move our paymentId check to the 16..64 floor once the \u00a76 change lands.\n"
+   }
+  },
+  "giskard09/action-ref-conformance": {
+   "refs": {
+    "refs/heads/fix/readme-example-fail-closed": "3e7fd8ba5706d1a0f3cc75358e0d489675ca5a34",
+    "refs/heads/lab-seed": "56e25a8353ba02b76edb072c5bd405b56238bb12",
+    "refs/heads/main": "2ec568a5b1c623c72de9bbd2e94516888533651d",
+    "refs/tags/v1": "2cb873a7bcedd8197ebbf1cb85bc3bff1194d3c0"
+   },
+   "main_latest": {
+    "sha": "2ec568a",
+    "at": "2026-12-15T23:25:26Z",
+    "msg": "feat(vectors): add five cases for blocked and replayed actions (#4)"
+   }
+  },
+  "magentixai/axes": {
+   "checked": "2026-12-26T11:50:29+00:00",
+   "stargazers_count": 1,
+   "forks_count": 0,
+   "subscribers_count": 0,
+   "open_issues_count": 8,
+   "pushed_at": "2026-11-19T23:12:50Z",
+   "issues_tracked": 28
+  },
+  "Composable-Evidence-Criteria/.github": {
+   "main_latest": {
+    "sha": "9945f2c",
+    "at": "2026-09-30T08:29:38Z",
+    "msg": "Update name"
+   },
+   "files": {},
+   "open": {},
+   "issues_tracked": 0
+  },
+  "Composable-Evidence-Criteria/governance": {
+   "main_latest": {
+    "sha": "709573d",
+    "at": "2026-09-30T08:31:12Z",
+    "msg": "Update team names add repo"
+   },
+   "files": {
+    "teams.yaml": "7d9961c"
+   },
+   "open": {},
+   "issues_tracked": 2
+  },
+  "Composable-Evidence-Criteria/action-ref-conformance": {
+   "main_latest": {
+    "sha": "02d67fe",
+    "at": "2026-12-09T21:04:50Z",
+    "msg": "Merge pull request #14 from stafordtituss/pair-0002-aps-amep"
+   },
+   "files": {
+    "GOVERNANCE.md": "084fbd6"
+   },
+   "open": {
+    "22": {
+     "title": "GOVERNANCE: date the SafeAgent tie instead of saying it is in production",
+     "pr": true,
+     "comments": 0,
+     "author": "giskard09",
+     "url": "https://github.com/Composable-Evidence-Criteria/action-ref-conformance/pull/22"
+    },
+    "21": {
+     "title": "rounds/2027-01: subsets and checks not run (proposal, not part of #15)",
+     "pr": true,
+     "comments": 0,
+     "author": "giskard09",
+     "url": "https://github.com/Composable-Evidence-Criteria/action-ref-conformance/pull/21"
+    },
+    "20": {
+     "title": "rounds/2027-01: state commercial ties next to the labels (proposal, not part of #15)",
+     "pr": true,
+     "comments": 0,
+     "author": "giskard09",
+     "url": "https://github.com/Composable-Evidence-Criteria/action-ref-conformance/pull/20"
+    },
+    "19": {
+     "title": "docs(readme): make the verify-impl example fail closed on timestamp grammar",
+     "pr": true,
+     "comments": 0,
+     "author": "giskard09",
+     "url": "https://github.com/Composable-Evidence-Criteria/action-ref-conformance/pull/19"
+    },
+    "18": {
+     "title": "rounds/2027-01: link the exact version of an output file (proposal, not part of #15)",
+     "pr": true,
+     "comments": 0,
+     "author": "giskard09",
+     "url": "https://github.com/Composable-Evidence-Criteria/action-ref-conformance/pull/18"
+    },
+    "17": {
+     "title": "rounds/2027-01: how the round is run (#15)",
+     "pr": true,
+     "comments": 0,
+     "author": "giskard09",
+     "url": "https://github.com/Composable-Evidence-Criteria/action-ref-conformance/pull/17"
+    },
+    "16": {
+     "title": "GOVERNANCE: add kenneives's co-authorship of the action-ref draft as a tie",
+     "pr": true,
+     "comments": 0,
+     "author": "kenneives",
+     "url": "https://github.com/Composable-Evidence-Criteria/action-ref-conformance/pull/16"
+    },
+    "15": {
+     "title": "Round 2027-01: operations (who compiles the table, and six smaller gaps)",
+     "pr": false,
+     "comments": 5,
+     "author": "giskard09",
+     "url": "https://github.com/Composable-Evidence-Criteria/action-ref-conformance/issues/15"
+    },
+    "11": {
+     "title": "Proposal: a cross-verification round, open to any spec (first round January 2027)",
+     "pr": false,
+     "comments": 2,
+     "author": "giskard09",
+     "url": "https://github.com/Composable-Evidence-Criteria/action-ref-conformance/issues/11"
+    },
+    "9": {
+     "title": "draft-etcheverry-action-ref-04 published \u2014 Implementation Status section names this lab and AXES",
+     "pr": false,
+     "comments": 2,
+     "author": "giskard09",
+     "url": "https://github.com/Composable-Evidence-Criteria/action-ref-conformance/issues/9"
+    },
+    "7": {
+     "title": "Heads-up: Rama will offer paid conformance-QA engagements on top of this lab's public corpus",
+     "pr": false,
+     "comments": 4,
+     "author": "giskard09",
+     "url": "https://github.com/Composable-Evidence-Criteria/action-ref-conformance/issues/7"
+    },
+    "5": {
+     "title": "Lab communications: LFDT newsletter and meetup proposals, and who speaks for the lab",
+     "pr": false,
+     "comments": 5,
+     "author": "giskard09",
+     "url": "https://github.com/Composable-Evidence-Criteria/action-ref-conformance/issues/5"
+    },
+    "4": {
+     "title": "APS SDK passes the pinned action-ref v1 Action (verify-impl)",
+     "pr": false,
+     "comments": 0,
+     "author": "aeoess",
+     "url": "https://github.com/Composable-Evidence-Criteria/action-ref-conformance/issues/4"
+    },
+    "2": {
+     "title": "Lab name: recomputable-evidence is taken, proposed replacement",
+     "pr": false,
+     "comments": 7,
+     "author": "giskard09",
+     "url": "https://github.com/Composable-Evidence-Criteria/action-ref-conformance/issues/2"
+    }
+   },
+   "issues_tracked": 22
+  },
+  "user:giskard09": {
+   "events_seen": 100,
+   "latest_event": "2026-12-26T02:15:00Z"
+  }
+ },
+ "first_run": false
+}
