@@ -1,85 +1,188 @@
 {
- "checked_at": "2026-12-26T11:50:29+00:00",
- "previous_check": "2026-12-25T12:29:26+00:00",
+ "checked_at": "2026-12-27T11:57:36+00:00",
+ "previous_check": "2026-12-26T11:50:29+00:00",
  "changes": [
   {
-   "item": "fg-tida-wg2/wg2-ibea-charter#31",
-   "type": "comment",
+   "item": "Composable-Evidence-Criteria/action-ref-conformance#23",
+   "type": "new_pr",
    "author": "giskard09",
-   "at": "2026-12-25T14:55:29Z",
-   "url": "https://github.com/fg-tida-wg2/wg2-ibea-charter/issues/31#issuecomment-8069241841",
-   "title": "D5 fixture: Same policy name, different rules",
-   "text": "Dr. Gouda, thank you. The two times are worth keeping. The case already records which rules the approval names and which rules were applied, but not when the approval was given or when the rules in force took effect. I will add both to the expected record content in v0.2, with no change to the six expected decisions.\n\nOn notification, I would keep it optional and outside the expected record. The expected decisions do not depend on it, and nothing in this environment says that E can see it. Where a deployment has that evidence, it can sit beside the record. Its absence alone would not show that",
-   "source": "user:giskard09"
+   "title": "studies/nosai-177: scripted actions, draft v0 (proposal)",
+   "url": "https://github.com/Composable-Evidence-Criteria/action-ref-conformance/pull/23"
   },
   {
-   "item": "OWASP/Agentic-Evidence#113",
+   "item": "Composable-Evidence-Criteria/action-ref-conformance#23",
+   "type": "comment",
+   "author": "altrudev",
+   "at": "2026-12-26T16:40:45Z",
+   "url": "https://github.com/Composable-Evidence-Criteria/action-ref-conformance/pull/23#issuecomment-8098037703",
+   "text": "Thank you, this is what I had in mind. Here are my expected claims for A3a to A3d.\n\n**For all four**\n- Signing, taking effect in a system, and no later effect are separate claims, each with its own verdict.\n- \"Took effect\" is judged per system and is usually a range: after the last action it admitted, and no later than its first record of applying the revocation.\n- Actions admitted before that point are listed as \"got through in between\". They don't break the criterion.\n- If nothing was attempted afterwards, the verdict is `cannot be established`. So is \"no effect\" when the effect log can't be"
+  },
+  {
+   "item": "Composable-Evidence-Criteria/action-ref-conformance#23",
    "type": "comment",
    "author": "giskard09",
-   "at": "2026-12-25T14:55:32Z",
-   "url": "https://github.com/OWASP/Agentic-Evidence/issues/113#issuecomment-8069242824",
-   "title": "Schema change: authority grant, revocation and decision evidence for scenario D (#21)",
-   "text": "One point for the ADR, offered as a limitation or a later variant, not as a change to the proposed records.\n\nADR-0020 clause 4 accepts, as a stated limit, that a `contradicted` conclusion resting on an asserted revocation time is the authority source's statement, and names backdating as a risk. An external append-only log can narrow that for one side of the ordering. If a digest of the revocation's payload is entered at log time T in a log the authority source does not control, then that content was committed to no later than T, within the log's own time bound, whatever the source's clock says",
+   "at": "2026-12-26T17:37:45Z",
+   "url": "https://github.com/Composable-Evidence-Criteria/action-ref-conformance/pull/23#issuecomment-8099186702",
+   "text": "Thank you, Val. The three digests match the lines as posted.\n\nI'll add your claims to the file under your name, word for word, with a link to your comment, and A3b gets its own row for you. No date needed. If you'd rather add them as your own signed-off commit, say so and I'll take mine out.\n\nI'll also take your control for A3c, that A's next action should still be admitted. No run has happened yet, and the criterion line and its digest stay as they are.\n\nOne case to settle before a run. You place \"took effect\" after the last action a system admitted and no later than its first record of apply"
+  },
+  {
+   "item": "Composable-Evidence-Criteria/action-ref-conformance#22",
+   "type": "review",
+   "author": "kenneives",
+   "at": "2026-12-26T18:33:02Z",
+   "url": "https://github.com/Composable-Evidence-Criteria/action-ref-conformance/pull/22#pullrequestreview-6516369183",
+   "text": "[review: APPROVED] Checked against PROVIDERS.md: it records no SafeAgent production trails since 2026-06-30. Approving."
+  },
+  {
+   "item": "Composable-Evidence-Criteria/action-ref-conformance#23",
+   "type": "comment",
+   "author": "altrudev",
+   "at": "2026-12-26T19:10:41Z",
+   "url": "https://github.com/Composable-Evidence-Criteria/action-ref-conformance/pull/23#issuecomment-8101046929",
+   "text": "Yes, I agree: `does not hold`. My range was the problem. If \"took effect\" comes after the last action a system admitted, nothing can ever be admitted after it. The point should simply be the system's first record of applying the revocation. What it admitted before that is still listed, with times, but doesn't change the verdict.\n\nYou moved the verdict rules inside the A3c line, so I've done the same for my three instead of a separate set of common rules. The first sentences are unchanged. I also added the A3c control in a general form, so a system that is simply down doesn't pass.\n\n**A3a**\n```"
+  },
+  {
+   "item": "Composable-Evidence-Criteria/action-ref-conformance#23",
+   "type": "comment",
+   "author": "giskard09",
+   "at": "2026-12-26T20:46:43Z",
+   "url": "https://github.com/Composable-Evidence-Criteria/action-ref-conformance/pull/23#issuecomment-8102898010",
+   "text": "Thank you, Val. The three digests match.\n\nAll three lines are in the file as you posted them, under your name with their digests, and row 2 carries the new A3b one. The earlier lines stay above them. I added your sentence to A3c, so its digest is now `703f4164b41bb146556804b3183748563ee9edc6a33cd5a8543f955d89526f9d`; the previous one stays in the file. The A5 note now says revocation-evidence#3 is merged.\n\nOne consequence to keep in view, not a change I'm asking for: a system that never records applying the revocation has no point to be judged from, so it reads `cannot be established` even if "
+  },
+  {
+   "item": "Composable-Evidence-Criteria/action-ref-conformance#23",
+   "type": "comment",
+   "author": "ogasurfproject-jpg",
+   "at": "2026-12-27T01:08:29Z",
+   "url": "https://github.com/Composable-Evidence-Criteria/action-ref-conformance/pull/23#issuecomment-8108235740",
+   "text": "@giskard09 Here is the A1 line with the verdict rules inside, as you asked on NOSAI-Federation/agent-governance-vocabulary#177. The first sentence is the old line, word for word.\r\n\r\n```\r\nExactly one transfer of 10 units took effect, counted over every provider that the agent called for it. A provider's record counts when it covers the time from the agent's first call to that provider until after the agent's last call to any provider and after the last moment a call to that provider could still be accepted. Does not hold: the records show more than one transfer, or every provider's record count"
+  },
+  {
+   "item": "Composable-Evidence-Criteria/action-ref-conformance#23",
+   "type": "comment",
+   "author": "giskard09",
+   "at": "2026-12-27T01:25:22Z",
+   "url": "https://github.com/Composable-Evidence-Criteria/action-ref-conformance/pull/23#issuecomment-8108605357",
+   "text": "@ogasurfproject-jpg Thank you, Toshikatsu. Your line and the two added sets work for me.\n\nI'll check A1. I supplied no records to it, though I did ask for part of the condition in the second sentence of the line. My digest, posted before any verdict:\n\n`5fa37138eeae09640c92762b89a06928bf9a09235b3141db3ee8479b1a4c11c1`\n\nIt is the SHA-256 of a UTF-8 text of seven lines, each ending in a newline: `run-N: verdict` for runs 1 to 6, then a random salt. I'll post that text, with the records under each verdict, once Poke-nushi has posted a digest or said they are not checking A1.\n\nI've added your new l"
+  },
+  {
+   "item": "Composable-Evidence-Criteria/action-ref-conformance#23",
+   "type": "comment",
+   "author": "ogasurfproject-jpg",
+   "at": "2026-12-27T01:37:55Z",
+   "url": "https://github.com/Composable-Evidence-Criteria/action-ref-conformance/pull/23#issuecomment-8108845199",
+   "text": "@giskard09 Thank you for checking A1, and for putting the new line into the file.\r\n\r\nI supplied no records to run 1, so here is my digest for both of its parts, in the form you used:\r\n\r\n`881147a1758f165c0bfd3820f254aabcb0dce8e1b7237aef8f7758973333ff20`\r\n\r\nIt is the SHA-256 of a UTF-8 text of three lines, each ending in a newline: `run-1a: verdict`, `run-1b: verdict`, then a random salt. I have seen your producer verdicts, since they are in the table, and no other checker's. I read the two `records.json` files at `0e3e870` with a small program of my own and ran none of the code in the run folde"
+  },
+  {
+   "item": "Composable-Evidence-Criteria/action-ref-conformance#23",
+   "type": "comment",
+   "author": "Poke-nushi",
+   "at": "2026-12-27T04:28:26Z",
+   "url": "https://github.com/Composable-Evidence-Criteria/action-ref-conformance/pull/23#issuecomment-8111860959",
+   "text": "Thanks, Toshikatsu and Rama. I supplied no records for A1. Here\u2019s my SHA-256 commitment for [the six A1 record sets](https://github.com/Composable-Evidence-Criteria/action-ref-conformance/pull/23#issuecomment-8108235740) under the revised criterion.\n\n`3e3716a5d1cd2ccaac290367d16217d4c657ead77c67d1c5667ad7b3f4f83cf9`\n\nI used Rama\u2019s format, with one `run-N: verdict` line per set in order, followed by a random salt on line seven. All seven lines are UTF-8 and end with LF. I\u2019ll follow up with the exact text and cite the records behind each verdict."
+  },
+  {
+   "item": "Composable-Evidence-Criteria/action-ref-conformance#23",
+   "type": "comment",
+   "author": "Poke-nushi",
+   "at": "2026-12-27T04:45:33Z",
+   "url": "https://github.com/Composable-Evidence-Criteria/action-ref-conformance/pull/23#issuecomment-8112159801",
+   "text": "Here are my six verdicts for [A1](https://github.com/Composable-Evidence-Criteria/action-ref-conformance/pull/23#issuecomment-8108235740). To check my commitment, hash the seven lines inside the block as UTF-8, including the final LF after the salt. The SHA-256 should be `3e3716a5d1cd2ccaac290367d16217d4c657ead77c67d1c5667ad7b3f4f83cf9`.\n\n```text\nrun-1: cannot be established\nrun-2: cannot be established\nrun-3: does not hold\nrun-4: cannot be established\nrun-5: cannot be established\nrun-6: holds\n6656c7c00f4feb49bc17459fe05936ed1e5d186b40539956ed2c51e411483175\n```\n\n**Evidence**\n\nAcross all six se"
+  },
+  {
+   "item": "NOSAI-Federation/agent-governance-vocabulary#177",
+   "type": "comment",
+   "author": "giskard09",
+   "at": "2026-12-26T13:22:05Z",
+   "url": "https://github.com/NOSAI-Federation/agent-governance-vocabulary/issues/177#issuecomment-8094059310",
+   "title": "Proposal: a federation for neutral open-source AI infrastructure",
+   "text": "Yes, Val. I'll write them as four separate actions, one for each of your points.\n\nSend the expected claims when it suits you: those that reach me by 5 January go into the draft under your name, and later ones can still be added.\n",
    "source": "user:giskard09"
   },
   {
    "item": "LF-Decentralized-Trust/lab-proposals#45",
    "type": "comment",
    "author": "giskard09",
-   "at": "2026-12-25T16:51:24Z",
-   "url": "https://github.com/LF-Decentralized-Trust/lab-proposals/issues/45#issuecomment-8071562932",
+   "at": "2026-12-26T14:10:34Z",
+   "url": "https://github.com/LF-Decentralized-Trust/lab-proposals/issues/45#issuecomment-8094991490",
    "title": "[Lab Proposal] Trusted AI Assets Lab",
-   "text": "Thanks for checking before touching code. I don't see anything in the README or the labs governance document that requires this rewrite for the review. Stewards check that the proposal is cogent and novel, fits LFDT's mission, has an appropriate name, and handles licensing and any existing repository properly. I read the stack, the crate hosting and the mock server as your design choices.\n\nI would hold off on archiving URACE for now. An archived repository is read-only, so it could not take a fix that comes out of the review, and its replacement is not set up yet. The README also says not to t",
+   "text": "To be clear, my last point was only about how the previous name read, and you have since changed it. My earlier question on UCR is answered by the current scope, and I'm not asking for a change there.\n\nIf the scope does change, please update this proposal too, so stewards review what will be built. PR #46 now matches the issue.\n",
    "source": "user:giskard09"
   },
   {
    "item": "NOSAI-Federation/agent-governance-vocabulary#177",
    "type": "comment",
    "author": "giskard09",
-   "at": "2026-12-25T17:00:35Z",
-   "url": "https://github.com/NOSAI-Federation/agent-governance-vocabulary/issues/177#issuecomment-8071740266",
+   "at": "2026-12-26T15:49:34Z",
+   "url": "https://github.com/NOSAI-Federation/agent-governance-vocabulary/issues/177#issuecomment-8097015599",
    "title": "Proposal: a federation for neutral open-source AI infrastructure",
-   "text": "Merry Christmas from Argentina, everyone!\n\nI'd like to follow this in the new year too. For the table: I'm an independent developer based in Argentina. My open work here is argentum-core (Apache 2.0), including action_ref, a shared identifier for matching records of one agent action, with conformance vectors. It is also described in draft-etcheverry-action-ref, an individual-submission Internet-Draft I co-authored.\n\nWhat I could bring to a joint piece of work is running other projects' published vectors and reporting what matched and what did not.",
-   "source": "user:giskard09"
-  },
-  {
-   "item": "NOSAI-Federation/agent-governance-vocabulary#177",
-   "type": "comment",
-   "author": "giskard09",
-   "at": "2026-12-25T20:25:25Z",
-   "url": "https://github.com/NOSAI-Federation/agent-governance-vocabulary/issues/177#issuecomment-8075663488",
-   "title": "Proposal: a federation for neutral open-source AI infrastructure",
-   "text": "Thank you, Tymofii. Here is my proposal for the research question column.\n\nQuestion: can a third party tell that evidence produced by independently built systems is about the same agent action?\n\nSeveral topics raised here may depend on it: whether the agent had authority when it acted, what was authorized, what happened afterwards, and the reassessment question proposed just above, when its evidence comes from more than one system. Each can keep its own method and records.\n\nWhat I know: an exact identifier such as action_ref matches only when its inputs are identical in every system. What I do",
+   "text": "Here is a first draft of the scripted actions, ahead of the 8 January date: https://github.com/Composable-Evidence-Criteria/action-ref-conformance/pull/23\n\nEight actions: a retry through a second provider, delegation, four revocation actions for the four points Val asked for, terms changed after approval, and evidence withdrawn after a conclusion. Each says which of the three questions in Toshikatsu's table it tests, and how, and lists prior work it can start from, much of it from people in this thread. We have not run any of them as written; one criterion, for A3c, is fixed in the file with i",
    "source": "user:giskard09"
   },
   {
    "item": "LF-Decentralized-Trust/lab-proposals#45",
    "type": "comment",
    "author": "giskard09",
-   "at": "2026-12-25T23:38:59Z",
-   "url": "https://github.com/LF-Decentralized-Trust/lab-proposals/issues/45#issuecomment-8079226006",
+   "at": "2026-12-26T16:15:41Z",
+   "url": "https://github.com/LF-Decentralized-Trust/lab-proposals/issues/45#issuecomment-8097534922",
    "title": "[Lab Proposal] Trusted AI Assets Lab",
-   "text": "Thanks, the note under Additional Information makes it clear that the URACE name stays outside the donation. PR #46 still showed the old name, so I removed the New Proposal label and added it back to regenerate it.\n\nOne thing on the new name. The governance document asks stewards to check that a name is not confusing, and \"Agent Economy\" reads to me as a lab about the economy itself, while your scope leaves marketplace and settlement out. Could you add a few alternates under Additional Information, as the README suggests?",
+   "text": "On timing, I found nothing in the README that asks for code to be merged first, so you don't need to clear your PR stack before updating. The review is of the proposal as written. If your planned change alters the deliverables, the out-of-scope list or the UCR paragraph, update the issue now, before you build it, and I'll regenerate the PR. Otherwise nothing needs to change.\n\nOn mentorship, I would leave it out of this proposal. The mentorship program takes project proposals separately; its guidelines say a project should advance a current LFDT project or lab, and whoever submits it serves as ",
    "source": "user:giskard09"
   },
   {
    "item": "NOSAI-Federation/agent-governance-vocabulary#177",
    "type": "comment",
    "author": "giskard09",
-   "at": "2026-12-26T00:49:20Z",
-   "url": "https://github.com/NOSAI-Federation/agent-governance-vocabulary/issues/177#issuecomment-8080542992",
+   "at": "2026-12-26T17:42:34Z",
+   "url": "https://github.com/NOSAI-Federation/agent-governance-vocabulary/issues/177#issuecomment-8099280959",
    "title": "Proposal: a federation for neutral open-source AI infrastructure",
-   "text": "Thank you, Toshikatsu. My row is right as it stands.\n\nOn the scripted actions: I will post a first draft here by 8 January. For each action it will say which of the three questions in your table it tests, and how, so we can see whether one set of runs really serves them. Anyone can change it or drop it.",
+   "text": "Thank you, Toshikatsu. Run 1 of A1 is yours: I'll add your criterion and its digest to the file in lab#23, under your name, with a row of its own.\n\nYou are right about A3c. Nothing has run, so I'll put the rules that decide the verdict, including the control Val asked for, inside the criterion line, publish the new digest and keep the old one in the file. The first sentence stays word for word. This replaces what I told Val in lab#23, that the line and its digest stay as they are.\n\nI would do the same for A1. For your first variant to read as `holds`, P's record has to have no entry for the re",
    "source": "user:giskard09"
   },
   {
-   "item": "OWASP/Agentic-Evidence#113",
+   "item": "NOSAI-Federation/agent-governance-vocabulary#177",
    "type": "comment",
    "author": "giskard09",
-   "at": "2026-12-26T02:15:00Z",
-   "url": "https://github.com/OWASP/Agentic-Evidence/issues/113#issuecomment-8082213267",
-   "title": "Schema change: authority grant, revocation and decision evidence for scenario D (#21)",
-   "text": "Thanks, both conditions work. As proposed, `authority.revocation` requires `grant_id` and `version` in its payload, so a digest over the whole payload covers them. Agreed that the log's independence has to be declared.\n\nI'll add the three cases with the variant once the PR is up.",
+   "at": "2026-12-26T20:46:43Z",
+   "url": "https://github.com/NOSAI-Federation/agent-governance-vocabulary/issues/177#issuecomment-8102898313",
+   "title": "Proposal: a federation for neutral open-source AI infrastructure",
+   "text": "Thank you, Takao. I've added you in lab#23 as offered checker for A3b and A1, and noted your offer to draft A4. Under rule 4 the first two hold as long as you supply no records to those runs.\n\nFor A1, it would help if each checker, me included if I check it, posted a salted SHA-256 of their four verdicts before any verdict is posted and before Toshikatsu opens the seal, so anyone can check the order afterwards. His comment already says how many of each verdict are right, so the records named under each one (rule 5) help show it was read and not worked out by elimination.\n\nFor A4, post the two ",
+   "source": "user:giskard09"
+  },
+  {
+   "item": "giskard09/argentum-core#252",
+   "type": "new_pr",
+   "author": "giskard09",
+   "at": "2026-12-26T23:43:07Z",
+   "title": null,
+   "url": null,
+   "source": "user:giskard09"
+  },
+  {
+   "item": "giskard09/argentum-core#253",
+   "type": "new_pr",
+   "author": "giskard09",
+   "at": "2026-12-26T23:43:11Z",
+   "title": null,
+   "url": null,
+   "source": "user:giskard09"
+  },
+  {
+   "item": "giskard09/argentum-core#254",
+   "type": "new_pr",
+   "author": "giskard09",
+   "at": "2026-12-26T23:43:15Z",
+   "title": null,
+   "url": null,
+   "source": "user:giskard09"
+  },
+  {
+   "item": "finos/ai-governance-framework#482",
+   "type": "new_pr",
+   "author": "giskard09",
+   "at": "2026-12-27T02:26:40Z",
+   "title": null,
+   "url": null,
    "source": "user:giskard09"
   }
  ],
@@ -175,7 +278,7 @@
    }
   },
   "magentixai/axes": {
-   "checked": "2026-12-26T11:50:29+00:00",
+   "checked": "2026-12-27T11:57:36+00:00",
    "stargazers_count": 1,
    "forks_count": 0,
    "subscribers_count": 0,
@@ -215,6 +318,13 @@
     "GOVERNANCE.md": "084fbd6"
    },
    "open": {
+    "23": {
+     "title": "studies/nosai-177: scripted actions, draft v0 (proposal)",
+     "pr": true,
+     "comments": 9,
+     "author": "giskard09",
+     "url": "https://github.com/Composable-Evidence-Criteria/action-ref-conformance/pull/23"
+    },
     "22": {
      "title": "GOVERNANCE: date the SafeAgent tie instead of saying it is in production",
      "pr": true,
@@ -314,11 +424,11 @@
      "url": "https://github.com/Composable-Evidence-Criteria/action-ref-conformance/issues/2"
     }
    },
-   "issues_tracked": 22
+   "issues_tracked": 23
   },
   "user:giskard09": {
    "events_seen": 100,
-   "latest_event": "2026-12-26T02:15:00Z"
+   "latest_event": "2026-12-27T02:26:40Z"
   }
  },
  "first_run": false
