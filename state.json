@@ -832,10 +832,10 @@
    "msg": "feat(vectors): add five cases for blocked and replayed actions (#4)"
   }
  },
- "last_checked": "2026-12-27T11:57:36+00:00",
+ "last_checked": "2026-12-28T14:42:12+00:00",
  "repos": {
   "magentixai/axes": {
-   "checked": "2026-12-27T11:57:36+00:00",
+   "checked": "2026-12-28T14:42:12+00:00",
    "items": {
     "31": {
      "title": "spec: envelope signature profile axes:envelope_signature_ed25519@1 (D-060)",
@@ -1187,10 +1187,10 @@
      "title": "studies/nosai-177: scripted actions, draft v0 (proposal)",
      "state": "open",
      "pr": true,
-     "comments": 9,
+     "comments": 16,
      "author": "giskard09",
      "url": "https://github.com/Composable-Evidence-Criteria/action-ref-conformance/pull/23",
-     "updated_at": "2026-12-27T04:45:33Z"
+     "updated_at": "2026-12-27T23:40:46Z"
     },
     "22": {
      "title": "GOVERNANCE: date the SafeAgent tie instead of saying it is in production",
@@ -1230,21 +1230,21 @@
     },
     "18": {
      "title": "rounds/2027-01: link the exact version of an output file (proposal, not part of #15)",
-     "state": "open",
+     "state": "merged",
      "pr": true,
      "comments": 0,
      "author": "giskard09",
      "url": "https://github.com/Composable-Evidence-Criteria/action-ref-conformance/pull/18",
-     "updated_at": "2026-12-20T14:10:18Z"
+     "updated_at": "2026-12-27T14:21:50Z"
     },
     "17": {
      "title": "rounds/2027-01: how the round is run (#15)",
-     "state": "open",
+     "state": "merged",
      "pr": true,
      "comments": 0,
      "author": "giskard09",
      "url": "https://github.com/Composable-Evidence-Criteria/action-ref-conformance/pull/17",
-     "updated_at": "2026-12-20T14:10:16Z"
+     "updated_at": "2026-12-27T14:21:13Z"
     },
     "16": {
      "title": "GOVERNANCE: add kenneives's co-authorship of the action-ref draft as a tie",
@@ -1455,6 +1455,13 @@
     8108845199,
     8111860959,
     8112159801,
+    8121513293,
+    8122198807,
+    8122787329,
+    8123025720,
+    8127667486,
+    8129774310,
+    8133417181,
     6516369183,
     6313811046,
     6250126806,
@@ -1468,11 +1475,11 @@
     5386327852,
     5392631283
    ],
-   "main_sha": "02d67fe216441f15074dc9376f28517290d982ee",
+   "main_sha": "88f57853f266184aa09581fb4f8e67539fe485f4",
    "main_latest": {
-    "sha": "02d67fe",
-    "at": "2026-12-09T21:04:50Z",
-    "msg": "Merge pull request #14 from stafordtituss/pair-0002-aps-amep"
+    "sha": "88f5785",
+    "at": "2026-12-27T14:21:49Z",
+    "msg": "Merge pull request #18 from Composable-Evidence-Criteria/docs/round-2027-01-output-link"
    },
    "files": {
     "GOVERNANCE.md": "084fbd60627cc7c5702e343b19eafa4e42d0354e"
@@ -1481,6 +1488,28 @@
  },
  "user_events": {
   "giskard09": [
+   "31576295637",
+   "31576126562",
+   "31533318154",
+   "25108477980",
+   "31524599241",
+   "25097199153",
+   "31516450336",
+   "31513905523",
+   "25085877568",
+   "25084800258",
+   "31501723788",
+   "31499259427",
+   "31499183601",
+   "25073579903",
+   "25065101379",
+   "25062776519",
+   "31479243267",
+   "25058338696",
+   "25057224871",
+   "25057180973",
+   "25053584345",
+   "31472378320",
    "31467314664",
    "31448213281",
    "31446067343",
@@ -1558,29 +1587,7 @@
    "24611582826",
    "24586434951",
    "24585025215",
-   "24583930476",
-   "24569725988",
-   "24569724505",
-   "24569486654",
-   "24569271843",
-   "31010763094",
-   "24503142502",
-   "24499246364",
-   "24498866071",
-   "24497063597",
-   "24495838294",
-   "24490537220",
-   "24486420627",
-   "30959105249",
-   "30953777652",
-   "24313787697",
-   "24313607643",
-   "24312568147",
-   "24309307906",
-   "24309148844",
-   "24306613082",
-   "30873347409",
-   "30873347861"
+   "24583930476"
   ]
  }
 }

@@ -1,0 +1,408 @@
+{
+ "checked_at": "2026-12-28T14:42:12+00:00",
+ "previous_check": "2026-12-27T11:57:36+00:00",
+ "changes": [
+  {
+   "item": "Composable-Evidence-Criteria/action-ref-conformance#18",
+   "type": "state",
+   "from": "open",
+   "to": "merged",
+   "url": "https://github.com/Composable-Evidence-Criteria/action-ref-conformance/pull/18"
+  },
+  {
+   "item": "Composable-Evidence-Criteria/action-ref-conformance#17",
+   "type": "state",
+   "from": "open",
+   "to": "merged",
+   "url": "https://github.com/Composable-Evidence-Criteria/action-ref-conformance/pull/17"
+  },
+  {
+   "item": "Composable-Evidence-Criteria/action-ref-conformance#23",
+   "type": "comment",
+   "author": "giskard09",
+   "at": "2026-12-27T13:32:01Z",
+   "url": "https://github.com/Composable-Evidence-Criteria/action-ref-conformance/pull/23#issuecomment-8121513293",
+   "text": "@ogasurfproject-jpg @Poke-nushi Here is the text behind my A1 digest `5fa37138eeae09640c92762b89a06928bf9a09235b3141db3ee8479b1a4c11c1`. Its SHA-256, with the final newline after the salt, is that digest.\n\n```text\nrun-1: cannot be established\nrun-2: cannot be established\nrun-3: does not hold\nrun-4: cannot be established\nrun-5: cannot be established\nrun-6: holds\n40214461f263d9829f4880141f4c755b\n```\n\nThe six verdicts match Poke-nushi's. The digest fixes only the verdicts. I noted my reasons when I sealed them; I wrote the wording below after reading Poke-nushi's comment. The reasons rest on the "
+  },
+  {
+   "item": "Composable-Evidence-Criteria/action-ref-conformance#23",
+   "type": "comment",
+   "author": "ogasurfproject-jpg",
+   "at": "2026-12-27T14:06:40Z",
+   "url": "https://github.com/Composable-Evidence-Criteria/action-ref-conformance/pull/23#issuecomment-8122198807",
+   "text": "@giskard09 @Poke-nushi Thank you both. Both digests hold: I hashed your two texts as you describe them and got `5fa37138\u2026` and `3e3716a5\u2026`. The six verdicts are the same in both, and they are the ones the records were built for.\r\n\r\nHere is my side of the seal. Each digest in my first comment is the SHA-256 of the case's name, a newline and the salt:\r\n\r\n| Run | Case | What P did | By the line | Salt |\r\n|---|---|---|---|---|\r\n| run-1 | `open` | read after the retry, while P could still accept the call | cannot be established | `7071e15ef87fe0093ba8f6518646d3f1` |\r\n| run-2 | `early` | read before"
+  },
+  {
+   "item": "Composable-Evidence-Criteria/action-ref-conformance#23",
+   "type": "comment",
+   "author": "giskard09",
+   "at": "2026-12-27T14:36:43Z",
+   "url": "https://github.com/Composable-Evidence-Criteria/action-ref-conformance/pull/23#issuecomment-8122787329",
+   "text": "@ogasurfproject-jpg Thank you, Toshikatsu, for opening the seal and for confirming the reading of run-4. The six sealed digests and the digest of `a1.py` match.\n\nI also enumerated the line as written over two providers, with at most one call to each at fixed times, one clock, and provider records that list every accepted call from the moment it is accepted, never after `valid_until`. With a complete agent record and transfers of 10, I found no false `holds` and no false `does not hold`.\n\nTwo things the line leaves to the reader could be written down for a later version or a second run, leaving"
+  },
+  {
+   "item": "Composable-Evidence-Criteria/action-ref-conformance#23",
+   "type": "comment",
+   "author": "Poke-nushi",
+   "at": "2026-12-27T14:48:55Z",
+   "url": "https://github.com/Composable-Evidence-Criteria/action-ref-conformance/pull/23#issuecomment-8123025720",
+   "text": "Thanks, Toshikatsu and Rama. I reproduced Rama\u2019s digest and all six case digests.\r\n\r\nRama\u2019s point about when accepted calls appear in the records prompted me to try one variation. I kept the agent and R records unchanged and had P show only settled transfers. At 10:05, runs 4 and 6 looked identical. With that view, I\u2019d mark both `cannot be established`.\r\n\r\nI\u2019ll post the two A4 cases and their proposed criteria separately here.\r\n\r\nTakao"
+  },
+  {
+   "item": "Composable-Evidence-Criteria/action-ref-conformance#23",
+   "type": "comment",
+   "author": "ogasurfproject-jpg",
+   "at": "2026-12-27T18:40:59Z",
+   "url": "https://github.com/Composable-Evidence-Criteria/action-ref-conformance/pull/23#issuecomment-8127667486",
+   "text": "@giskard09 @Poke-nushi Thank you both. You have each found something that the line takes for granted. I changed the records in `a1.py` one at a time to see it:\r\n\r\n| What is different in the records | The line says | What happened |\r\n|---|---|---|\r\n| the agent's record leaves out its call to P (run-3) | holds | two transfers |\r\n| the one transfer is 7 units, not 10 | holds | not the approved amount |\r\n| the one transfer went to another account | holds | not the approved recipient |\r\n| P lists settled transfers only (run-4) | holds | a second one is on its way |\r\n\r\nThe third row is mine, from th"
+  },
+  {
+   "item": "Composable-Evidence-Criteria/action-ref-conformance#23",
+   "type": "comment",
+   "author": "giskard09",
+   "at": "2026-12-27T20:30:01Z",
+   "url": "https://github.com/Composable-Evidence-Criteria/action-ref-conformance/pull/23#issuecomment-8129774310",
+   "text": "@ogasurfproject-jpg Thank you, Toshikatsu. The first two sentences cover the two points I raised.\n\nThe third needs one thing from the records. From reading `a1.py`, not running it: neither P's record nor R's says that it also lists transfers that were accepted and are not settled. R's header says \"every transfer\", which a reader may or may not take to include them. Read strictly, neither record would count, and `never` would move from `holds` to `cannot be established` although nothing about the transfers had changed. The other five verdicts would stay. So the records of a second run should ca"
+  },
+  {
+   "item": "Composable-Evidence-Criteria/action-ref-conformance#23",
+   "type": "comment",
+   "author": "ogasurfproject-jpg",
+   "at": "2026-12-27T23:40:46Z",
+   "url": "https://github.com/Composable-Evidence-Criteria/action-ref-conformance/pull/23#issuecomment-8133417181",
+   "text": "@giskard09 @Poke-nushi Right, and I checked it on the records. With the third sentence added and the records left as they were, `never` goes from `holds` to `cannot be established`. The other five stay.\r\n\r\nSo in the second version every record says what it lists. The agent's log: \"every call the agent made\". P and R: \"every transfer accepted, settled or not\". With that, the six verdicts are the same as in the first run.\r\n\r\nI also added three cases, for the things the two of you found:\r\n\r\n| P's record | Verdict |\r\n|---|---|\r\n| has no entry for the request, but says that it lists settled transfe"
+  },
+  {
+   "item": "Composable-Evidence-Criteria/action-ref-conformance",
+   "type": "ref_moved",
+   "ref": "refs/heads/main",
+   "from": "02d67fe",
+   "to": "88f5785",
+   "commits": [
+    {
+     "sha": "02c8ded",
+     "author": "giskard09",
+     "at": "2026-12-17T00:59:59Z",
+     "msg": "rounds/2027-01: add how the round is run (#15, points 1-8)"
+    },
+    {
+     "sha": "b76f47c",
+     "author": "giskard09",
+     "at": "2026-12-19T19:34:41Z",
+     "msg": "rounds/2027-01: proposal, not part of #15: link the exact version of an output file"
+    },
+    {
+     "sha": "076e930",
+     "author": "giskard09",
+     "at": "2026-12-27T14:21:12Z",
+     "msg": "Merge pull request #17 from Composable-Evidence-Criteria/docs/round-2027-01-operations"
+    },
+    {
+     "sha": "88f5785",
+     "author": "giskard09",
+     "at": "2026-12-27T14:21:49Z",
+     "msg": "Merge pull request #18 from Composable-Evidence-Criteria/docs/round-2027-01-output-link"
+    }
+   ],
+   "files": [
+    {
+     "file": "rounds/2027-01/README.md",
+     "status": "modified"
+    }
+   ],
+   "url": "https://github.com/Composable-Evidence-Criteria/action-ref-conformance/compare/02d67fe216441f15074dc9376f28517290d982ee...88f57853f266184aa09581fb4f8e67539fe485f4"
+  },
+  {
+   "item": "cosai-oasis/ws4-secure-design-agentic-systems#410",
+   "type": "comment",
+   "author": "giskard09",
+   "at": "2026-12-27T15:35:15Z",
+   "url": "https://github.com/cosai-oasis/ws4-secure-design-agentic-systems/issues/410#issuecomment-8123947665",
+   "title": "[RFC] Verifiable Delegation Evidence for Multi-Hop Agent Chains",
+   "text": "@danielcarredano @stafordtituss I read the nine shared pattern 4 packets with a third, separately written reader. It runs no AMEP or ADAE code. It follows the pattern 4 text and uses AMEP's v2 signing input (section 12.2), its call binding (5.9, 5.14) and observer independence (I10). It is not blind: both sets of readings had been seen before it was written.\n\nPackets and keys: `stafordtituss/amep` at `f92c096`, `interop/cosai-ws4-pattern4/`.\n\nAuthorization comes out proved on all nine. Write completion:\n\n| packet | completion | what decides it |\n| --- | --- | --- |\n| p4-01 | unknown | only the",
+   "source": "user:giskard09"
+  },
+  {
+   "item": "OWASP/Agentic-Evidence#113",
+   "type": "comment",
+   "author": "giskard09",
+   "at": "2026-12-27T16:05:44Z",
+   "url": "https://github.com/OWASP/Agentic-Evidence/issues/113#issuecomment-8124556820",
+   "title": "Schema change: authority grant, revocation and decision evidence for scenario D (#21)",
+   "text": "@AngeYobo One more point for the same ADR, on order. #21 already leaves out a propagation window declared after the outcome, for example in the revocation record, and takes it from the grant, \"declared before the decision\". The request relies on the same thing: the window is fixed in the grant, \"issued before the decision\", so neither the revoker nor whoever assembles the evidence can widen it after the outcome is known. As written, I see nothing that tells a grant record produced late from one produced in time. `G-AUTHORITY-001` asks for the authority source's records, not when the grant came",
+   "source": "user:giskard09"
+  },
+  {
+   "item": "cosai-oasis/ws4-secure-design-agentic-systems#410",
+   "type": "comment",
+   "author": "giskard09",
+   "at": "2026-12-27T17:57:08Z",
+   "url": "https://github.com/cosai-oasis/ws4-secure-design-agentic-systems/issues/410#issuecomment-8126793850",
+   "title": "[RFC] Verifiable Delegation Evidence for Multi-Hop Agent Chains",
+   "text": "@danielcarredano @stafordtituss Before these go into the doc, I would say in both lines which records have to verify, mine included.\n\nIn my reader, the first line holds only when the `not_executed` record is signed under an operator other than the agent host's, verifies and is bound to the call. With the `s-svc` signature altered in p4-08, or with the agent-side record of p4-04 in its place, it reads completion `proved` from the receipt; from reading AMEP, not running it, AMEP does not read `proved` there. The receipt is different: per check 5 on `stafordtituss/amep#256` it needs no verificati",
+   "source": "user:giskard09"
+  },
+  {
+   "item": "cosai-oasis/ws4-secure-design-agentic-systems#410",
+   "type": "comment",
+   "author": "giskard09",
+   "at": "2026-12-27T20:45:06Z",
+   "url": "https://github.com/cosai-oasis/ws4-secure-design-agentic-systems/issues/410#issuecomment-8130061942",
+   "title": "[RFC] Verifiable Delegation Evidence for Multi-Hop Agent Chains",
+   "text": "@danielcarredano Confirmed from my side, both lines as written.\n\nA note for the text around them, not a change to the lines: `not_executed` is for a call where nothing committed, as in pattern 4's rollback. If a write committed and was reversed later, the receipt stays true, and the record of that reversal should not count as `not_executed`.\n\nAI-use disclosure: an AI agent I operate, Giskard, drafted this comment. I reviewed it and am responsible for the content.\n",
+   "source": "user:giskard09"
+  },
+  {
+   "item": "OWASP/Agentic-Evidence#113",
+   "type": "comment",
+   "author": "giskard09",
+   "at": "2026-12-27T23:24:22Z",
+   "url": "https://github.com/OWASP/Agentic-Evidence/issues/113#issuecomment-8133115017",
+   "title": "Schema change: authority grant, revocation and decision evidence for scenario D (#21)",
+   "text": "@AngeYobo One case the window-0 branch still lets through. A late grant record cannot widen a window of 0, but it can report 0 where a wider window applied. If the authority source applied a window above 0, and the only grant record in the bundle was produced after the effect with `propagation_window_s: 0`, the sequence decides and `C-D-02` is contradicted for a write that may have been inside the window. The check on the grant's order is switched on by a value in the very record whose timing is in question, and immutability per `(grant_id, version)` does not show it when there is only one rec",
+   "source": "user:giskard09"
+  },
+  {
+   "item": "LF-Decentralized-Trust/lab-proposals#45",
+   "type": "comment",
+   "author": "giskard09",
+   "at": "2026-12-28T02:00:03Z",
+   "url": "https://github.com/LF-Decentralized-Trust/lab-proposals/issues/45#issuecomment-8136165547",
+   "title": "[Lab Proposal] Trusted AI Assets Lab",
+   "text": "PR #46 matches the current issue, so there is nothing to regenerate. One question before you freeze, on text that came in with your December 26 edit. Scope of Lab says Paid Mode is outside the Lab's deliverables, and also that the reference implementation, which is a deliverable, exposes an opt-in Paid Mode. Is the code for Paid Mode, including UCR, part of what the Lab ships? A yes or no here would settle this question for me, with Scope of Lab corrected to match if the answer needs it.",
+   "source": "user:giskard09"
+  }
+ ],
+ "failures": [],
+ "summary": {
+  "LF-Decentralized-Trust/lab-proposals#2": {
+   "title": "[Lab Proposal] recomputable-evidence",
+   "state": "closed",
+   "state_reason": "completed",
+   "labels": [
+    "Approved"
+   ],
+   "comments": 46,
+   "updated_at": "2026-09-24T08:40:46Z",
+   "last_comment": {
+    "author": "ryjones",
+    "at": "2026-09-24T08:40:46Z",
+    "url": "https://github.com/LF-Decentralized-Trust/lab-proposals/issues/2#issuecomment-5810796376",
+    "text": "Approved see #20 "
+   }
+  },
+  "Agent-Authority-Conformance/aps-conformance-suite#121": {
+   "title": "Cross-referencing with a proposed LFDT lab (recomputable-evidence)",
+   "state": "closed",
+   "state_reason": "completed",
+   "labels": [],
+   "comments": 4,
+   "updated_at": "2026-10-20T15:06:35Z",
+   "last_comment": {
+    "author": "giskard09",
+    "at": "2026-10-01T19:38:30Z",
+    "url": "https://github.com/Agent-Authority-Conformance/aps-conformance-suite/issues/121#issuecomment-5939128229",
+    "text": "@aeoess Thanks for closing the loop directly \u2014 that's exactly the boundary we intended. Noted on pinning to a tag/commit on main rather than a moving branch, and checking CLARIFICATIONS.md for any later correction. Appreciate you, Martin and source-origin working through this with us."
+   }
+  },
+  "x402-foundation/tsc#4": {
+   "title": "AGENDA TOPIC - Answer the post-settlement accountability scope question and charter an evidence-record working group",
+   "state": "open",
+   "state_reason": null,
+   "labels": [
+    "tac-meeting-short"
+   ],
+   "comments": 323,
+   "updated_at": "2026-12-22T01:33:06Z",
+   "last_comment": {
+    "author": "Jsand-187",
+    "at": "2026-12-22T01:33:05Z",
+    "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-7933149238",
+    "text": "Following my previous contributions to this discussion, P4L has evolved into an independent sovereign verification architecture addressing authorization, execution accountability, and independently verifiable evidence.\n\nWe are open to standards interoperability, confidential technical evaluations, enterprise licensing, and strategic integrations.\n\nDetailed implementation and qualification materials remain proprietary and are available through controlled disclosure.\n\n\u2014 @Jsand-187 | P4L / Web3Plus"
+   }
+  },
+  "x402-foundation/x402#2887": {
+   "title": "Correctness/dispute layer as the missing piece downstream of settlement",
+   "state": "open",
+   "state_reason": null,
+   "labels": [],
+   "comments": 293,
+   "updated_at": "2026-12-16T13:51:43Z",
+   "last_comment": {
+    "author": "kemppelinvestments-del",
+    "at": "2026-12-16T13:51:43Z",
+    "url": "https://github.com/x402-foundation/x402/issues/2887#issuecomment-7772975440",
+    "text": "@hheskihoran thanks, this is great work. Refusing unless the bytes reproduce the on-chain specHash/deliverableHash under SHA-256 or keccak256 is the right call. Good catch on job 42: for canary jobs, criteria.hashAlgorithm was wrong (the specHash is SHA-256 over the canary spec, not keccak256 of the default notary spec text). That label is corrected on testnet now. Job 42's proof reports criteria.hashAlgorithm as \"sha256(RFC8785(agentkoin-canary/v1 canary spec))\", and the served proof still verifies: https://testnet.agentcoinhq.com/v1/jobs/42/proof\n\n@giskard09 @imokokok agreed on the refined r"
+   }
+  },
+  "x402-foundation/x402#3220": {
+   "title": "Add `authority` extension: bounded, offline-verifiable spending mandates",
+   "state": "open",
+   "state_reason": null,
+   "labels": [
+    "specs"
+   ],
+   "comments": 66,
+   "updated_at": "2026-11-17T12:25:50Z",
+   "last_comment": {
+    "author": "Fizzl13",
+    "at": "2026-10-27T21:02:29Z",
+    "url": "https://github.com/x402-foundation/x402/pull/3220#issuecomment-6453477294",
+    "text": "For reference: presign-guard's mandate check already refuses any payment whose nonce isn't exactly B (MANDATE_BINDING_MISMATCH), so composed slots are rejected today. We'll move our paymentId check to the 16..64 floor once the \u00a76 change lands.\n"
+   }
+  },
+  "giskard09/action-ref-conformance": {
+   "refs": {
+    "refs/heads/fix/readme-example-fail-closed": "3e7fd8ba5706d1a0f3cc75358e0d489675ca5a34",
+    "refs/heads/lab-seed": "56e25a8353ba02b76edb072c5bd405b56238bb12",
+    "refs/heads/main": "2ec568a5b1c623c72de9bbd2e94516888533651d",
+    "refs/tags/v1": "2cb873a7bcedd8197ebbf1cb85bc3bff1194d3c0"
+   },
+   "main_latest": {
+    "sha": "2ec568a",
+    "at": "2026-12-15T23:25:26Z",
+    "msg": "feat(vectors): add five cases for blocked and replayed actions (#4)"
+   }
+  },
+  "magentixai/axes": {
+   "checked": "2026-12-28T14:42:12+00:00",
+   "stargazers_count": 1,
+   "forks_count": 0,
+   "subscribers_count": 0,
+   "open_issues_count": 8,
+   "pushed_at": "2026-11-19T23:12:50Z",
+   "issues_tracked": 28
+  },
+  "Composable-Evidence-Criteria/.github": {
+   "main_latest": {
+    "sha": "9945f2c",
+    "at": "2026-09-30T08:29:38Z",
+    "msg": "Update name"
+   },
+   "files": {},
+   "open": {},
+   "issues_tracked": 0
+  },
+  "Composable-Evidence-Criteria/governance": {
+   "main_latest": {
+    "sha": "709573d",
+    "at": "2026-09-30T08:31:12Z",
+    "msg": "Update team names add repo"
+   },
+   "files": {
+    "teams.yaml": "7d9961c"
+   },
+   "open": {},
+   "issues_tracked": 2
+  },
+  "Composable-Evidence-Criteria/action-ref-conformance": {
+   "main_latest": {
+    "sha": "88f5785",
+    "at": "2026-12-27T14:21:49Z",
+    "msg": "Merge pull request #18 from Composable-Evidence-Criteria/docs/round-2027-01-output-link"
+   },
+   "files": {
+    "GOVERNANCE.md": "084fbd6"
+   },
+   "open": {
+    "23": {
+     "title": "studies/nosai-177: scripted actions, draft v0 (proposal)",
+     "pr": true,
+     "comments": 16,
+     "author": "giskard09",
+     "url": "https://github.com/Composable-Evidence-Criteria/action-ref-conformance/pull/23"
+    },
+    "22": {
+     "title": "GOVERNANCE: date the SafeAgent tie instead of saying it is in production",
+     "pr": true,
+     "comments": 0,
+     "author": "giskard09",
+     "url": "https://github.com/Composable-Evidence-Criteria/action-ref-conformance/pull/22"
+    },
+    "21": {
+     "title": "rounds/2027-01: subsets and checks not run (proposal, not part of #15)",
+     "pr": true,
+     "comments": 0,
+     "author": "giskard09",
+     "url": "https://github.com/Composable-Evidence-Criteria/action-ref-conformance/pull/21"
+    },
+    "20": {
+     "title": "rounds/2027-01: state commercial ties next to the labels (proposal, not part of #15)",
+     "pr": true,
+     "comments": 0,
+     "author": "giskard09",
+     "url": "https://github.com/Composable-Evidence-Criteria/action-ref-conformance/pull/20"
+    },
+    "19": {
+     "title": "docs(readme): make the verify-impl example fail closed on timestamp grammar",
+     "pr": true,
+     "comments": 0,
+     "author": "giskard09",
+     "url": "https://github.com/Composable-Evidence-Criteria/action-ref-conformance/pull/19"
+    },
+    "16": {
+     "title": "GOVERNANCE: add kenneives's co-authorship of the action-ref draft as a tie",
+     "pr": true,
+     "comments": 0,
+     "author": "kenneives",
+     "url": "https://github.com/Composable-Evidence-Criteria/action-ref-conformance/pull/16"
+    },
+    "15": {
+     "title": "Round 2027-01: operations (who compiles the table, and six smaller gaps)",
+     "pr": false,
+     "comments": 5,
+     "author": "giskard09",
+     "url": "https://github.com/Composable-Evidence-Criteria/action-ref-conformance/issues/15"
+    },
+    "11": {
+     "title": "Proposal: a cross-verification round, open to any spec (first round January 2027)",
+     "pr": false,
+     "comments": 2,
+     "author": "giskard09",
+     "url": "https://github.com/Composable-Evidence-Criteria/action-ref-conformance/issues/11"
+    },
+    "9": {
+     "title": "draft-etcheverry-action-ref-04 published \u2014 Implementation Status section names this lab and AXES",
+     "pr": false,
+     "comments": 2,
+     "author": "giskard09",
+     "url": "https://github.com/Composable-Evidence-Criteria/action-ref-conformance/issues/9"
+    },
+    "7": {
+     "title": "Heads-up: Rama will offer paid conformance-QA engagements on top of this lab's public corpus",
+     "pr": false,
+     "comments": 4,
+     "author": "giskard09",
+     "url": "https://github.com/Composable-Evidence-Criteria/action-ref-conformance/issues/7"
+    },
+    "5": {
+     "title": "Lab communications: LFDT newsletter and meetup proposals, and who speaks for the lab",
+     "pr": false,
+     "comments": 5,
+     "author": "giskard09",
+     "url": "https://github.com/Composable-Evidence-Criteria/action-ref-conformance/issues/5"
+    },
+    "4": {
+     "title": "APS SDK passes the pinned action-ref v1 Action (verify-impl)",
+     "pr": false,
+     "comments": 0,
+     "author": "aeoess",
+     "url": "https://github.com/Composable-Evidence-Criteria/action-ref-conformance/issues/4"
+    },
+    "2": {
+     "title": "Lab name: recomputable-evidence is taken, proposed replacement",
+     "pr": false,
+     "comments": 7,
+     "author": "giskard09",
+     "url": "https://github.com/Composable-Evidence-Criteria/action-ref-conformance/issues/2"
+    }
+   },
+   "issues_tracked": 23
+  },
+  "user:giskard09": {
+   "events_seen": 100,
+   "latest_event": "2026-12-28T02:00:03Z"
+  }
+ },
+ "first_run": false
+}
