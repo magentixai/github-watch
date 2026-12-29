@@ -430,7 +430,7 @@
    "state": "open",
    "state_reason": null,
    "labels": [],
-   "comments": 293,
+   "comments": 295,
    "comment_ids": [
     5011570068,
     5015656529,
@@ -724,14 +724,16 @@
     7728090711,
     7736876631,
     7742898139,
-    7772975440
+    7772975440,
+    8174313198,
+    8184678428
    ],
-   "updated_at": "2026-12-16T13:51:43Z",
+   "updated_at": "2026-12-29T11:57:21Z",
    "last_comment": {
-    "author": "kemppelinvestments-del",
-    "at": "2026-12-16T13:51:43Z",
-    "url": "https://github.com/x402-foundation/x402/issues/2887#issuecomment-7772975440",
-    "text": "@hheskihoran thanks, this is great work. Refusing unless the bytes reproduce the on-chain specHash/deliverableHash under SHA-256 or keccak256 is the right call. Good catch on job 42: for canary jobs, criteria.hashAlgorithm was wrong (the specHash is SHA-256 over the canary spec, not keccak256 of the default notary spec text). That label is corrected on testnet now. Job 42's proof reports criteria.hashAlgorithm as \"sha256(RFC8785(agentkoin-canary/v1 canary spec))\", and the served proof still verifies: https://testnet.agentcoinhq.com/v1/jobs/42/proof\n\n@giskard09 @imokokok agreed on the refined r"
+    "author": "ruiruii",
+    "at": "2026-12-29T11:57:21Z",
+    "url": "https://github.com/x402-foundation/x402/issues/2887#issuecomment-8184678428",
+    "text": "@westonale Your physical-commerce example is especially helpful because fulfillment and settlement can occur on very different timelines. I understand Facet already has signed records and a refund/recourse flow.\n\nI'm exploring the evidence and reconciliation boundary in [SYCEE](https://github.com/ruiruii/sycee). For a real merchant order that requires review, are Facet's existing records sufficient for the merchant to reconstruct the transaction, or do you still have to join evidence from external order, fulfillment or payment systems manually? If you have seen such cases, what tends to be the"
    }
   },
   "x402-foundation/x402#3220": {
@@ -832,10 +834,10 @@
    "msg": "feat(vectors): add five cases for blocked and replayed actions (#4)"
   }
  },
- "last_checked": "2026-12-28T14:42:12+00:00",
+ "last_checked": "2026-12-29T13:49:49+00:00",
  "repos": {
   "magentixai/axes": {
-   "checked": "2026-12-28T14:42:12+00:00",
+   "checked": "2026-12-29T13:49:49+00:00",
    "items": {
     "31": {
      "title": "spec: envelope signature profile axes:envelope_signature_ed25519@1 (D-060)",
@@ -1187,10 +1189,10 @@
      "title": "studies/nosai-177: scripted actions, draft v0 (proposal)",
      "state": "open",
      "pr": true,
-     "comments": 16,
+     "comments": 23,
      "author": "giskard09",
      "url": "https://github.com/Composable-Evidence-Criteria/action-ref-conformance/pull/23",
-     "updated_at": "2026-12-27T23:40:46Z"
+     "updated_at": "2026-12-29T06:33:14Z"
     },
     "22": {
      "title": "GOVERNANCE: date the SafeAgent tie instead of saying it is in production",
@@ -1214,10 +1216,10 @@
      "title": "rounds/2027-01: state commercial ties next to the labels (proposal, not part of #15)",
      "state": "open",
      "pr": true,
-     "comments": 0,
+     "comments": 1,
      "author": "giskard09",
      "url": "https://github.com/Composable-Evidence-Criteria/action-ref-conformance/pull/20",
-     "updated_at": "2026-12-20T21:53:08Z"
+     "updated_at": "2026-12-29T06:01:34Z"
     },
     "19": {
      "title": "docs(readme): make the verify-impl example fail closed on timestamp grammar",
@@ -1325,7 +1327,7 @@
      "comments": 2,
      "author": "giskard09",
      "url": "https://github.com/Composable-Evidence-Criteria/action-ref-conformance/pull/8",
-     "updated_at": "2026-12-03T22:30:16Z"
+     "updated_at": "2026-12-28T16:18:31Z"
     },
     "7": {
      "title": "Heads-up: Rama will offer paid conformance-QA engagements on top of this lab's public corpus",
@@ -1462,6 +1464,14 @@
     8127667486,
     8129774310,
     8133417181,
+    8155727016,
+    8157888179,
+    8162482498,
+    8166783456,
+    8169530775,
+    8170794562,
+    8176126547,
+    8176845283,
     6516369183,
     6313811046,
     6250126806,
@@ -1488,6 +1498,17 @@
  },
  "user_events": {
   "giskard09": [
+   "25240469385",
+   "25236732026",
+   "25213056367",
+   "25194589125",
+   "25189756407",
+   "25189748467",
+   "25188708586",
+   "25187915167",
+   "25186911551",
+   "25186011342",
+   "25185689826",
    "31576295637",
    "31576126562",
    "31533318154",
@@ -1576,18 +1597,7 @@
    "24631265270",
    "31080189907",
    "24623799148",
-   "24623792218",
-   "24623466094",
-   "24617352826",
-   "24616019913",
-   "24614462867",
-   "24613701627",
-   "24612858900",
-   "24612235564",
-   "24611582826",
-   "24586434951",
-   "24585025215",
-   "24583930476"
+   "24623792218"
   ]
  }
 }
