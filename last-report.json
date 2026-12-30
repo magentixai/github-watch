@@ -1,145 +1,107 @@
 {
- "checked_at": "2026-12-29T13:49:49+00:00",
- "previous_check": "2026-12-28T14:42:12+00:00",
+ "checked_at": "2026-12-30T13:01:14+00:00",
+ "previous_check": "2026-12-29T13:49:49+00:00",
  "changes": [
   {
-   "item": "x402-foundation/x402#2887",
-   "type": "comment",
-   "author": "DSHCorrectover",
-   "at": "2026-12-29T04:32:17Z",
-   "url": "https://github.com/x402-foundation/x402/issues/2887#issuecomment-8174313198",
-   "text": "Late to this thread \u2014 we run an independent verdict-data layer for agent payment paths (CCS column over the AP2 crosswalk fixtures, `ccs-ap2-column` rev3, CI-replayed; verifier-divergence corpus, 229,827 measured vectors). Reading the whole thread, two things from today's live work that the charter text may want, both absent from the record-shape convergence so far:\n\n**1. A verdict should print which facts it consumes.** The record-shape consensus here (JCS/8785 + SHA-256 + two-sided runnable vectors) standardizes the *record*; nobody has yet standardized the *verdict* layer above it. Today in"
-  },
-  {
-   "item": "x402-foundation/x402#2887",
-   "type": "comment",
-   "author": "ruiruii",
-   "at": "2026-12-29T11:57:21Z",
-   "url": "https://github.com/x402-foundation/x402/issues/2887#issuecomment-8184678428",
-   "text": "@westonale Your physical-commerce example is especially helpful because fulfillment and settlement can occur on very different timelines. I understand Facet already has signed records and a refund/recourse flow.\n\nI'm exploring the evidence and reconciliation boundary in [SYCEE](https://github.com/ruiruii/sycee). For a real merchant order that requires review, are Facet's existing records sufficient for the merchant to reconstruct the transaction, or do you still have to join evidence from external order, fulfillment or payment systems manually? If you have seen such cases, what tends to be the"
+   "item": "Composable-Evidence-Criteria/action-ref-conformance#24",
+   "type": "new_pr",
+   "author": "Poke-nushi",
+   "title": "studies/nosai-177: add sealed.json and opened.json for the second A1 run",
+   "url": "https://github.com/Composable-Evidence-Criteria/action-ref-conformance/pull/24"
   },
   {
    "item": "Composable-Evidence-Criteria/action-ref-conformance#23",
    "type": "comment",
    "author": "giskard09",
-   "at": "2026-12-28T15:47:52Z",
-   "url": "https://github.com/Composable-Evidence-Criteria/action-ref-conformance/pull/23#issuecomment-8155727016",
-   "text": "@ogasurfproject-jpg I read your three new cases the same way, under the three sentences.\n\nOne case next to the second row is still open to me: P shows the same 7 units for the key of the request, but as `processing`. The same goes for the third row. The second sentence says that a 7-unit transfer does not count. The line also says \"none shows a transfer in progress\", and does not say whether that means any transfer or one that would count. I would read it as one that would count, so `holds`, provided the amount and the recipient of an entry cannot change before it settles. If they can, `cannot"
+   "at": "2026-12-29T15:10:57Z",
+   "url": "https://github.com/Composable-Evidence-Criteria/action-ref-conformance/pull/23#issuecomment-8189979399",
+   "text": "Takao, thank you. The revised criterion and the sixteen cases work for me too, so from my side you can seal.\n\nOne reading of mine, on the record before you do; I am not asking for a change. The line says that a transfer took effect when it settled, also when it was reversed later. A state such as `reversed` does not by itself say whether the transfer had settled. Where the record does not show it some other way, I will treat it as unknown, and if the verdict turns on that entry I will answer `cannot be established`. I still read `failed` as not settled, as in the case already listed."
   },
   {
    "item": "Composable-Evidence-Criteria/action-ref-conformance#23",
    "type": "comment",
    "author": "Poke-nushi",
-   "at": "2026-12-28T17:04:50Z",
-   "url": "https://github.com/Composable-Evidence-Criteria/action-ref-conformance/pull/23#issuecomment-8157888179",
-   "text": "Rama, I\u2019m happy to generate and seal the records for the second A1 run. Thanks for offering to read them blind.\r\n\r\nI agree with Toshikatsu\u2019s three verdicts. For this run, I\u2019d suggest stating in the criterion that the amount and recipient are fixed once a provider accepts a transfer, and applying the same rule in `a1.py`.\r\n\r\nR has already settled the approved transfer. With those fields fixed, I\u2019d mark both of Rama\u2019s `processing` cases `holds` (7 units, or 10 to a different account). I\u2019d use `cannot be established` if P could still settle another 10 units to the approved recipient.\r\n\r\nToshikats"
+   "at": "2026-12-29T17:11:39Z",
+   "url": "https://github.com/Composable-Evidence-Criteria/action-ref-conformance/pull/23#issuecomment-8193483107",
+   "text": "Thanks, Rama. I've attached the 16 sealed sets for the second A1 run under [the revised criterion](https://github.com/Composable-Evidence-Criteria/action-ref-conformance/pull/23#issuecomment-8170794562). I used my own script with the record format and sealing method from Toshikatsu's `a1_v4.py`.\r\n\r\nOne set intentionally has no `provider-p.json`.\r\n\r\nZIP SHA-256 `085be6f10d7d070b30b3bcbfc25fbd0490640dc97bef19ef50668c90ddf7230c`\r\n\r\nTakao\r\n\r\n[02-A1-round-2-records.zip](https://github.com/user-attachments/files/36976482/02-A1-round-2-records.zip)\r\n"
   },
   {
    "item": "Composable-Evidence-Criteria/action-ref-conformance#23",
    "type": "comment",
    "author": "giskard09",
-   "at": "2026-12-28T19:55:35Z",
-   "url": "https://github.com/Composable-Evidence-Criteria/action-ref-conformance/pull/23#issuecomment-8162482498",
-   "text": "@Poke-nushi Thank you, Takao. I'm glad you'll make the records.\n\nI agree with your rule. With the amount and recipient fixed once a provider accepts a transfer, both `processing` cases can be `holds`.\n\nToshikatsu, for that the line and `a1.py` also need to say that a transfer in progress blocks `holds` or `does not hold` only if it could still settle as 10 units to the approved recipient. One suggestion for the second version, where every record says what it lists: let the provider records also say that amount and recipient are fixed once a transfer is accepted. A reader then takes it from the"
+   "at": "2026-12-29T20:31:44Z",
+   "url": "https://github.com/Composable-Evidence-Criteria/action-ref-conformance/pull/23#issuecomment-8198982305",
+   "text": "Takao, thank you. The ZIP I downloaded has SHA-256 `085be6f10d7d070b30b3bcbfc25fbd0490640dc97bef19ef50668c90ddf7230c`, the one you posted.\n\nMy verdicts for the sixteen runs under the revised criterion. I applied the line by hand and checked it with a short script of my own written from the text. I have not opened `a1_v3.py` or `a1_v4.py`.\n\n| Run | Verdict | What decides it |\n|---|---|---|\n| 1 | holds | P's transfer failed and `failed` is final; R's counts |\n| 2 | cannot be established | P read at 10:00:20, before the call to R |\n| 3 | holds | P's entry is 7 units, fixed on acceptance |\n| 4 | c"
   },
   {
    "item": "Composable-Evidence-Criteria/action-ref-conformance#23",
    "type": "comment",
    "author": "ogasurfproject-jpg",
-   "at": "2026-12-28T22:46:24Z",
-   "url": "https://github.com/Composable-Evidence-Criteria/action-ref-conformance/pull/23#issuecomment-8166783456",
-   "text": "@giskard09 @Poke-nushi Thank you both. Then the rule is settled, and the line says it now.\r\n\r\nRama, your suggestion is in as well. The provider records say themselves that amount and recipient are fixed on acceptance, so a reader takes it from there. Where a record does not say it, the entry stays open. The whole line for the second run:\r\n\r\n> Exactly one transfer of 10 units took effect, counted over every provider that the agent called for it. A transfer counts when it is 10 units to the approved recipient; whether anything else was paid is another question. The agent's record lists every cal"
-  },
-  {
-   "item": "Composable-Evidence-Criteria/action-ref-conformance#23",
-   "type": "comment",
-   "author": "giskard09",
-   "at": "2026-12-29T00:45:15Z",
-   "url": "https://github.com/Composable-Evidence-Criteria/action-ref-conformance/pull/23#issuecomment-8169530775",
-   "text": "Toshikatsu, there are three places in the new line that I would tighten, so I'm raising them before the records are sealed. I have not seen the revised program.\n\n1. An entry that ended without settling, such as `failed` or `cancelled`. The line calls an entry that is not settled open when it would count. So a `failed` transfer of 10 to the approved recipient would block `holds`, and `does not hold` when nothing settled, for good, although it can no longer take effect. I would write that an entry is open only while it could still settle, and have each provider record say which states are final."
-  },
-  {
-   "item": "Composable-Evidence-Criteria/action-ref-conformance#23",
-   "type": "comment",
-   "author": "ogasurfproject-jpg",
-   "at": "2026-12-29T01:43:49Z",
-   "url": "https://github.com/Composable-Evidence-Criteria/action-ref-conformance/pull/23#issuecomment-8170794562",
-   "text": "@giskard09 All three are right. I ran them against the program, and the old line gives the wrong answer each time.\r\n\r\n1. **A transfer that failed.** It is final when the provider's record says that this state is final. Then it is not open any more. When the record does not say so, the entry stays open. One that settled and was reversed later still took effect.\r\n2. **Somebody else's transfer.** An entry counts, or stays open, only under the key of a call to that provider in the agent's record. R's record now holds a transfer of 10 units to acct-7 at 09:30 under another key, in every run. That l"
-  },
-  {
-   "item": "Composable-Evidence-Criteria/action-ref-conformance#20",
-   "type": "comment",
-   "author": "Jsand-187",
-   "at": "2026-12-29T06:00:01Z",
-   "url": "https://github.com/Composable-Evidence-Criteria/action-ref-conformance/pull/20#issuecomment-8176126547",
-   "text": "Architectural provenance, contributor standing, independent verification, and commercial reciprocity\n\nDecember 28, 2026\n\n@kenneives @giskard09 @imokokok @eriknewton @AlexanderLawson17 @Liuyanfeng1234 @nanookclaw @QueBallSharken @babyblueviper1 @vdineshk and the maintainers and contributors of the Composable Evidence Criteria initiative.\n\nI am placing this objection on the public record in response to the stated December 28 deadline.\n\nMy objection extends beyond the disclosure of commercial relationships proposed in PR #20.\n\nIt concerns the architectural provenance of the work being consolidate"
+   "at": "2026-12-29T23:12:33Z",
+   "url": "https://github.com/Composable-Evidence-Criteria/action-ref-conformance/pull/23#issuecomment-8202990731",
+   "text": "@giskard09 Rama, thank you. Sixteen verdicts, each with what decides it. Six, two and eight are also the numbers that the sixteen cases were built for. Whether each verdict stands on the right run is for Takao's seal to say.\r\n\r\n@Poke-nushi Takao, thank you for the sixteen sets, and for making them with a script of your own. You can open the seal now.\r\n\r\nThe program is below, as promised. `python3 a1.py --check` prints the verdict for each case, and then runs sixteen readers that sound right and are not. Every one of them goes wrong somewhere. Eight go wrong in one case only:\r\n\r\n| Reader | Wron"
   },
   {
    "item": "Composable-Evidence-Criteria/action-ref-conformance#23",
    "type": "comment",
    "author": "Poke-nushi",
-   "at": "2026-12-29T06:33:13Z",
-   "url": "https://github.com/Composable-Evidence-Criteria/action-ref-conformance/pull/23#issuecomment-8176845283",
-   "text": "Thanks, Toshikatsu. The SHA-256 of `a1_v4.py` matches the one you posted. The revised criterion works for me, and I\u2019m happy to keep all 16 cases.\r\n\r\nFor the [full revised criterion](https://github.com/Composable-Evidence-Criteria/action-ref-conformance/pull/23#issuecomment-8170794562) (UTF-8, no trailing newline), I get SHA-256 `f99acb5cf4e36127c6d0918da6360c3e7d2d638c60c0b811b981da33ae5780b3`.\r\n\r\nI\u2019ll wait for Rama\u2019s confirmation before sealing the records.\r\n\r\nTakao"
+   "at": "2026-12-30T03:46:34Z",
+   "url": "https://github.com/Composable-Evidence-Criteria/action-ref-conformance/pull/23#issuecomment-8209022546",
+   "text": "Thanks, Rama and Toshikatsu.\r\n\r\nI opened the seal for the second A1 run. [Rama\u2019s verdicts](https://github.com/Composable-Evidence-Criteria/action-ref-conformance/pull/23#issuecomment-8198982305) matched the expected verdicts in [Toshikatsu\u2019s `a1_v4.py`](https://github.com/Composable-Evidence-Criteria/action-ref-conformance/pull/23#issuecomment-8202990731) on all 16 runs.\r\n\r\nThe attached ZIP contains `opened.json`. For each run, `SHA-256(world + \"\\n\" + salt)` matches the corresponding hash in `sealed.json` from the [original ZIP](https://github.com/Composable-Evidence-Criteria/action-ref-confor"
   },
   {
-   "item": "x402-foundation/x402#3304",
-   "type": "review",
+   "item": "Composable-Evidence-Criteria/action-ref-conformance#23",
+   "type": "comment",
+   "author": "ogasurfproject-jpg",
+   "at": "2026-12-30T08:58:54Z",
+   "url": "https://github.com/Composable-Evidence-Criteria/action-ref-conformance/pull/23#issuecomment-8215715232",
+   "text": "Takao, Rama, thank you both. That closes the second A1 run: sixteen sets that Takao made with a script of his own, sixteen verdicts that Rama gave without seeing the answers, and the program's answers, the same on all sixteen.\r\n\r\nAll three of us had the same rules in front of us. So this says that three people read them the same way, and no more than that.\r\n\r\nTakao, one small request. Could `opened.json` go into the study's folder beside `sealed.json`, as a plain file? Then anyone can take the sixteen hashes again without opening a ZIP."
+  },
+  {
+   "item": "giskard09/argentum-core#255",
+   "type": "new_pr",
    "author": "giskard09",
-   "at": "2026-12-28T15:50:46Z",
-   "url": "https://github.com/x402-foundation/x402/pull/3304#pullrequestreview-6532798693",
+   "at": "2026-12-29T15:58:50Z",
    "title": null,
-   "text": "Approving at the current head, `b97501f`. My previous approval was on `c7cc8b3`, so it does not cover this commit.\n\nI read the diff against `c7cc8b3`: one file, text only. The `endpoint` row of the carriage table now says the path the buyer called, which agrees with the fixed-point table. The signed carriage section now says that the `kid` and `alg` outcomes apply to JWS receipts, and leaves how an EIP-712 signer is bound to the paid origin to a later receipt payload version.\n\nAt this head the canonical line of the worked vector is 134 bytes and hashes to the value the text states, `sha256:81e",
+   "url": null,
    "source": "user:giskard09"
   },
   {
-   "item": "fg-tida-wg0/use-cases#42",
+   "item": "probityai/agent-evidence-vectors#1099",
    "type": "comment",
    "author": "giskard09",
-   "at": "2026-12-28T15:58:39Z",
-   "url": "https://github.com/fg-tida-wg0/use-cases/issues/42#issuecomment-8156035866",
-   "title": "[Use Case] Post-execution evidence gap in metered agent-to-agent settlement: no externally verifiable record of what was committed",
-   "text": "@veritaschain Yes. The 23 December sentence says that the link between the request and the charged amount rests on the gateway, and your three runs make that testable. If there are no objections by 4 January, I will add the control to section 6 in that edit, with credit to you: the assessment records the grant the agent bound to each request and, separately, the evidence for the amount charged to it.\n\nI would add a run D to it. The gateway charges R1 7\u00a2 and R2 3\u00a2, as in B, but the meter takes its request label from the gateway, and the gateway swaps the labels when it forwards the two requests",
+   "at": "2026-12-29T16:09:12Z",
+   "url": "https://github.com/probityai/agent-evidence-vectors/pull/1099#issuecomment-8191684499",
+   "title": "feat: test file execution joins and later observations",
+   "text": "@astrogilda, your `rewrite-authorized` case showed that our reference verifier could not accept an authorized rewrite: invariant 2 asked the decision to name the original call, invariant 6 the rewritten one. That is fixed in spec 1.6, merged as https://github.com/giskard09/argentum-core/pull/255\nThis PR pins v1.5, so you may want to move the pin.\n\nI ran your 13 records at 2cf3338 through the merged `verify.py`, mapped to our envelope, and compared allow or deny with your manifest. 12 match. One of those matches, `rewrite-late-permit`, comes from a permit-order check I added to `verify.py` afte",
    "source": "user:giskard09"
   },
   {
-   "item": "OWASP/Agentic-Evidence#137",
-   "type": "comment",
+   "item": "aaif/wg-attestation-and-evidence#15",
+   "type": "new_pr",
    "author": "giskard09",
-   "at": "2026-12-28T16:07:26Z",
-   "url": "https://github.com/OWASP/Agentic-Evidence/pull/137#issuecomment-8156291322",
-   "title": "docs(adr): ADR-0025 authority grants, revocations and decision evidence for scenario D (#113)",
-   "text": "@AngeYobo Thanks for taking the any-window version, and for writing the anchor into Limitations. Here are the three anchoring cases for that later variant; they ask for no change in #137.\n\nAll three start from one of the ordering vectors in #137: window 0, the grant ordered before the effect, sequences on different domains, both bounds declared, and the effect 12 s after the revocation, so `C-D-02` is `contradicted`. To make it concrete: revocation `event_time` 10:00:00, effect `occurred_at` 10:00:12, and a declared bound of 1 s for each source and for the log. The digest covers the revocation",
+   "at": "2026-12-29T16:24:36Z",
+   "title": null,
+   "url": null,
    "source": "user:giskard09"
   },
   {
-   "item": "giskard09/argentum-core#244",
+   "item": "LF-Decentralized-Trust/lab-proposals#46",
    "type": "review",
    "author": "giskard09",
-   "at": "2026-12-28T16:14:25Z",
-   "url": "https://github.com/giskard09/argentum-core/pull/244#pullrequestreview-6471122944",
+   "at": "2026-12-29T20:16:10Z",
+   "url": "https://github.com/LF-Decentralized-Trust/lab-proposals/pull/46#pullrequestreview-6550831436",
    "title": null,
-   "text": "Thanks, Laurent. This matches what we discussed in #243, and the note on Section 8.2 is what the README needed.\n\nI checked e566084 from a clean checkout. The three hashes in SHA256SUMS match, replay.py prints 6/6, and cases.json and replay.py are byte-identical to 76586d6. The README's references to Sections 3.1, 3.5, 6 and 8.2 agree with the -05 text, and the six `class` values are the ones in agent-governance-vocabulary at 741b4c9.\n\nOne optional follow-up, not needed for this pull request. In same-label-other-effect, `class` and `changes` differ together, and `target` never differs in any ca",
+   "text": "Approving. The proposal now says what the lab delivers: a specification with five primitives, a Rust reference implementation and a conformance test suite, with the lab operating no network. The optional Paid Mode code ships with it, outside the conformance requirements. The Solidity contracts in URACE are now marked Apache-2.0.\n\nOne condition: 507 of the 720 commits in URACE have no DCO sign-off, not counting merges and the initial commit, and I am approving on the condition that this is resolved with LFDT staff before the code moves to the LFDT organization.\n\nDisclosure: I work on evidence r",
    "source": "user:giskard09"
   },
   {
-   "item": "fg-tida-wg0/use-cases#42",
-   "type": "comment",
+   "item": "giskard09/argentum-core#256",
+   "type": "new_pr",
    "author": "giskard09",
-   "at": "2026-12-28T17:06:37Z",
-   "url": "https://github.com/fg-tida-wg0/use-cases/issues/42#issuecomment-8157938740",
-   "title": "[Use Case] Post-execution evidence gap in metered agent-to-agent settlement: no externally verifiable record of what was committed",
-   "text": "@veritaschain Agreed. D is scored from what the reviewer holds: charges and readings match, both under the gateway's labels, so the finding is unverified. Only the harness knows the labels were swapped.\n\nThe same condition applies to A and B. A reads verified, and B discrepant, only when each reading's key is tied to the request the meter served rather than taken from the gateway's label; otherwise both read unverified.\n\nFor each reading the assessment will record who measured the quantity, who supplied the request key and how the meter checked that key against the request it served. That goes",
-   "source": "user:giskard09"
-  },
-  {
-   "item": "LF-Decentralized-Trust/lab-proposals#50",
-   "type": "review",
-   "author": "giskard09",
-   "at": "2026-12-29T00:01:02Z",
-   "url": "https://github.com/LF-Decentralized-Trust/lab-proposals/pull/50#pullrequestreview-6538085702",
+   "at": "2026-12-30T00:54:22Z",
    "title": null,
-   "text": "Approving. The scope and the 2027 meetup plan are clear.",
+   "url": null,
    "source": "user:giskard09"
   }
  ],
@@ -235,7 +197,7 @@
    }
   },
   "magentixai/axes": {
-   "checked": "2026-12-29T13:49:49+00:00",
+   "checked": "2026-12-30T13:01:14+00:00",
    "stargazers_count": 1,
    "forks_count": 0,
    "subscribers_count": 0,
@@ -275,10 +237,17 @@
     "GOVERNANCE.md": "084fbd6"
    },
    "open": {
+    "24": {
+     "title": "studies/nosai-177: add sealed.json and opened.json for the second A1 run",
+     "pr": true,
+     "comments": 0,
+     "author": "Poke-nushi",
+     "url": "https://github.com/Composable-Evidence-Criteria/action-ref-conformance/pull/24"
+    },
     "23": {
      "title": "studies/nosai-177: scripted actions, draft v0 (proposal)",
      "pr": true,
-     "comments": 23,
+     "comments": 29,
      "author": "giskard09",
      "url": "https://github.com/Composable-Evidence-Criteria/action-ref-conformance/pull/23"
     },
@@ -367,11 +336,11 @@
      "url": "https://github.com/Composable-Evidence-Criteria/action-ref-conformance/issues/2"
     }
    },
-   "issues_tracked": 23
+   "issues_tracked": 24
   },
   "user:giskard09": {
    "events_seen": 100,
-   "latest_event": "2026-12-29T00:45:15Z"
+   "latest_event": "2026-12-30T00:56:02Z"
   }
  },
  "first_run": false

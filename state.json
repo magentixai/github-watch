@@ -834,10 +834,10 @@
    "msg": "feat(vectors): add five cases for blocked and replayed actions (#4)"
   }
  },
- "last_checked": "2026-12-29T13:49:49+00:00",
+ "last_checked": "2026-12-30T13:01:14+00:00",
  "repos": {
   "magentixai/axes": {
-   "checked": "2026-12-29T13:49:49+00:00",
+   "checked": "2026-12-30T13:01:14+00:00",
    "items": {
     "31": {
      "title": "spec: envelope signature profile axes:envelope_signature_ed25519@1 (D-060)",
@@ -1185,14 +1185,23 @@
   },
   "Composable-Evidence-Criteria/action-ref-conformance": {
    "items": {
+    "24": {
+     "title": "studies/nosai-177: add sealed.json and opened.json for the second A1 run",
+     "state": "open",
+     "pr": true,
+     "comments": 0,
+     "author": "Poke-nushi",
+     "url": "https://github.com/Composable-Evidence-Criteria/action-ref-conformance/pull/24",
+     "updated_at": "2026-12-30T10:35:48Z"
+    },
     "23": {
      "title": "studies/nosai-177: scripted actions, draft v0 (proposal)",
      "state": "open",
      "pr": true,
-     "comments": 23,
+     "comments": 29,
      "author": "giskard09",
      "url": "https://github.com/Composable-Evidence-Criteria/action-ref-conformance/pull/23",
-     "updated_at": "2026-12-29T06:33:14Z"
+     "updated_at": "2026-12-30T08:58:54Z"
     },
     "22": {
      "title": "GOVERNANCE: date the SafeAgent tie instead of saying it is in production",
@@ -1472,6 +1481,12 @@
     8170794562,
     8176126547,
     8176845283,
+    8189979399,
+    8193483107,
+    8198982305,
+    8202990731,
+    8209022546,
+    8215715232,
     6516369183,
     6313811046,
     6250126806,
@@ -1498,6 +1513,21 @@
  },
  "user_events": {
   "giskard09": [
+   "31802759428",
+   "31789393726",
+   "31787652321",
+   "31783291424",
+   "25382001189",
+   "25381856187",
+   "25357109925",
+   "25355442122",
+   "31720859980",
+   "25329673813",
+   "25329637293",
+   "25327857243",
+   "25327256649",
+   "25326614640",
+   "25320894610",
    "25240469385",
    "25236732026",
    "25213056367",
@@ -1582,22 +1612,7 @@
    "24779278123",
    "24778859315",
    "24777927413",
-   "24777926004",
-   "24777919188",
-   "31176024988",
-   "24749583101",
-   "24745933656",
-   "24745751018",
-   "24742347065",
-   "24740565026",
-   "31143395228",
-   "31114839618",
-   "31102406159",
-   "24635788993",
-   "24631265270",
-   "31080189907",
-   "24623799148",
-   "24623792218"
+   "24777926004"
   ]
  }
 }

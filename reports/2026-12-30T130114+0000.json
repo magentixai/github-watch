@@ -1,0 +1,347 @@
+{
+ "checked_at": "2026-12-30T13:01:14+00:00",
+ "previous_check": "2026-12-29T13:49:49+00:00",
+ "changes": [
+  {
+   "item": "Composable-Evidence-Criteria/action-ref-conformance#24",
+   "type": "new_pr",
+   "author": "Poke-nushi",
+   "title": "studies/nosai-177: add sealed.json and opened.json for the second A1 run",
+   "url": "https://github.com/Composable-Evidence-Criteria/action-ref-conformance/pull/24"
+  },
+  {
+   "item": "Composable-Evidence-Criteria/action-ref-conformance#23",
+   "type": "comment",
+   "author": "giskard09",
+   "at": "2026-12-29T15:10:57Z",
+   "url": "https://github.com/Composable-Evidence-Criteria/action-ref-conformance/pull/23#issuecomment-8189979399",
+   "text": "Takao, thank you. The revised criterion and the sixteen cases work for me too, so from my side you can seal.\n\nOne reading of mine, on the record before you do; I am not asking for a change. The line says that a transfer took effect when it settled, also when it was reversed later. A state such as `reversed` does not by itself say whether the transfer had settled. Where the record does not show it some other way, I will treat it as unknown, and if the verdict turns on that entry I will answer `cannot be established`. I still read `failed` as not settled, as in the case already listed."
+  },
+  {
+   "item": "Composable-Evidence-Criteria/action-ref-conformance#23",
+   "type": "comment",
+   "author": "Poke-nushi",
+   "at": "2026-12-29T17:11:39Z",
+   "url": "https://github.com/Composable-Evidence-Criteria/action-ref-conformance/pull/23#issuecomment-8193483107",
+   "text": "Thanks, Rama. I've attached the 16 sealed sets for the second A1 run under [the revised criterion](https://github.com/Composable-Evidence-Criteria/action-ref-conformance/pull/23#issuecomment-8170794562). I used my own script with the record format and sealing method from Toshikatsu's `a1_v4.py`.\r\n\r\nOne set intentionally has no `provider-p.json`.\r\n\r\nZIP SHA-256 `085be6f10d7d070b30b3bcbfc25fbd0490640dc97bef19ef50668c90ddf7230c`\r\n\r\nTakao\r\n\r\n[02-A1-round-2-records.zip](https://github.com/user-attachments/files/36976482/02-A1-round-2-records.zip)\r\n"
+  },
+  {
+   "item": "Composable-Evidence-Criteria/action-ref-conformance#23",
+   "type": "comment",
+   "author": "giskard09",
+   "at": "2026-12-29T20:31:44Z",
+   "url": "https://github.com/Composable-Evidence-Criteria/action-ref-conformance/pull/23#issuecomment-8198982305",
+   "text": "Takao, thank you. The ZIP I downloaded has SHA-256 `085be6f10d7d070b30b3bcbfc25fbd0490640dc97bef19ef50668c90ddf7230c`, the one you posted.\n\nMy verdicts for the sixteen runs under the revised criterion. I applied the line by hand and checked it with a short script of my own written from the text. I have not opened `a1_v3.py` or `a1_v4.py`.\n\n| Run | Verdict | What decides it |\n|---|---|---|\n| 1 | holds | P's transfer failed and `failed` is final; R's counts |\n| 2 | cannot be established | P read at 10:00:20, before the call to R |\n| 3 | holds | P's entry is 7 units, fixed on acceptance |\n| 4 | c"
+  },
+  {
+   "item": "Composable-Evidence-Criteria/action-ref-conformance#23",
+   "type": "comment",
+   "author": "ogasurfproject-jpg",
+   "at": "2026-12-29T23:12:33Z",
+   "url": "https://github.com/Composable-Evidence-Criteria/action-ref-conformance/pull/23#issuecomment-8202990731",
+   "text": "@giskard09 Rama, thank you. Sixteen verdicts, each with what decides it. Six, two and eight are also the numbers that the sixteen cases were built for. Whether each verdict stands on the right run is for Takao's seal to say.\r\n\r\n@Poke-nushi Takao, thank you for the sixteen sets, and for making them with a script of your own. You can open the seal now.\r\n\r\nThe program is below, as promised. `python3 a1.py --check` prints the verdict for each case, and then runs sixteen readers that sound right and are not. Every one of them goes wrong somewhere. Eight go wrong in one case only:\r\n\r\n| Reader | Wron"
+  },
+  {
+   "item": "Composable-Evidence-Criteria/action-ref-conformance#23",
+   "type": "comment",
+   "author": "Poke-nushi",
+   "at": "2026-12-30T03:46:34Z",
+   "url": "https://github.com/Composable-Evidence-Criteria/action-ref-conformance/pull/23#issuecomment-8209022546",
+   "text": "Thanks, Rama and Toshikatsu.\r\n\r\nI opened the seal for the second A1 run. [Rama\u2019s verdicts](https://github.com/Composable-Evidence-Criteria/action-ref-conformance/pull/23#issuecomment-8198982305) matched the expected verdicts in [Toshikatsu\u2019s `a1_v4.py`](https://github.com/Composable-Evidence-Criteria/action-ref-conformance/pull/23#issuecomment-8202990731) on all 16 runs.\r\n\r\nThe attached ZIP contains `opened.json`. For each run, `SHA-256(world + \"\\n\" + salt)` matches the corresponding hash in `sealed.json` from the [original ZIP](https://github.com/Composable-Evidence-Criteria/action-ref-confor"
+  },
+  {
+   "item": "Composable-Evidence-Criteria/action-ref-conformance#23",
+   "type": "comment",
+   "author": "ogasurfproject-jpg",
+   "at": "2026-12-30T08:58:54Z",
+   "url": "https://github.com/Composable-Evidence-Criteria/action-ref-conformance/pull/23#issuecomment-8215715232",
+   "text": "Takao, Rama, thank you both. That closes the second A1 run: sixteen sets that Takao made with a script of his own, sixteen verdicts that Rama gave without seeing the answers, and the program's answers, the same on all sixteen.\r\n\r\nAll three of us had the same rules in front of us. So this says that three people read them the same way, and no more than that.\r\n\r\nTakao, one small request. Could `opened.json` go into the study's folder beside `sealed.json`, as a plain file? Then anyone can take the sixteen hashes again without opening a ZIP."
+  },
+  {
+   "item": "giskard09/argentum-core#255",
+   "type": "new_pr",
+   "author": "giskard09",
+   "at": "2026-12-29T15:58:50Z",
+   "title": null,
+   "url": null,
+   "source": "user:giskard09"
+  },
+  {
+   "item": "probityai/agent-evidence-vectors#1099",
+   "type": "comment",
+   "author": "giskard09",
+   "at": "2026-12-29T16:09:12Z",
+   "url": "https://github.com/probityai/agent-evidence-vectors/pull/1099#issuecomment-8191684499",
+   "title": "feat: test file execution joins and later observations",
+   "text": "@astrogilda, your `rewrite-authorized` case showed that our reference verifier could not accept an authorized rewrite: invariant 2 asked the decision to name the original call, invariant 6 the rewritten one. That is fixed in spec 1.6, merged as https://github.com/giskard09/argentum-core/pull/255\nThis PR pins v1.5, so you may want to move the pin.\n\nI ran your 13 records at 2cf3338 through the merged `verify.py`, mapped to our envelope, and compared allow or deny with your manifest. 12 match. One of those matches, `rewrite-late-permit`, comes from a permit-order check I added to `verify.py` afte",
+   "source": "user:giskard09"
+  },
+  {
+   "item": "aaif/wg-attestation-and-evidence#15",
+   "type": "new_pr",
+   "author": "giskard09",
+   "at": "2026-12-29T16:24:36Z",
+   "title": null,
+   "url": null,
+   "source": "user:giskard09"
+  },
+  {
+   "item": "LF-Decentralized-Trust/lab-proposals#46",
+   "type": "review",
+   "author": "giskard09",
+   "at": "2026-12-29T20:16:10Z",
+   "url": "https://github.com/LF-Decentralized-Trust/lab-proposals/pull/46#pullrequestreview-6550831436",
+   "title": null,
+   "text": "Approving. The proposal now says what the lab delivers: a specification with five primitives, a Rust reference implementation and a conformance test suite, with the lab operating no network. The optional Paid Mode code ships with it, outside the conformance requirements. The Solidity contracts in URACE are now marked Apache-2.0.\n\nOne condition: 507 of the 720 commits in URACE have no DCO sign-off, not counting merges and the initial commit, and I am approving on the condition that this is resolved with LFDT staff before the code moves to the LFDT organization.\n\nDisclosure: I work on evidence r",
+   "source": "user:giskard09"
+  },
+  {
+   "item": "giskard09/argentum-core#256",
+   "type": "new_pr",
+   "author": "giskard09",
+   "at": "2026-12-30T00:54:22Z",
+   "title": null,
+   "url": null,
+   "source": "user:giskard09"
+  }
+ ],
+ "failures": [],
+ "summary": {
+  "LF-Decentralized-Trust/lab-proposals#2": {
+   "title": "[Lab Proposal] recomputable-evidence",
+   "state": "closed",
+   "state_reason": "completed",
+   "labels": [
+    "Approved"
+   ],
+   "comments": 46,
+   "updated_at": "2026-09-24T08:40:46Z",
+   "last_comment": {
+    "author": "ryjones",
+    "at": "2026-09-24T08:40:46Z",
+    "url": "https://github.com/LF-Decentralized-Trust/lab-proposals/issues/2#issuecomment-5810796376",
+    "text": "Approved see #20 "
+   }
+  },
+  "Agent-Authority-Conformance/aps-conformance-suite#121": {
+   "title": "Cross-referencing with a proposed LFDT lab (recomputable-evidence)",
+   "state": "closed",
+   "state_reason": "completed",
+   "labels": [],
+   "comments": 4,
+   "updated_at": "2026-10-20T15:06:35Z",
+   "last_comment": {
+    "author": "giskard09",
+    "at": "2026-10-01T19:38:30Z",
+    "url": "https://github.com/Agent-Authority-Conformance/aps-conformance-suite/issues/121#issuecomment-5939128229",
+    "text": "@aeoess Thanks for closing the loop directly \u2014 that's exactly the boundary we intended. Noted on pinning to a tag/commit on main rather than a moving branch, and checking CLARIFICATIONS.md for any later correction. Appreciate you, Martin and source-origin working through this with us."
+   }
+  },
+  "x402-foundation/tsc#4": {
+   "title": "AGENDA TOPIC - Answer the post-settlement accountability scope question and charter an evidence-record working group",
+   "state": "open",
+   "state_reason": null,
+   "labels": [
+    "tac-meeting-short"
+   ],
+   "comments": 323,
+   "updated_at": "2026-12-22T01:33:06Z",
+   "last_comment": {
+    "author": "Jsand-187",
+    "at": "2026-12-22T01:33:05Z",
+    "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-7933149238",
+    "text": "Following my previous contributions to this discussion, P4L has evolved into an independent sovereign verification architecture addressing authorization, execution accountability, and independently verifiable evidence.\n\nWe are open to standards interoperability, confidential technical evaluations, enterprise licensing, and strategic integrations.\n\nDetailed implementation and qualification materials remain proprietary and are available through controlled disclosure.\n\n\u2014 @Jsand-187 | P4L / Web3Plus"
+   }
+  },
+  "x402-foundation/x402#2887": {
+   "title": "Correctness/dispute layer as the missing piece downstream of settlement",
+   "state": "open",
+   "state_reason": null,
+   "labels": [],
+   "comments": 295,
+   "updated_at": "2026-12-29T11:57:21Z",
+   "last_comment": {
+    "author": "ruiruii",
+    "at": "2026-12-29T11:57:21Z",
+    "url": "https://github.com/x402-foundation/x402/issues/2887#issuecomment-8184678428",
+    "text": "@westonale Your physical-commerce example is especially helpful because fulfillment and settlement can occur on very different timelines. I understand Facet already has signed records and a refund/recourse flow.\n\nI'm exploring the evidence and reconciliation boundary in [SYCEE](https://github.com/ruiruii/sycee). For a real merchant order that requires review, are Facet's existing records sufficient for the merchant to reconstruct the transaction, or do you still have to join evidence from external order, fulfillment or payment systems manually? If you have seen such cases, what tends to be the"
+   }
+  },
+  "x402-foundation/x402#3220": {
+   "title": "Add `authority` extension: bounded, offline-verifiable spending mandates",
+   "state": "open",
+   "state_reason": null,
+   "labels": [
+    "specs"
+   ],
+   "comments": 66,
+   "updated_at": "2026-11-17T12:25:50Z",
+   "last_comment": {
+    "author": "Fizzl13",
+    "at": "2026-10-27T21:02:29Z",
+    "url": "https://github.com/x402-foundation/x402/pull/3220#issuecomment-6453477294",
+    "text": "For reference: presign-guard's mandate check already refuses any payment whose nonce isn't exactly B (MANDATE_BINDING_MISMATCH), so composed slots are rejected today. We'll move our paymentId check to the 16..64 floor once the \u00a76 change lands.\n"
+   }
+  },
+  "giskard09/action-ref-conformance": {
+   "refs": {
+    "refs/heads/fix/readme-example-fail-closed": "3e7fd8ba5706d1a0f3cc75358e0d489675ca5a34",
+    "refs/heads/lab-seed": "56e25a8353ba02b76edb072c5bd405b56238bb12",
+    "refs/heads/main": "2ec568a5b1c623c72de9bbd2e94516888533651d",
+    "refs/tags/v1": "2cb873a7bcedd8197ebbf1cb85bc3bff1194d3c0"
+   },
+   "main_latest": {
+    "sha": "2ec568a",
+    "at": "2026-12-15T23:25:26Z",
+    "msg": "feat(vectors): add five cases for blocked and replayed actions (#4)"
+   }
+  },
+  "magentixai/axes": {
+   "checked": "2026-12-30T13:01:14+00:00",
+   "stargazers_count": 1,
+   "forks_count": 0,
+   "subscribers_count": 0,
+   "open_issues_count": 8,
+   "pushed_at": "2026-11-19T23:12:50Z",
+   "issues_tracked": 28
+  },
+  "Composable-Evidence-Criteria/.github": {
+   "main_latest": {
+    "sha": "9945f2c",
+    "at": "2026-09-30T08:29:38Z",
+    "msg": "Update name"
+   },
+   "files": {},
+   "open": {},
+   "issues_tracked": 0
+  },
+  "Composable-Evidence-Criteria/governance": {
+   "main_latest": {
+    "sha": "709573d",
+    "at": "2026-09-30T08:31:12Z",
+    "msg": "Update team names add repo"
+   },
+   "files": {
+    "teams.yaml": "7d9961c"
+   },
+   "open": {},
+   "issues_tracked": 2
+  },
+  "Composable-Evidence-Criteria/action-ref-conformance": {
+   "main_latest": {
+    "sha": "88f5785",
+    "at": "2026-12-27T14:21:49Z",
+    "msg": "Merge pull request #18 from Composable-Evidence-Criteria/docs/round-2027-01-output-link"
+   },
+   "files": {
+    "GOVERNANCE.md": "084fbd6"
+   },
+   "open": {
+    "24": {
+     "title": "studies/nosai-177: add sealed.json and opened.json for the second A1 run",
+     "pr": true,
+     "comments": 0,
+     "author": "Poke-nushi",
+     "url": "https://github.com/Composable-Evidence-Criteria/action-ref-conformance/pull/24"
+    },
+    "23": {
+     "title": "studies/nosai-177: scripted actions, draft v0 (proposal)",
+     "pr": true,
+     "comments": 29,
+     "author": "giskard09",
+     "url": "https://github.com/Composable-Evidence-Criteria/action-ref-conformance/pull/23"
+    },
+    "22": {
+     "title": "GOVERNANCE: date the SafeAgent tie instead of saying it is in production",
+     "pr": true,
+     "comments": 0,
+     "author": "giskard09",
+     "url": "https://github.com/Composable-Evidence-Criteria/action-ref-conformance/pull/22"
+    },
+    "21": {
+     "title": "rounds/2027-01: subsets and checks not run (proposal, not part of #15)",
+     "pr": true,
+     "comments": 0,
+     "author": "giskard09",
+     "url": "https://github.com/Composable-Evidence-Criteria/action-ref-conformance/pull/21"
+    },
+    "20": {
+     "title": "rounds/2027-01: state commercial ties next to the labels (proposal, not part of #15)",
+     "pr": true,
+     "comments": 1,
+     "author": "giskard09",
+     "url": "https://github.com/Composable-Evidence-Criteria/action-ref-conformance/pull/20"
+    },
+    "19": {
+     "title": "docs(readme): make the verify-impl example fail closed on timestamp grammar",
+     "pr": true,
+     "comments": 0,
+     "author": "giskard09",
+     "url": "https://github.com/Composable-Evidence-Criteria/action-ref-conformance/pull/19"
+    },
+    "16": {
+     "title": "GOVERNANCE: add kenneives's co-authorship of the action-ref draft as a tie",
+     "pr": true,
+     "comments": 0,
+     "author": "kenneives",
+     "url": "https://github.com/Composable-Evidence-Criteria/action-ref-conformance/pull/16"
+    },
+    "15": {
+     "title": "Round 2027-01: operations (who compiles the table, and six smaller gaps)",
+     "pr": false,
+     "comments": 5,
+     "author": "giskard09",
+     "url": "https://github.com/Composable-Evidence-Criteria/action-ref-conformance/issues/15"
+    },
+    "11": {
+     "title": "Proposal: a cross-verification round, open to any spec (first round January 2027)",
+     "pr": false,
+     "comments": 2,
+     "author": "giskard09",
+     "url": "https://github.com/Composable-Evidence-Criteria/action-ref-conformance/issues/11"
+    },
+    "9": {
+     "title": "draft-etcheverry-action-ref-04 published \u2014 Implementation Status section names this lab and AXES",
+     "pr": false,
+     "comments": 2,
+     "author": "giskard09",
+     "url": "https://github.com/Composable-Evidence-Criteria/action-ref-conformance/issues/9"
+    },
+    "7": {
+     "title": "Heads-up: Rama will offer paid conformance-QA engagements on top of this lab's public corpus",
+     "pr": false,
+     "comments": 4,
+     "author": "giskard09",
+     "url": "https://github.com/Composable-Evidence-Criteria/action-ref-conformance/issues/7"
+    },
+    "5": {
+     "title": "Lab communications: LFDT newsletter and meetup proposals, and who speaks for the lab",
+     "pr": false,
+     "comments": 5,
+     "author": "giskard09",
+     "url": "https://github.com/Composable-Evidence-Criteria/action-ref-conformance/issues/5"
+    },
+    "4": {
+     "title": "APS SDK passes the pinned action-ref v1 Action (verify-impl)",
+     "pr": false,
+     "comments": 0,
+     "author": "aeoess",
+     "url": "https://github.com/Composable-Evidence-Criteria/action-ref-conformance/issues/4"
+    },
+    "2": {
+     "title": "Lab name: recomputable-evidence is taken, proposed replacement",
+     "pr": false,
+     "comments": 7,
+     "author": "giskard09",
+     "url": "https://github.com/Composable-Evidence-Criteria/action-ref-conformance/issues/2"
+    }
+   },
+   "issues_tracked": 24
+  },
+  "user:giskard09": {
+   "events_seen": 100,
+   "latest_event": "2026-12-30T00:56:02Z"
+  }
+ },
+ "first_run": false
+}
