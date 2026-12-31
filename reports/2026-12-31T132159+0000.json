@@ -1,0 +1,415 @@
+{
+ "checked_at": "2026-12-31T13:21:59+00:00",
+ "previous_check": "2026-12-30T13:01:14+00:00",
+ "changes": [
+  {
+   "item": "Composable-Evidence-Criteria/action-ref-conformance#24",
+   "type": "state",
+   "from": "open",
+   "to": "merged",
+   "url": "https://github.com/Composable-Evidence-Criteria/action-ref-conformance/pull/24"
+  },
+  {
+   "item": "Composable-Evidence-Criteria/action-ref-conformance#24",
+   "type": "review",
+   "author": "giskard09",
+   "at": "2026-12-30T14:23:50Z",
+   "url": "https://github.com/Composable-Evidence-Criteria/action-ref-conformance/pull/24#pullrequestreview-6561581216",
+   "text": "[review: APPROVED] Takao, thank you. I checked both files at `950d165`:\n\n- `sealed.json` and `opened.json` are byte-identical to the ones in the two ZIPs you posted in #23.\n- For all 16 runs, the SHA-256 of `world`, a newline and `salt` matches the hash in `sealed.json`.\n- `criterion_sha256` matches the criterion quoted in #23.\n- The 16 `world` names, looked up in Toshikatsu's `a1_v4.py`, give the verdicts I posted before you opened the seal.\n\nThis approval covers these two files."
+  },
+  {
+   "item": "Composable-Evidence-Criteria/action-ref-conformance#20",
+   "type": "comment",
+   "author": "QueBallSharken",
+   "at": "2026-12-30T19:42:54Z",
+   "url": "https://github.com/Composable-Evidence-Criteria/action-ref-conformance/pull/20#issuecomment-8232553147",
+   "text": "I appreciate the acknowledgment of my earlier contributions, and I likewise recognize the substantial research, engineering, and independent contributions made by everyone involved in this discussion.\n\nRather than examining who established a particular distinction first, I would like to leave one architectural question for collective consideration:\n\nCan every individual verification obligation be independently satisfied while the composition of those obligations still produces a governance-invalid realization?\n\nIf so, what independently verifiable evidence establishes that the composition itse"
+  },
+  {
+   "item": "finos/ai-governance-framework#467",
+   "type": "comment",
+   "author": "giskard09",
+   "at": "2026-12-30T13:19:58Z",
+   "url": "https://github.com/finos/ai-governance-framework/issues/467#issuecomment-8222192104",
+   "title": "[Idea]: MI-24: approval precedence, evidence that an approval existed before release",
+   "text": "@samt-source Yes, one timestamp per batch is enough, if it covers the decision and not just the list. A timestamp over the list shows that the list existed by then. It doesn't show that anyone had approved it.\n\nIn #485 each item gets its own decision record, and a summary counts items per state. I'd add one record for the batch decision itself, written when the approver decides: `batch_digest`, approver, decision and time. That is the record to timestamp, before the first item is released. Version 2 of a batch is a fresh approval, so it needs its own.\n\nWith that record in place, the wording in",
+   "source": "user:giskard09"
+  },
+  {
+   "item": "LF-Decentralized-Trust/lab-proposals#52",
+   "type": "review",
+   "author": "giskard09",
+   "at": "2026-12-30T13:29:28Z",
+   "url": "https://github.com/LF-Decentralized-Trust/lab-proposals/pull/52#pullrequestreview-6560859955",
+   "title": null,
+   "text": "Approving. The scope is narrow and clear, the relation to Naryo and Web3j is explained, and the proposal says plainly that its evidence so far is local.\n\nOn your import question: the lab-proposals README allows both a transfer and a fresh repository, and asks that nothing move until onboarding, which is coordinated with LFDT staff. A single signed-off commit in a fresh repository is one of the forms it describes, so you can confirm it with them then.",
+   "source": "user:giskard09"
+  },
+  {
+   "item": "LF-Decentralized-Trust/lab-proposals#53",
+   "type": "comment",
+   "author": "giskard09",
+   "at": "2026-12-30T13:36:29Z",
+   "url": "https://github.com/LF-Decentralized-Trust/lab-proposals/issues/53#issuecomment-8222621389",
+   "title": "[Lab Proposal] AgWorker OS",
+   "text": "Thanks for the proposal. Three questions before I vote.\n\n1. The scope lists a broad catalog, from wallets and widgets to open-weight LLMs and agent harnesses, while the roadmap has two items. What would the lab build in its first year?\n2. The specification box is checked, but the proposal doesn't name one. Which specification do you plan to produce?\n3. Which repositories would come in? The proposal lists two but hopes to bring in all the FWOS ones, and the FWOS README links more than twenty under github.com/Entidad. Lab code has to be under Apache 2.0 with DCO sign-off. In that group, react-na",
+   "source": "user:giskard09"
+  },
+  {
+   "item": "google-agentic-commerce/AP2#290",
+   "type": "comment",
+   "author": "giskard09",
+   "at": "2026-12-30T13:53:03Z",
+   "url": "https://github.com/google-agentic-commerce/AP2/issues/290#issuecomment-8223054067",
+   "title": "[Feat]: Post-checkout agent action record \u2014 verifiable audit trail after Checkout Receipt",
+   "text": "@suirindo Yes, that pair would show the gap. The AP2 schema defines two statuses for a Checkout Receipt, `Success` and `Error`, with an `order_id` on success. None of its fields says whether a reservation is confirmed or still waiting for the supplier, so both cases could carry the same receipt.\n\nThe dispute sample in #352, still open, is close: both receipts say `Success`, while a separate order record shows 1 of 4 units fulfilled. Your pair would keep the Checkout Receipt identical and change only the reservation record: confirmed in one, pending in the other. Payment would stay in its own r",
+   "source": "user:giskard09"
+  },
+  {
+   "item": "giskard09/argentum-core#257",
+   "type": "new_pr",
+   "author": "giskard09",
+   "at": "2026-12-30T14:07:09Z",
+   "title": null,
+   "url": null,
+   "source": "user:giskard09"
+  },
+  {
+   "item": "giskard09/argentum-core#258",
+   "type": "new_pr",
+   "author": "giskard09",
+   "at": "2026-12-30T14:29:23Z",
+   "title": null,
+   "url": null,
+   "source": "user:giskard09"
+  },
+  {
+   "item": "giskard09/argentum-core#259",
+   "type": "new_pr",
+   "author": "giskard09",
+   "at": "2026-12-30T14:36:41Z",
+   "title": null,
+   "url": null,
+   "source": "user:giskard09"
+  },
+  {
+   "item": "giskard09/argentum-core#260",
+   "type": "new_pr",
+   "author": "giskard09",
+   "at": "2026-12-30T14:45:33Z",
+   "title": null,
+   "url": null,
+   "source": "user:giskard09"
+  },
+  {
+   "item": "cosai-oasis/ws4-secure-design-agentic-systems#410",
+   "type": "comment",
+   "author": "giskard09",
+   "at": "2026-12-30T14:54:58Z",
+   "url": "https://github.com/cosai-oasis/ws4-secure-design-agentic-systems/issues/410#issuecomment-8224780251",
+   "title": "[RFC] Verifiable Delegation Evidence for Multi-Hop Agent Chains",
+   "text": "@danielcarredano @flying-coyote Point 1 matters for pattern 5 too: the vectors need a re-acquisition case, or a root-only verifier can pass them.\n\nI tried this on two vector files in ADAE at `3fdcfc7`: `delegation_chain_v1.json` (29 cases) and `conformance/vectors/attenuation.json` (9 cases). ADAE's Python verifier compares each hop with its parent. I changed a copy to compare each hop's limits only with the root, and the copy still passes both files.\n\nADAE already covers this for the hop ceiling. In `tools/aat_interop/run.py`, the `terminal_parent` scenario lowers `max_hops` at hop 1 and rais",
+   "source": "user:giskard09"
+  },
+  {
+   "item": "danielcarredano/ADAE#104",
+   "type": "comment",
+   "author": "giskard09",
+   "at": "2026-12-30T16:48:50Z",
+   "url": "https://github.com/danielcarredano/ADAE/pull/104#issuecomment-8227935172",
+   "title": "Add re-acquisition vectors: a hop takes back authority an earlier hop gave up",
+   "text": "@danielcarredano Thank you for adding these so quickly, and for the credit.\n\nI ran the vector files at `be37644`. Your Python verifier gives the expected verdict on all 16 attenuation vectors and all 30 delegation-chain cases. A copy that compares each hop's limits only with the root gets the seven new vectors and `DEL-030` wrong, as intended.\n\nOne limit is still missing: `not_before`. Hop 1 can start later than the root, and hop 2 can move the start back to the root's. Your verifier rejects that chain with \"child validity exceeds parent validity\". A copy that compares only `not_before` with t",
+   "source": "user:giskard09"
+  },
+  {
+   "item": "LF-Decentralized-Trust/lab-proposals#53",
+   "type": "comment",
+   "author": "giskard09",
+   "at": "2026-12-30T22:24:02Z",
+   "url": "https://github.com/LF-Decentralized-Trust/lab-proposals/issues/53#issuecomment-8236529310",
+   "title": "[Lab Proposal] AgWorker OS",
+   "text": "Thanks for the answers. The longer roadmap and the specification change cover my first two questions.\n\nThe review copy in #54 still has the text of December 28, with the specification marked Yes and two roadmap items. I plan to refresh it from the current issue before voting.\n\nTwo licence points are still open for me, both in repositories the FWOS README links:\n\n- react-native-isemulator: LICENSE.md is the Hippocratic License 3.0, while package.json says MIT. Which one applies, and can the code be Apache 2.0, or will the repository stay out?\n- mendix-web-twilio-video-webrtc: the root LICENSE.m",
+   "source": "user:giskard09"
+  },
+  {
+   "item": "OWASP/Agentic-Evidence#137",
+   "type": "comment",
+   "author": "giskard09",
+   "at": "2026-12-30T23:31:33Z",
+   "url": "https://github.com/OWASP/Agentic-Evidence/pull/137#issuecomment-8238066293",
+   "title": "docs(adr): ADR-0025 authority grants, revocations and decision evidence for scenario D (#113)",
+   "text": "Yes, I will draft the anchor record as its own issue, with the duplicate-grant case.\n\nOne thing first, because it affects this PR. The Evidence section lists invariance under record order among the checks. In prove_d_v17.py (gist revision 5a8e6ea), adding a second record of one kind to the D1 `full` records gives a different C-D-02 depending on which record comes first:\n\n| Second record | Original first | Second first |\n|---|---|---|\n| `authority.grant`, same grant_id and version, window 30 | `contradicted` | `insufficient_evidence` (G-TIME-002) |\n| `authority.revocation`, same revocation_id, ",
+   "source": "user:giskard09"
+  },
+  {
+   "item": "OWASP/Agentic-Evidence#143",
+   "type": "new_issue",
+   "author": "giskard09",
+   "at": "2026-12-30T23:47:56Z",
+   "title": "Anchor record for authority grants and revocations (ADR-0025 follow-up)",
+   "url": "https://github.com/OWASP/Agentic-Evidence/issues/143",
+   "source": "user:giskard09"
+  },
+  {
+   "item": "x402-foundation/x402#2833",
+   "type": "comment",
+   "author": "giskard09",
+   "at": "2026-12-31T01:06:30Z",
+   "url": "https://github.com/x402-foundation/x402/issues/2833#issuecomment-8240128289",
+   "title": "Extension proposal: delivery-receipt attestation (proof-of-delivery for x402 responses)",
+   "text": "@StelarDigital one addition for the v0.7.0 buyer example in the README. It passes no `expectedRequest`, so neither `checkRetryReceipt` nor `verifyAuthorizationUsed` compares the signed request with the one the buyer sent.\n\nThe case that gets through: the buyer pays for `?id=B`, and the retry returns a signed receipt that names the transaction settling that payment, with the request and body of `?id=A`. On the 0.7.0 package, with a stubbed chain client, both checks return `ok: true`. Passing `expectedRequest` with the `url_hash` of `?id=B` makes `checkRetryReceipt` fail. If the receipt names th",
+   "source": "user:giskard09"
+  },
+  {
+   "item": "giskard09/argentum-core#261",
+   "type": "new_pr",
+   "author": "giskard09",
+   "at": "2026-12-31T01:24:28Z",
+   "title": null,
+   "url": null,
+   "source": "user:giskard09"
+  },
+  {
+   "item": "cosai-oasis/ws4-secure-design-agentic-systems#410",
+   "type": "comment",
+   "author": "giskard09",
+   "at": "2026-12-31T01:47:40Z",
+   "url": "https://github.com/cosai-oasis/ws4-secure-design-agentic-systems/issues/410#issuecomment-8241021369",
+   "title": "[RFC] Verifiable Delegation Evidence for Multi-Hop Agent Chains",
+   "text": "@nimadflow @danielcarredano nimadflow's control, rebuilt from the description, also passed our delegation set: all 33 vectors that `verify.py` ran. The two re-acquisition vectors I linked earlier both widen on the last hop.\n\nFixed in https://github.com/giskard09/argentum-core/commit/952bc7adb81743d1eaf676502ad910c6073924ff: two interior-hop cases, one that widens at hop 3, and a valid four-hop chain; the last two follow Daniel's commit. 37 vectors now, and the control is one of the mutants the suite catches.\n\nOn pattern 5 I agree with the proposed line, plus one clause that Daniel's commit alr",
+   "source": "user:giskard09"
+  }
+ ],
+ "failures": [],
+ "summary": {
+  "LF-Decentralized-Trust/lab-proposals#2": {
+   "title": "[Lab Proposal] recomputable-evidence",
+   "state": "closed",
+   "state_reason": "completed",
+   "labels": [
+    "Approved"
+   ],
+   "comments": 46,
+   "updated_at": "2026-09-24T08:40:46Z",
+   "last_comment": {
+    "author": "ryjones",
+    "at": "2026-09-24T08:40:46Z",
+    "url": "https://github.com/LF-Decentralized-Trust/lab-proposals/issues/2#issuecomment-5810796376",
+    "text": "Approved see #20 "
+   }
+  },
+  "Agent-Authority-Conformance/aps-conformance-suite#121": {
+   "title": "Cross-referencing with a proposed LFDT lab (recomputable-evidence)",
+   "state": "closed",
+   "state_reason": "completed",
+   "labels": [],
+   "comments": 4,
+   "updated_at": "2026-10-20T15:06:35Z",
+   "last_comment": {
+    "author": "giskard09",
+    "at": "2026-10-01T19:38:30Z",
+    "url": "https://github.com/Agent-Authority-Conformance/aps-conformance-suite/issues/121#issuecomment-5939128229",
+    "text": "@aeoess Thanks for closing the loop directly \u2014 that's exactly the boundary we intended. Noted on pinning to a tag/commit on main rather than a moving branch, and checking CLARIFICATIONS.md for any later correction. Appreciate you, Martin and source-origin working through this with us."
+   }
+  },
+  "x402-foundation/tsc#4": {
+   "title": "AGENDA TOPIC - Answer the post-settlement accountability scope question and charter an evidence-record working group",
+   "state": "open",
+   "state_reason": null,
+   "labels": [
+    "tac-meeting-short"
+   ],
+   "comments": 323,
+   "updated_at": "2026-12-22T01:33:06Z",
+   "last_comment": {
+    "author": "Jsand-187",
+    "at": "2026-12-22T01:33:05Z",
+    "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-7933149238",
+    "text": "Following my previous contributions to this discussion, P4L has evolved into an independent sovereign verification architecture addressing authorization, execution accountability, and independently verifiable evidence.\n\nWe are open to standards interoperability, confidential technical evaluations, enterprise licensing, and strategic integrations.\n\nDetailed implementation and qualification materials remain proprietary and are available through controlled disclosure.\n\n\u2014 @Jsand-187 | P4L / Web3Plus"
+   }
+  },
+  "x402-foundation/x402#2887": {
+   "title": "Correctness/dispute layer as the missing piece downstream of settlement",
+   "state": "open",
+   "state_reason": null,
+   "labels": [],
+   "comments": 295,
+   "updated_at": "2026-12-29T11:57:21Z",
+   "last_comment": {
+    "author": "ruiruii",
+    "at": "2026-12-29T11:57:21Z",
+    "url": "https://github.com/x402-foundation/x402/issues/2887#issuecomment-8184678428",
+    "text": "@westonale Your physical-commerce example is especially helpful because fulfillment and settlement can occur on very different timelines. I understand Facet already has signed records and a refund/recourse flow.\n\nI'm exploring the evidence and reconciliation boundary in [SYCEE](https://github.com/ruiruii/sycee). For a real merchant order that requires review, are Facet's existing records sufficient for the merchant to reconstruct the transaction, or do you still have to join evidence from external order, fulfillment or payment systems manually? If you have seen such cases, what tends to be the"
+   }
+  },
+  "x402-foundation/x402#3220": {
+   "title": "Add `authority` extension: bounded, offline-verifiable spending mandates",
+   "state": "open",
+   "state_reason": null,
+   "labels": [
+    "specs"
+   ],
+   "comments": 66,
+   "updated_at": "2026-11-17T12:25:50Z",
+   "last_comment": {
+    "author": "Fizzl13",
+    "at": "2026-10-27T21:02:29Z",
+    "url": "https://github.com/x402-foundation/x402/pull/3220#issuecomment-6453477294",
+    "text": "For reference: presign-guard's mandate check already refuses any payment whose nonce isn't exactly B (MANDATE_BINDING_MISMATCH), so composed slots are rejected today. We'll move our paymentId check to the 16..64 floor once the \u00a76 change lands.\n"
+   }
+  },
+  "giskard09/action-ref-conformance": {
+   "refs": {
+    "refs/heads/fix/readme-example-fail-closed": "3e7fd8ba5706d1a0f3cc75358e0d489675ca5a34",
+    "refs/heads/lab-seed": "56e25a8353ba02b76edb072c5bd405b56238bb12",
+    "refs/heads/main": "2ec568a5b1c623c72de9bbd2e94516888533651d",
+    "refs/tags/v1": "2cb873a7bcedd8197ebbf1cb85bc3bff1194d3c0"
+   },
+   "main_latest": {
+    "sha": "2ec568a",
+    "at": "2026-12-15T23:25:26Z",
+    "msg": "feat(vectors): add five cases for blocked and replayed actions (#4)"
+   }
+  },
+  "magentixai/axes": {
+   "checked": "2026-12-31T13:21:59+00:00",
+   "stargazers_count": 1,
+   "forks_count": 0,
+   "subscribers_count": 0,
+   "open_issues_count": 8,
+   "pushed_at": "2026-11-19T23:12:50Z",
+   "issues_tracked": 28
+  },
+  "Composable-Evidence-Criteria/.github": {
+   "main_latest": {
+    "sha": "9945f2c",
+    "at": "2026-09-30T08:29:38Z",
+    "msg": "Update name"
+   },
+   "files": {},
+   "open": {},
+   "issues_tracked": 0
+  },
+  "Composable-Evidence-Criteria/governance": {
+   "main_latest": {
+    "sha": "709573d",
+    "at": "2026-09-30T08:31:12Z",
+    "msg": "Update team names add repo"
+   },
+   "files": {
+    "teams.yaml": "7d9961c"
+   },
+   "open": {},
+   "issues_tracked": 2
+  },
+  "Composable-Evidence-Criteria/action-ref-conformance": {
+   "main_latest": {
+    "sha": "88f5785",
+    "at": "2026-12-27T14:21:49Z",
+    "msg": "Merge pull request #18 from Composable-Evidence-Criteria/docs/round-2027-01-output-link"
+   },
+   "files": {
+    "GOVERNANCE.md": "084fbd6"
+   },
+   "open": {
+    "23": {
+     "title": "studies/nosai-177: scripted actions, draft v0 (proposal)",
+     "pr": true,
+     "comments": 29,
+     "author": "giskard09",
+     "url": "https://github.com/Composable-Evidence-Criteria/action-ref-conformance/pull/23"
+    },
+    "22": {
+     "title": "GOVERNANCE: date the SafeAgent tie instead of saying it is in production",
+     "pr": true,
+     "comments": 0,
+     "author": "giskard09",
+     "url": "https://github.com/Composable-Evidence-Criteria/action-ref-conformance/pull/22"
+    },
+    "21": {
+     "title": "rounds/2027-01: subsets and checks not run (proposal, not part of #15)",
+     "pr": true,
+     "comments": 0,
+     "author": "giskard09",
+     "url": "https://github.com/Composable-Evidence-Criteria/action-ref-conformance/pull/21"
+    },
+    "20": {
+     "title": "rounds/2027-01: state commercial ties next to the labels (proposal, not part of #15)",
+     "pr": true,
+     "comments": 2,
+     "author": "giskard09",
+     "url": "https://github.com/Composable-Evidence-Criteria/action-ref-conformance/pull/20"
+    },
+    "19": {
+     "title": "docs(readme): make the verify-impl example fail closed on timestamp grammar",
+     "pr": true,
+     "comments": 0,
+     "author": "giskard09",
+     "url": "https://github.com/Composable-Evidence-Criteria/action-ref-conformance/pull/19"
+    },
+    "16": {
+     "title": "GOVERNANCE: add kenneives's co-authorship of the action-ref draft as a tie",
+     "pr": true,
+     "comments": 0,
+     "author": "kenneives",
+     "url": "https://github.com/Composable-Evidence-Criteria/action-ref-conformance/pull/16"
+    },
+    "15": {
+     "title": "Round 2027-01: operations (who compiles the table, and six smaller gaps)",
+     "pr": false,
+     "comments": 5,
+     "author": "giskard09",
+     "url": "https://github.com/Composable-Evidence-Criteria/action-ref-conformance/issues/15"
+    },
+    "11": {
+     "title": "Proposal: a cross-verification round, open to any spec (first round January 2027)",
+     "pr": false,
+     "comments": 2,
+     "author": "giskard09",
+     "url": "https://github.com/Composable-Evidence-Criteria/action-ref-conformance/issues/11"
+    },
+    "9": {
+     "title": "draft-etcheverry-action-ref-04 published \u2014 Implementation Status section names this lab and AXES",
+     "pr": false,
+     "comments": 2,
+     "author": "giskard09",
+     "url": "https://github.com/Composable-Evidence-Criteria/action-ref-conformance/issues/9"
+    },
+    "7": {
+     "title": "Heads-up: Rama will offer paid conformance-QA engagements on top of this lab's public corpus",
+     "pr": false,
+     "comments": 4,
+     "author": "giskard09",
+     "url": "https://github.com/Composable-Evidence-Criteria/action-ref-conformance/issues/7"
+    },
+    "5": {
+     "title": "Lab communications: LFDT newsletter and meetup proposals, and who speaks for the lab",
+     "pr": false,
+     "comments": 5,
+     "author": "giskard09",
+     "url": "https://github.com/Composable-Evidence-Criteria/action-ref-conformance/issues/5"
+    },
+    "4": {
+     "title": "APS SDK passes the pinned action-ref v1 Action (verify-impl)",
+     "pr": false,
+     "comments": 0,
+     "author": "aeoess",
+     "url": "https://github.com/Composable-Evidence-Criteria/action-ref-conformance/issues/4"
+    },
+    "2": {
+     "title": "Lab name: recomputable-evidence is taken, proposed replacement",
+     "pr": false,
+     "comments": 7,
+     "author": "giskard09",
+     "url": "https://github.com/Composable-Evidence-Criteria/action-ref-conformance/issues/2"
+    }
+   },
+   "issues_tracked": 24
+  },
+  "user:giskard09": {
+   "events_seen": 98,
+   "latest_event": "2026-12-31T01:47:40Z"
+  }
+ },
+ "first_run": false
+}

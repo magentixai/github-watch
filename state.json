@@ -834,10 +834,10 @@
    "msg": "feat(vectors): add five cases for blocked and replayed actions (#4)"
   }
  },
- "last_checked": "2026-12-30T13:01:14+00:00",
+ "last_checked": "2026-12-31T13:21:59+00:00",
  "repos": {
   "magentixai/axes": {
-   "checked": "2026-12-30T13:01:14+00:00",
+   "checked": "2026-12-31T13:21:59+00:00",
    "items": {
     "31": {
      "title": "spec: envelope signature profile axes:envelope_signature_ed25519@1 (D-060)",
@@ -1187,12 +1187,12 @@
    "items": {
     "24": {
      "title": "studies/nosai-177: add sealed.json and opened.json for the second A1 run",
-     "state": "open",
+     "state": "merged",
      "pr": true,
      "comments": 0,
      "author": "Poke-nushi",
      "url": "https://github.com/Composable-Evidence-Criteria/action-ref-conformance/pull/24",
-     "updated_at": "2026-12-30T10:35:48Z"
+     "updated_at": "2026-12-30T14:23:54Z"
     },
     "23": {
      "title": "studies/nosai-177: scripted actions, draft v0 (proposal)",
@@ -1201,7 +1201,7 @@
      "comments": 29,
      "author": "giskard09",
      "url": "https://github.com/Composable-Evidence-Criteria/action-ref-conformance/pull/23",
-     "updated_at": "2026-12-30T08:58:54Z"
+     "updated_at": "2026-12-30T14:23:56Z"
     },
     "22": {
      "title": "GOVERNANCE: date the SafeAgent tie instead of saying it is in production",
@@ -1225,10 +1225,10 @@
      "title": "rounds/2027-01: state commercial ties next to the labels (proposal, not part of #15)",
      "state": "open",
      "pr": true,
-     "comments": 1,
+     "comments": 2,
      "author": "giskard09",
      "url": "https://github.com/Composable-Evidence-Criteria/action-ref-conformance/pull/20",
-     "updated_at": "2026-12-29T06:01:34Z"
+     "updated_at": "2026-12-30T19:42:54Z"
     },
     "19": {
      "title": "docs(readme): make the verify-impl example fail closed on timestamp grammar",
@@ -1487,6 +1487,8 @@
     8202990731,
     8209022546,
     8215715232,
+    8232553147,
+    6561581216,
     6516369183,
     6313811046,
     6250126806,
@@ -1513,6 +1515,35 @@
  },
  "user_events": {
   "giskard09": [
+   "31926797882",
+   "31926478880",
+   "31900322946",
+   "25522329033",
+   "25521769130",
+   "25520549349",
+   "25519142623",
+   "31864731820",
+   "25512743433",
+   "25511306092",
+   "25505503328",
+   "25505501813",
+   "25505389482",
+   "25471401166",
+   "31825092789",
+   "25458490421",
+   "25457594659",
+   "25457404090",
+   "25456557041",
+   "25456395685",
+   "25455759436",
+   "25455568160",
+   "25454944616",
+   "25453347798",
+   "25453079970",
+   "25451534331",
+   "25449747195",
+   "25448976822",
+   "25447966796",
    "31802759428",
    "31789393726",
    "31787652321",
@@ -1581,38 +1612,7 @@
    "24988645492",
    "24988644197",
    "24975122767",
-   "24974764157",
-   "24968535586",
-   "24966567251",
-   "24966515302",
-   "24959227314",
-   "24955808448",
-   "24955341044",
-   "24955333133",
-   "31357853583",
-   "24913423506",
-   "24907910206",
-   "31308681951",
-   "24903209788",
-   "24903171211",
-   "24903169272",
-   "24889927697",
-   "31277544037",
-   "24875278307",
-   "24874613259",
-   "24865876015",
-   "24865872758",
-   "31229763565",
-   "31203346068",
-   "31201232428",
-   "24788401346",
-   "24785973543",
-   "24785827282",
-   "24779853543",
-   "24779278123",
-   "24778859315",
-   "24777927413",
-   "24777926004"
+   "24974764157"
   ]
  }
 }
