@@ -834,10 +834,10 @@
    "msg": "feat(vectors): add five cases for blocked and replayed actions (#4)"
   }
  },
- "last_checked": "2027-01-01T13:52:24+00:00",
+ "last_checked": "2027-01-02T12:31:42+00:00",
  "repos": {
   "magentixai/axes": {
-   "checked": "2027-01-01T13:52:24+00:00",
+   "checked": "2027-01-02T12:31:42+00:00",
    "items": {
     "31": {
      "title": "spec: envelope signature profile axes:envelope_signature_ed25519@1 (D-060)",
@@ -1185,6 +1185,24 @@
   },
   "Composable-Evidence-Criteria/action-ref-conformance": {
    "items": {
+    "26": {
+     "title": "rounds/2027-01: bring #20 and #21 to main",
+     "state": "merged",
+     "pr": true,
+     "comments": 0,
+     "author": "giskard09",
+     "url": "https://github.com/Composable-Evidence-Criteria/action-ref-conformance/pull/26",
+     "updated_at": "2027-01-01T22:49:55Z"
+    },
+    "25": {
+     "title": "README: point to cross-verification round 2027-01",
+     "state": "merged",
+     "pr": true,
+     "comments": 0,
+     "author": "giskard09",
+     "url": "https://github.com/Composable-Evidence-Criteria/action-ref-conformance/pull/25",
+     "updated_at": "2027-01-01T22:29:38Z"
+    },
     "24": {
      "title": "studies/nosai-177: add sealed.json and opened.json for the second A1 run",
      "state": "merged",
@@ -1214,30 +1232,30 @@
     },
     "21": {
      "title": "rounds/2027-01: subsets and checks not run (proposal, not part of #15)",
-     "state": "open",
+     "state": "merged",
      "pr": true,
      "comments": 0,
      "author": "giskard09",
      "url": "https://github.com/Composable-Evidence-Criteria/action-ref-conformance/pull/21",
-     "updated_at": "2026-12-24T14:13:40Z"
+     "updated_at": "2027-01-01T22:46:32Z"
     },
     "20": {
      "title": "rounds/2027-01: state commercial ties next to the labels (proposal, not part of #15)",
-     "state": "open",
+     "state": "merged",
      "pr": true,
      "comments": 2,
      "author": "giskard09",
      "url": "https://github.com/Composable-Evidence-Criteria/action-ref-conformance/pull/20",
-     "updated_at": "2026-12-30T19:42:54Z"
+     "updated_at": "2027-01-01T22:46:04Z"
     },
     "19": {
      "title": "docs(readme): make the verify-impl example fail closed on timestamp grammar",
-     "state": "open",
+     "state": "merged",
      "pr": true,
      "comments": 0,
      "author": "giskard09",
      "url": "https://github.com/Composable-Evidence-Criteria/action-ref-conformance/pull/19",
-     "updated_at": "2026-12-20T14:10:20Z"
+     "updated_at": "2027-01-01T22:43:07Z"
     },
     "18": {
      "title": "rounds/2027-01: link the exact version of an output file (proposal, not part of #15)",
@@ -1502,11 +1520,11 @@
     5386327852,
     5392631283
    ],
-   "main_sha": "88f57853f266184aa09581fb4f8e67539fe485f4",
+   "main_sha": "8c2dfa822101326d11ecd1b9f6b3252044d07dc2",
    "main_latest": {
-    "sha": "88f5785",
-    "at": "2026-12-27T14:21:49Z",
-    "msg": "Merge pull request #18 from Composable-Evidence-Criteria/docs/round-2027-01-output-link"
+    "sha": "8c2dfa8",
+    "at": "2027-01-01T22:49:54Z",
+    "msg": "Merge pull request #26 from Composable-Evidence-Criteria/docs/round-2027-01-commercial-ties"
    },
    "files": {
     "GOVERNANCE.md": "084fbd60627cc7c5702e343b19eafa4e42d0354e"
@@ -1515,6 +1533,30 @@
  },
  "user_events": {
   "giskard09": [
+   "32159837882",
+   "32136041896",
+   "32128551732",
+   "25734005766",
+   "25730401523",
+   "25722676868",
+   "25717300733",
+   "25717251983",
+   "25717059792",
+   "25717027802",
+   "25716825836",
+   "25715884875",
+   "25715835571",
+   "32095252104",
+   "32081231320",
+   "25700658803",
+   "32062616136",
+   "25683845417",
+   "25683722693",
+   "25683456585",
+   "25683326393",
+   "25683183398",
+   "25682509585",
+   "25681321247",
    "32021256609",
    "32014954708",
    "31977010505",
@@ -1588,31 +1630,7 @@
    "31499259427",
    "31499183601",
    "25073579903",
-   "25065101379",
-   "25062776519",
-   "31479243267",
-   "25058338696",
-   "25057224871",
-   "25057180973",
-   "25053584345",
-   "31472378320",
-   "31467314664",
-   "31448213281",
-   "31446067343",
-   "25011564491",
-   "25011547475",
-   "31424043588",
-   "25007742958",
-   "25001465364",
-   "25001350769",
-   "25001154765",
-   "25001024634",
-   "25001020223",
-   "25001015618",
-   "24999751401",
-   "24999518457",
-   "24989806281",
-   "24989798600"
+   "25065101379"
   ]
  }
 }
